@@ -1,2 +1,0 @@
-# academy
-Mindverse Academy

@@ -153,7 +153,7 @@ details>summary,.integrated-module>summary,.integrated-module>summary>span{color
 .site-header .academy-utility-nav a{display:block;padding:9px 12px;font-size:14px;color:#40576c;border-radius:3px;text-decoration:none}
 .site-header .academy-utility-nav a:hover{background:#f2f6f9}
 .site-header .menu-toggle{display:none}
-@media(max-width:1200px){
+@media(max-width:1400px){
  .site-header .nav-wrap{min-height:76px;flex-wrap:nowrap;padding-block:0;gap:15px}
  .site-header .menu-toggle{display:block;margin-left:auto}
  .site-header .academy-main-nav{display:none;position:absolute;top:100%;left:0;right:0;width:auto;flex-direction:column;align-items:stretch;gap:12px;padding:12px 20px 20px;background:#fff;border-bottom:1px solid #d5e0ec;max-height:calc(100dvh - 76px);overflow-y:auto;font-size:14px}
@@ -219,11 +219,11 @@ img[src*="numerical-methods-v2.png"],img[src*="physics-optimization-v2.png"],img
 @media(max-width:760px){.nano-grid{grid-template-columns:minmax(0,1fr)}.nano-path{padding:20px}.nano-category>h2{font-size:26px}.nano-path h3{font-size:22px}}
 
 /* Direct page links sit alongside the unchanged category dropdowns. */
-@media(min-width:1201px){.site-header .academy-main-nav{gap:14px}.academy-category-navigation{gap:16px}.site-header .nav-wrap{gap:20px}}
+@media(min-width:1401px){.site-header .academy-main-nav{gap:14px}.academy-category-navigation{gap:16px}.site-header .nav-wrap{gap:20px}}
 .site-header .academy-main-nav>.academy-page-link{display:block;white-space:nowrap;font-size:13px;font-weight:500;line-height:1.5;padding:14px 0;color:#40576c;text-decoration:none}
 .site-header .academy-main-nav>.academy-page-link:hover,.site-header .academy-main-nav>.academy-page-link.current{color:#236b86}
 .site-header .academy-main-nav>.academy-page-link:focus-visible{outline:2px solid #236b86;outline-offset:4px}
-@media(max-width:1200px){.site-header .academy-main-nav>.academy-page-link{padding:10px 0;font-size:14px}}
+@media(max-width:1400px){.site-header .academy-main-nav>.academy-page-link{padding:10px 0;font-size:14px}}
 
 .category-overview-link{max-width:1060px;margin:0 auto 18px;padding-bottom:14px;border-bottom:1px solid #e3e9ed}
 .site-header .category-overview-link a{font-size:14px;color:var(--nav-ink);text-decoration:none;font-weight:500}
