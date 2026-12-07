@@ -1,0 +1,116 @@
+Introduction to Quantum Error Correction
+Introductory
+MODULE AND LESSON OUTLINE DRAFT
+Lesson development is in progress.
+
+RECOMMENDED BACKGROUND
+Qubit states, tensor products, measurement and elementary probability; density operators are introduced briefly.
+
+LEVEL SCOPE
+Introductory to this subject, with the stated background; advanced topics are conceptual orientations rather than full derivations.
+
+MODULE 1: Noise and quantum information
+Introduce errors in physical qubits and their mathematical descriptions.
+
+LESSON 1.1: Physical and logical qubits
+Distinguish individual hardware degrees of freedom from encoded information.
+Lesson development is in progress.
+
+LESSON 1.2: No-cloning and correctable error descriptions
+Explain why encoding is not state copying and introduce the role of Pauli error components.
+Lesson development is in progress.
+
+LESSON 1.3: Density matrices and channels
+Outline probabilistic noise and reduced-state representations.
+Lesson development is in progress.
+
+LESSON 1.4: Noise models and assumptions
+Explain why error probabilities depend on a specified physical model.
+Lesson development is in progress.
+
+MODULE 2: Encoding and syndrome measurements
+Outline how redundancy reveals errors without directly measuring logical information.
+
+LESSON 2.1: Repetition codes and their limits
+Contrast protection against one error type with protection of arbitrary quantum information.
+Lesson development is in progress.
+
+LESSON 2.2: Stabilizers, codespace and distance
+Introduce commuting checks, encoded states and the relationship between distance and correctable errors.
+Lesson development is in progress.
+
+LESSON 2.3: Syndromes and logical information
+Distinguish error-detection outcomes from the encoded logical state.
+Lesson development is in progress.
+
+LESSON 2.4: Recovery operations
+Outline correction choices conditioned on observed syndrome information.
+Lesson development is in progress.
+
+MODULE 3: Logical errors and decoding
+Introduce the decision problem solved by a decoder.
+
+LESSON 3.1: Syndrome classes and logical errors
+Distinguish errors sharing a syndrome from errors differing by stabilizers or nontrivial logical operators.
+Lesson development is in progress.
+
+LESSON 3.2: Degeneracy and recovery choices
+Explain why identifying one physical error is not always the decoder objective.
+Lesson development is in progress.
+
+LESSON 3.3: Bayesian decoding principles
+Outline probability-based recovery for a small specified code.
+Lesson development is in progress.
+
+LESSON 3.4: Small CSS codes and conventional decoders
+Orient bit- and phase-error checks using a small CSS-code example before learned decoding.
+Lesson development is in progress.
+
+MODULE 4: Learning and evaluating decoders
+Outline a limited learned-decoding study with appropriate statistical checks.
+
+LESSON 4.1: Syndrome representations
+Describe decoder inputs and compatible output labels.
+Lesson development is in progress.
+
+LESSON 4.2: Training and held-out errors
+Separate fitting data from independent noisy-code evaluation.
+Lesson development is in progress.
+
+LESSON 4.3: Logical failure probability
+Introduce logical error as a primary decoding outcome.
+Lesson development is in progress.
+
+LESSON 4.4: Logical-failure uncertainty
+Distinguish binomial uncertainty in measured logical failure rates from decoder-confidence calibration.
+Lesson development is in progress.
+
+MODULE 5: Correction boundaries and future topics
+Place small-code learning within the broader error-management landscape.
+
+LESSON 5.1: Correction, mitigation and suppression
+Distinguish encoding-based correction from other error-management approaches.
+Lesson development is in progress.
+
+LESSON 5.2: Measurement errors and repeated checks
+Introduce the need for temporal syndrome information.
+Lesson development is in progress.
+
+LESSON 5.3: Surface codes and fault-tolerance thresholds: orientation
+Introduce repeated local checks and explain why a small-code result is not a threshold demonstration.
+Lesson development is in progress.
+
+LESSON 5.4: Interpreting a small-code study
+State what a finite decoding comparison can and cannot establish.
+Lesson development is in progress.
+
+CURRICULUM REFERENCES
+Foundations of quantum error correction
+IBM Quantum Learning
+https://quantum.cloud.ibm.com/learning/en/courses/foundations-of-quantum-error-correction
+Fundamentals of quantum algorithms
+IBM Quantum Learning
+https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms
+Quantum channel basics
+IBM Quantum Learning
+https://quantum.cloud.ibm.com/learning/en/courses/general-formulation-of-quantum-information/quantum-channels/quantum-channel-basics

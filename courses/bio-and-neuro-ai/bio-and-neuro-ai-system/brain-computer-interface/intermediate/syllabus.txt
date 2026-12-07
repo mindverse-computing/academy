@@ -1,0 +1,119 @@
+Signal Processing, Statistical Learning and BCI Transfer
+Intermediate
+MODULE AND LESSON OUTLINE DRAFT
+Lesson development is in progress.
+
+RECOMMENDED BACKGROUND
+The corresponding introductory subject outline, plus numerical linear algebra, statistical estimation and basic machine-learning concepts.
+
+LEVEL SCOPE
+Method-comparison level: connect physical or statistical assumptions to representations, numerical choices and independent evaluation.
+
+MODULE 1: Reproducible decoding pipelines
+Define data processing and information availability throughout a BCI workflow.
+
+LESSON 1.1: Acquisition and preprocessing choices
+Outline reproducible channel, reference, sampling and artifact handling.
+Lesson development is in progress.
+
+LESSON 1.2: Training-only transformations
+Separate fitted preprocessing state from evaluation data.
+Lesson development is in progress.
+
+LESSON 1.3: Event and target definitions
+Align decoding targets with the timing and paradigm of the experiment.
+Lesson development is in progress.
+
+LESSON 1.4: Classical baseline design
+Choose task-appropriate controls before testing more complex decoders.
+Lesson development is in progress.
+
+MODULE 2: Spatial and covariance methods
+Introduce established approaches to structured EEG representations.
+
+LESSON 2.1: Common spatial patterns
+Describe class-dependent variance filtering and its regularization.
+Lesson development is in progress.
+
+LESSON 2.2: Covariance estimation
+Introduce shrinkage and stability issues for trial covariance matrices.
+Lesson development is in progress.
+
+LESSON 2.3: Riemannian representations
+Outline geometric approaches to covariance-based decoding.
+Lesson development is in progress.
+
+LESSON 2.4: ERP spatial filters and SSVEP correlation methods
+Contrast xDAWN-style event-locked spatial filtering with CCA and filter-bank frequency-reference decoding.
+Lesson development is in progress.
+
+MODULE 3: Neural representations and models
+Outline deep decoding with matched data and selection budgets.
+
+LESSON 3.1: EEGNet architecture principles
+Describe temporal convolution, depthwise spatial filtering and separable convolution without equating filters to neural sources.
+Lesson development is in progress.
+
+LESSON 3.2: Representation and tensor dimensions
+Trace how channels and time enter a neural model.
+Lesson development is in progress.
+
+LESSON 3.3: Regularization and model selection
+Outline tuning procedures appropriate for limited neural data.
+Lesson development is in progress.
+
+LESSON 3.4: Neural and classical comparisons
+Compare model quality under the same subjects, sessions and budgets.
+Lesson development is in progress.
+
+MODULE 4: Transfer and causal operation
+Connect offline models to realistic changes in recording conditions.
+
+LESSON 4.1: Cross-subject and cross-session tests
+Define distinct generalization settings and statistical units.
+Lesson development is in progress.
+
+LESSON 4.2: Limited-data adaptation
+Specify which target-domain observations calibration may use.
+Lesson development is in progress.
+
+LESSON 4.3: Causal features and replay timing
+Describe information that is actually available at decoding time.
+Lesson development is in progress.
+
+LESSON 4.4: Sensor and montage transfer
+Outline handling of missing or incompatible channels.
+Lesson development is in progress.
+
+MODULE 5: Robustness and interpretation
+Plan evaluation beyond a single aggregate accuracy score.
+
+LESSON 5.1: Confidence and rejection
+Introduce abstention and performance on accepted versus rejected examples.
+Lesson development is in progress.
+
+LESSON 5.2: Nested selection and group-level uncertainty
+Separate tuning from held-out subjects or sessions and account for dependence among their trials.
+Lesson development is in progress.
+
+LESSON 5.3: Filters, patterns and physiology
+Distinguish predictive transformations from physiological source explanations.
+Lesson development is in progress.
+
+LESSON 5.4: Artifact controls and scope
+Design checks against confounded or artifact-based decoding.
+Lesson development is in progress.
+
+CURRICULUM REFERENCES
+Introduction To Modern Brain-Computer Interface Design
+Christian Kothe, SCCN/UCSD
+https://eeglab.ucsd.edu/wiki/Introduction_To_Modern_Brain-Computer_Interface_Design
+The typical M/EEG workflow
+MNE-Python
+https://mne.tools/stable/documentation/cookbook.html
+API and Main Concepts
+MOABB
+https://moabb.neurotechx.com/docs/api.html
+EEGNet: A Compact Convolutional Network for EEG-based Brain-Computer Interfaces
+Lawhern et al.; Journal of Neural Engineering (2018)
+https://arxiv.org/abs/1611.08024

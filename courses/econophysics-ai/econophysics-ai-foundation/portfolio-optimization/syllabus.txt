@@ -1,0 +1,113 @@
+Introduction to Portfolio Optimization
+Introductory
+MODULE AND LESSON OUTLINE DRAFT
+Lesson development is in progress.
+
+RECOMMENDED BACKGROUND
+Elementary probability, covariance, linear algebra, calculus and basic investment accounting.
+
+LEVEL SCOPE
+Introductory to this subject, with the stated background; advanced topics are conceptual orientations rather than full derivations.
+
+MODULE 1: Portfolio quantities and accounting
+Introduce holdings, weights and wealth before optimization.
+
+LESSON 1.1: Positions and portfolio weights
+Relate asset quantities to value-weighted allocation.
+Lesson development is in progress.
+
+LESSON 1.2: Returns and wealth evolution
+Describe compatible return and reinvestment conventions.
+Lesson development is in progress.
+
+LESSON 1.3: Weight drift and rebalancing
+Explain how returns change portfolio composition.
+Lesson development is in progress.
+
+LESSON 1.4: Cash and benchmark portfolios
+Introduce simple allocation references with explicit assumptions.
+Lesson development is in progress.
+
+MODULE 2: Risk and diversification
+Outline how asset dependence shapes portfolio uncertainty.
+
+LESSON 2.1: Variance and covariance
+Introduce variability and pairwise dependence in asset returns.
+Lesson development is in progress.
+
+LESSON 2.2: Portfolio risk
+Relate holdings or weights to joint return uncertainty.
+Lesson development is in progress.
+
+LESSON 2.3: Correlation and diversification
+Explain the conditions under which combining assets reduces risk.
+Lesson development is in progress.
+
+LESSON 2.4: Estimation uncertainty
+Describe why estimated risk differs from a known population quantity.
+Lesson development is in progress.
+
+MODULE 3: Constrained allocation methods
+Introduce elementary optimization formulations and their limits.
+
+LESSON 3.1: Mean–variance objectives
+Outline the trade-off between expected return and variance.
+Lesson development is in progress.
+
+LESSON 3.2: Budget and position constraints
+Describe feasible allocation under investment and exposure restrictions.
+Lesson development is in progress.
+
+LESSON 3.3: Covariance conditioning and input sensitivity
+Relate unstable optimized weights to uncertain returns, ill-conditioned covariance estimates and regularization.
+Lesson development is in progress.
+
+LESSON 3.4: Simple allocation controls
+Compare an optimized solution with cash or equal-weight references.
+Lesson development is in progress.
+
+MODULE 4: Risk measures and contributions
+Introduce complementary views of portfolio loss and exposure.
+
+LESSON 4.1: Marginal and component risk
+Describe the attribution of volatility to portfolio positions.
+Lesson development is in progress.
+
+LESSON 4.2: Inverse volatility and risk parity
+Distinguish simple volatility scaling from equal-risk-contribution allocation.
+Lesson development is in progress.
+
+LESSON 4.3: Drawdown
+Introduce losses relative to a previous wealth maximum.
+Lesson development is in progress.
+
+LESSON 4.4: Value at Risk and expected shortfall
+Define tail-loss summaries through a stated loss convention and distinguish their risk properties.
+Lesson development is in progress.
+
+MODULE 5: Costs and independent evaluation
+Plan a realistic introductory allocation comparison.
+
+LESSON 5.1: Transaction costs and turnover
+Relate rebalancing activity to cost assumptions.
+Lesson development is in progress.
+
+LESSON 5.2: Chronological evaluation
+Separate estimation windows from future portfolio outcomes.
+Lesson development is in progress.
+
+LESSON 5.3: Risk uncertainty and stress
+Assess sensitivity to correlations, sampling and adverse regimes.
+Lesson development is in progress.
+
+LESSON 5.4: Interpreting allocation results
+Distinguish a historical or simulated comparison from future performance.
+Lesson development is in progress.
+
+CURRICULUM REFERENCES
+Finance Theory I: course resources
+MIT OpenCourseWare
+https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/download/
+Portfolio Optimization: Theory and Application
+Daniel P. Palomar; Cambridge University Press (2025)
+https://portfoliooptimizationbook.com/

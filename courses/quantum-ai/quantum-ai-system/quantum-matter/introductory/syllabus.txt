@@ -1,0 +1,116 @@
+Introduction to Computational Quantum Matter
+Introductory
+MODULE AND LESSON OUTLINE DRAFT
+Lesson development is in progress.
+
+RECOMMENDED BACKGROUND
+Linear algebra and elementary quantum mechanics, including spin, observables and tensor products.
+
+LEVEL SCOPE
+Introductory to this subject, with the stated background; advanced topics are conceptual orientations rather than full derivations.
+
+MODULE 1: Finite many-body descriptions
+Introduce states, operators and physical conventions for model systems.
+
+LESSON 1.1: Local states and tensor products
+Construct the state space of a small composite system.
+Lesson development is in progress.
+
+LESSON 1.2: Hamiltonians and observables
+Connect a physical question to a specified many-body operator.
+Lesson development is in progress.
+
+LESSON 1.3: Units and coupling conventions
+Describe the signs and scales defining a model Hamiltonian.
+Lesson development is in progress.
+
+LESSON 1.4: Finite systems and thermodynamic questions
+Distinguish finite-model predictions from bulk-phase conclusions.
+Lesson development is in progress.
+
+MODULE 2: Spin models and symmetries
+Outline accessible examples of interacting quantum matter.
+
+LESSON 2.1: Spin dimers
+Introduce singlet, triplet and exchange-energy structure.
+Lesson development is in progress.
+
+LESSON 2.2: Finite Ising models
+Describe transverse-field competition and simple symmetry sectors.
+Lesson development is in progress.
+
+LESSON 2.3: Conserved quantities
+Explain how symmetries constrain states and numerical calculations.
+Lesson development is in progress.
+
+LESSON 2.4: Exact spectra and eigenstates
+Outline small-system diagonalization as an independent reference.
+Lesson development is in progress.
+
+MODULE 3: Correlations and entanglement
+Introduce observables revealing many-body structure.
+
+LESSON 3.1: Local and two-point observables
+Distinguish individual expectation values from correlations.
+Lesson development is in progress.
+
+LESSON 3.2: Fluctuations and response: orientation
+Distinguish static fluctuations from dynamical response without assuming a universal equality between them.
+Lesson development is in progress.
+
+LESSON 3.3: Reduced states and entanglement entropy
+Describe tracing out degrees of freedom and measuring entanglement.
+Lesson development is in progress.
+
+LESSON 3.4: Finite-size comparisons
+Explain how conclusions change with the number of degrees of freedom.
+Lesson development is in progress.
+
+MODULE 4: Fermions and lattice particles
+Introduce occupation-based models and exchange statistics.
+
+LESSON 4.1: Fermionic signs
+Explain the role of anticommutation in lattice hopping.
+Lesson development is in progress.
+
+LESSON 4.2: The Hubbard dimer
+Outline competition between hopping and local interactions.
+Lesson development is in progress.
+
+LESSON 4.3: Particle-number sectors
+Describe restrictions to a specified particle population.
+Lesson development is in progress.
+
+LESSON 4.4: Representation and truncation checks
+Identify independent checks on a small particle-model calculation.
+Lesson development is in progress.
+
+MODULE 5: Band topology and interpretation
+Introduce a finite lattice example of topological reasoning.
+
+LESSON 5.1: Tight binding and Bloch bands
+Relate periodic hopping models to reciprocal-space bands and distinguish open-chain boundary spectra.
+Lesson development is in progress.
+
+LESSON 5.2: The SSH model
+Outline alternating couplings and the distinction between bulk and edge behavior.
+Lesson development is in progress.
+
+LESSON 5.3: Gaps and topological conventions
+Explain why invariant definitions require stated symmetry and gap assumptions.
+Lesson development is in progress.
+
+LESSON 5.4: Comparing finite matter models
+Plan a small study with observable, symmetry and reference checks.
+Lesson development is in progress.
+
+CURRICULUM REFERENCES
+Solid State Physics
+David Tong, University of Cambridge
+https://davidtong.org/teaching/solid-state-physics/
+The density-matrix renormalization group in the age of matrix product states
+Ulrich Schollwöck; Annals of Physics (2011)
+https://arxiv.org/abs/1008.3477
+Solving the Quantum Many-Body Problem with Artificial Neural Networks
+Carleo and Troyer; Science (2017)
+https://arxiv.org/abs/1606.02318

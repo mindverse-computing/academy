@@ -1,0 +1,113 @@
+Introduction to Quantum Optimization
+Introductory
+MODULE AND LESSON OUTLINE DRAFT
+Lesson development is in progress.
+
+RECOMMENDED BACKGROUND
+Basic optimization and linear algebra, plus qubits, gates and measurement at the introductory Quantum Algorithms level.
+
+LEVEL SCOPE
+Introductory to this subject, with the stated background; advanced topics are conceptual orientations rather than full derivations.
+
+MODULE 1: Optimization problems and classical references
+Introduce variables, objectives and feasibility before quantum representations.
+
+LESSON 1.1: Decision variables and objective functions
+Define discrete decisions and the quantity to minimize or maximize.
+Lesson development is in progress.
+
+LESSON 1.2: Constraints and feasible solutions
+Distinguish admissible solutions from low objective values alone.
+Lesson development is in progress.
+
+LESSON 1.3: Exact enumeration and simple heuristics
+Outline small-instance references for assessing candidate solutions.
+Lesson development is in progress.
+
+LESSON 1.4: Solution quality and resources
+Identify comparable objective, feasibility and computational-cost measures.
+Lesson development is in progress.
+
+MODULE 2: Quadratic and Ising formulations
+Outline standard mathematical representations of discrete optimization.
+
+LESSON 2.1: Binary quadratic models
+Describe linear and pairwise interactions among binary variables.
+Lesson development is in progress.
+
+LESSON 2.2: QUBO and Ising transformations
+Relate binary and spin variables with consistent objective offsets.
+Lesson development is in progress.
+
+LESSON 2.3: Penalty formulations
+Explain how constraint violations can enter an unconstrained objective.
+Lesson development is in progress.
+
+LESSON 2.4: Constrained and discrete model classes
+Distinguish native constraints and categorical variables from binary encodings.
+Lesson development is in progress.
+
+MODULE 3: Quantum annealing concepts
+Introduce annealing-based optimization and its practical access model.
+
+LESSON 3.1: Energy landscapes
+Relate candidate solutions to an optimization energy landscape.
+Lesson development is in progress.
+
+LESSON 3.2: Adiabatic evolution and finite-time annealing
+Introduce interpolation of Hamiltonians and distinguish an ideal adiabatic limit from practical noisy annealing.
+Lesson development is in progress.
+
+LESSON 3.3: Embedding and connectivity
+Outline why problem interactions must match hardware connectivity.
+Lesson development is in progress.
+
+LESSON 3.4: Sampling and classical alternatives
+Distinguish physical annealing, classical simulation and hybrid services.
+Lesson development is in progress.
+
+MODULE 4: Variational optimization and QAOA
+Outline a gate-based approach to small combinatorial problems.
+
+LESSON 4.1: Cost and mixing operators
+Describe the two roles defining a basic QAOA circuit.
+Lesson development is in progress.
+
+LESSON 4.2: Variational parameters
+Introduce circuit depth and parameterized alternating operations.
+Lesson development is in progress.
+
+LESSON 4.3: Measurement and optimization
+Outline sampling of objective values and classical parameter updates.
+Lesson development is in progress.
+
+LESSON 4.4: Small graph-cut examples
+Specify matched comparisons with exact solutions for finite graphs.
+Lesson development is in progress.
+
+MODULE 5: Constraints and comparative evaluation
+Organize a fair assessment of alternative optimization approaches.
+
+LESSON 5.1: Penalty strengths and feasibility
+Describe trade-offs between constraint enforcement, energy scales and finite precision in encoded objectives.
+Lesson development is in progress.
+
+LESSON 5.2: Parameter and sampling sensitivity
+Describe how optimization settings affect observed solution quality.
+Lesson development is in progress.
+
+LESSON 5.3: Noise and repeated trials
+Outline uncertainty from sampling, optimization seeds and noisy execution.
+Lesson development is in progress.
+
+LESSON 5.4: Interpreting optimization claims
+Separate formulation quality, solver performance and hardware-access costs.
+Lesson development is in progress.
+
+CURRICULUM REFERENCES
+Models: binary, constrained and discrete quadratic formulations
+D-Wave Quantum
+https://docs.dwavequantum.com/en/latest/concepts/models.html
+Variational algorithm design: variational algorithms
+IBM Quantum Learning
+https://quantum.cloud.ibm.com/learning/en/courses/variational-algorithm-design/variational-algorithms

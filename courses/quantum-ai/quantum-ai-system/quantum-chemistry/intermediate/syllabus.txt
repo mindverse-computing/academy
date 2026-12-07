@@ -1,0 +1,119 @@
+Electronic Correlation, Active Spaces and Variational Algorithms
+Intermediate
+MODULE AND LESSON OUTLINE DRAFT
+Lesson development is in progress.
+
+RECOMMENDED BACKGROUND
+The corresponding introductory subject outline, plus numerical linear algebra, statistical estimation and basic machine-learning concepts. Electronic-structure and variational-circuit notation are assumed.
+
+LEVEL SCOPE
+Method-comparison level: connect physical or statistical assumptions to representations, numerical choices and independent evaluation.
+
+MODULE 1: Active spaces and correlated references
+Develop compatible finite molecular benchmarks before comparing algorithms.
+
+LESSON 1.1: Orbital selection and active spaces
+Outline how selected orbitals determine the correlated problem.
+Lesson development is in progress.
+
+LESSON 1.2: MP2, coupled cluster and configuration interaction
+Compare perturbative, single-reference and determinant-expansion roles without assuming identical validity across molecular geometries.
+Lesson development is in progress.
+
+LESSON 1.3: CASCI and CASSCF
+Distinguish fixed-orbital active-space correlation from orbital optimization.
+Lesson development is in progress.
+
+LESSON 1.4: Multireference diagnostics
+Describe indications that a single-reference description is inadequate.
+Lesson development is in progress.
+
+MODULE 2: Encodings and variational design
+Outline choices controlling qubit and ansatz complexity.
+
+LESSON 2.1: Fermionic mappings
+Compare encoding choices and their operator representations.
+Lesson development is in progress.
+
+LESSON 2.2: Symmetry reduction and tapering
+Introduce symmetry-based reductions and their assumptions.
+Lesson development is in progress.
+
+LESSON 2.3: Physically motivated ansätze
+Relate excitation structures to chemical state preparation.
+Lesson development is in progress.
+
+LESSON 2.4: Adaptive ansatz construction
+Outline operator selection in adaptive variational approaches.
+Lesson development is in progress.
+
+MODULE 3: Measurement and optimization
+Develop a methodological outline for finite-resource quantum calculations.
+
+LESSON 3.1: Hamiltonian measurement groups
+Describe grouping and allocation of measurements for energy estimates.
+Lesson development is in progress.
+
+LESSON 3.2: Statistical energy uncertainty
+Separate finite-shot uncertainty from electronic-structure approximation.
+Lesson development is in progress.
+
+LESSON 3.3: Optimization and initialization
+Outline controls for convergence and starting-state dependence.
+Lesson development is in progress.
+
+LESSON 3.4: Noise and estimator bias
+Describe how noisy measurements affect variational interpretation.
+Lesson development is in progress.
+
+MODULE 4: States, derivatives and response
+Extend comparisons beyond a single ground-state energy.
+
+LESSON 4.1: Excited-state methods
+Introduce state-specific and subspace approaches to excitation energies.
+Lesson development is in progress.
+
+LESSON 4.2: Reduced density matrices
+Relate reduced states to electronic observables and consistency checks.
+Lesson development is in progress.
+
+LESSON 4.3: Forces and energy derivatives
+Outline coordinate, basis and response conventions in derivative calculations.
+Lesson development is in progress.
+
+LESSON 4.4: Potential-energy surfaces and state tracking
+Distinguish electronic states along molecular geometries and identify discontinuity or root-switching risks.
+Lesson development is in progress.
+
+MODULE 5: Molecular benchmark design
+Organize a reproducible intermediate comparison.
+
+LESSON 5.1: Geometry and state holdouts
+Define which molecular configurations are used for fitting or evaluation.
+Lesson development is in progress.
+
+LESSON 5.2: Reference and error budgets
+Allocate basis, correlation, numerical and measurement uncertainties.
+Lesson development is in progress.
+
+LESSON 5.3: Resource accounting
+Identify circuit, measurement and classical-processing costs.
+Lesson development is in progress.
+
+LESSON 5.4: Interpreting molecular accuracy
+Explain what a matched finite-basis comparison establishes.
+Lesson development is in progress.
+
+CURRICULUM REFERENCES
+Self-consistent field methods and electronic-structure user guide
+PySCF
+https://pyscf.org/user/scf.html
+Variational Quantum Eigensolver
+IBM Quantum Learning
+https://quantum.cloud.ibm.com/learning/en/courses/quantum-diagonalization-algorithms/vqe
+Multi-configuration self-consistent field
+PySCF
+https://pyscf.org/user/mcscf.html
+Quantum Chemistry in the Age of Quantum Computing
+Cao et al.; Chemical Reviews (2019)
+https://arxiv.org/abs/1812.09976

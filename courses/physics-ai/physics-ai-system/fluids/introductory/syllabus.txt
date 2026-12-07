@@ -1,0 +1,116 @@
+Introduction to Fluid Dynamics and Physics-Informed Learning
+Introductory
+MODULE AND LESSON OUTLINE DRAFT
+Lesson development is in progress.
+
+RECOMMENDED BACKGROUND
+Calculus, vector fields, Newtonian mechanics and elementary differential equations; Physics AI Methods for the learning terminology.
+
+LEVEL SCOPE
+Introductory to this subject, with the stated background; advanced topics are conceptual orientations rather than full derivations.
+
+MODULE 1: Continuum descriptions and flow scales
+Introduce the physical quantities and assumptions underlying fluid models.
+
+LESSON 1.1: Continuum hypothesis and material properties
+Describe continuum assumptions, density, viscosity and their physical meanings.
+Lesson development is in progress.
+
+LESSON 1.2: Eulerian fields and material derivatives
+Distinguish field descriptions from particle trajectories and introduce local fluid acceleration.
+Lesson development is in progress.
+
+LESSON 1.3: Dimensions and nondimensional groups
+Explain characteristic scales and the interpretation of Reynolds number.
+Lesson development is in progress.
+
+LESSON 1.4: Flow regimes and modeling assumptions
+Distinguish steady, unsteady, incompressible and compressible approximations.
+Lesson development is in progress.
+
+MODULE 2: Conservation equations and boundaries
+Outline mass and momentum balances for elementary flows.
+
+LESSON 2.1: Mass conservation
+Relate control-volume mass balance to the continuity equation.
+Lesson development is in progress.
+
+LESSON 2.2: Newtonian stress and momentum balance
+Relate viscosity and pressure forces to the assumptions of the Navier–Stokes equations.
+Lesson development is in progress.
+
+LESSON 2.3: Initial and boundary conditions
+Describe no-slip, inflow, outflow and initial-state specifications.
+Lesson development is in progress.
+
+LESSON 2.4: Energy and vorticity perspectives
+Introduce energy budgets, circulation and vorticity as diagnostic quantities.
+Lesson development is in progress.
+
+MODULE 3: Classical flow solutions
+Establish reference models before introducing learned surrogates.
+
+LESSON 3.1: Couette and Poiseuille flows
+Contrast wall-driven and pressure-driven laminar channel flows as elementary analytical references.
+Lesson development is in progress.
+
+LESSON 3.2: Pipe flow and hydraulic quantities
+Relate velocity profiles, flow rate and pressure drop.
+Lesson development is in progress.
+
+LESSON 3.3: Reduced numerical models
+Introduce discretization and iterative solution for a small flow problem.
+Lesson development is in progress.
+
+LESSON 3.4: Verification and refinement
+Explain how exact solutions and grid refinement assess numerical accuracy.
+Lesson development is in progress.
+
+MODULE 4: Introductory physics-informed learning
+Outline neural approximations for reduced fluid problems.
+
+LESSON 4.1: Coordinate-based field approximation
+Describe how coordinates and conditions determine predicted flow fields.
+Lesson development is in progress.
+
+LESSON 4.2: Residual and boundary losses
+Identify governing-equation and condition terms in a learning objective.
+Lesson development is in progress.
+
+LESSON 4.3: Parameter inference from flow measurements
+Introduce viscosity inference and the role of known forcing.
+Lesson development is in progress.
+
+LESSON 4.4: Data and identifiability
+Explain which measurements constrain an inverse fluid problem.
+Lesson development is in progress.
+
+MODULE 5: Interpreting fluid surrogates
+Introduce appropriate comparisons and limits of a first model.
+
+LESSON 5.1: Field and integral error measures
+Distinguish pointwise errors from errors in flow-rate or force quantities.
+Lesson development is in progress.
+
+LESSON 5.2: Physical consistency checks
+Outline mass-balance, boundary and dimensional consistency checks.
+Lesson development is in progress.
+
+LESSON 5.3: Sensitivity to data and sampling
+Describe how measurement noise and residual sampling affect conclusions.
+Lesson development is in progress.
+
+LESSON 5.4: Scope of a first fluid model
+Summarize the assumptions and evaluation limits of reduced flow surrogates.
+Lesson development is in progress.
+
+CURRICULUM REFERENCES
+Advanced Fluid Mechanics: topic calendar
+MIT OpenCourseWare
+https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/pages/calendar/
+Parallel Computing and Scientific Machine Learning: course overview
+MIT course materials
+https://book.sciml.ai/course/
+Numerical Fluid Mechanics: lecture notes and references
+MIT OpenCourseWare
+https://ocw.mit.edu/courses/2-29-numerical-fluid-mechanics-spring-2015/pages/lecture-notes-and-references/

@@ -1,0 +1,110 @@
+Introduction to Quantum Algorithms
+Introductory
+MODULE AND LESSON OUTLINE DRAFT
+Lesson development is in progress.
+
+RECOMMENDED BACKGROUND
+Complex numbers, elementary probability, vectors, matrices and tensor products; qubit notation is introduced here.
+
+LEVEL SCOPE
+Introductory to this subject, with the stated background; advanced topics are conceptual orientations rather than full derivations.
+
+MODULE 1: States, circuits and measurement
+Introduce the representations and operations needed to understand small quantum algorithms.
+
+LESSON 1.1: Qubit states and complex amplitudes
+Relate state vectors to normalization and measurement probabilities.
+Lesson development is in progress.
+
+LESSON 1.2: Gates and composite systems
+Introduce unitary gates, tensor products and controlled operations.
+Lesson development is in progress.
+
+LESSON 1.3: Interference and phase kickback
+Describe how relative phases influence algorithmic measurement outcomes.
+Lesson development is in progress.
+
+LESSON 1.4: Entanglement and circuit interpretation
+Distinguish entangled states from classical correlations in simple circuits.
+Lesson development is in progress.
+
+MODULE 2: Oracles and reversible computation
+Outline the access assumptions behind elementary query algorithms.
+
+LESSON 2.1: Classical functions as quantum oracles
+Describe reversible representations of a specified function.
+Lesson development is in progress.
+
+LESSON 2.2: Ancillas and uncomputation
+Explain when temporary quantum information must be coherently removed before reuse or interference.
+Lesson development is in progress.
+
+LESSON 2.3: Deutsch and Deutsch–Jozsa algorithms
+Introduce promise problems and interference-based query reasoning.
+Lesson development is in progress.
+
+LESSON 2.4: Bernstein–Vazirani algorithm
+Outline hidden-string recovery and its classical query comparison.
+Lesson development is in progress.
+
+MODULE 3: Fourier methods and phase information
+Introduce Fourier transforms and eigenphase-estimation principles.
+
+LESSON 3.1: Discrete and quantum Fourier transforms
+Compare classical Fourier representations with their circuit counterpart.
+Lesson development is in progress.
+
+LESSON 3.2: Controlled powers and phase estimation
+Relate controlled unitary evolution and the inverse Fourier transform to eigenphase readout.
+Lesson development is in progress.
+
+LESSON 3.3: Order finding and Shor’s algorithm: orientation
+Outline the reduction from integer factorization to order finding and its modular-arithmetic costs.
+Lesson development is in progress.
+
+LESSON 3.4: Precision, overlap and success probability
+Distinguish phase resolution, finite measurement probability and the initial state’s eigenvector overlap.
+Lesson development is in progress.
+
+MODULE 4: Search and amplitude amplification
+Outline quantum search under explicit oracle assumptions.
+
+LESSON 4.1: Unstructured search
+Define the marked-item problem and appropriate classical controls.
+Lesson development is in progress.
+
+LESSON 4.2: Grover iterations
+Describe oracle phase marking and the diffusion operation.
+Lesson development is in progress.
+
+LESSON 4.3: Iteration count and success probability
+Explain why search performance depends on the number of iterations.
+Lesson development is in progress.
+
+LESSON 4.4: Access costs and limits
+Identify oracle construction and state-preparation costs in a search claim.
+Lesson development is in progress.
+
+MODULE 5: Estimating quantum quantities
+Introduce measurement-based estimation of overlaps and expectations.
+
+LESSON 5.1: Expectation values and sampling
+Relate observables to finite-shot estimators and uncertainty.
+Lesson development is in progress.
+
+LESSON 5.2: Hadamard-test principles
+Outline controlled-interference estimation of real or imaginary expectations.
+Lesson development is in progress.
+
+LESSON 5.3: Overlap estimation
+Compare SWAP-test and compute–uncompute overlap ideas.
+Lesson development is in progress.
+
+LESSON 5.4: Algorithm comparison and interpretation
+Distinguish finite circuit demonstrations from end-to-end computational advantage.
+Lesson development is in progress.
+
+CURRICULUM REFERENCES
+Fundamentals of quantum algorithms
+IBM Quantum Learning
+https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms

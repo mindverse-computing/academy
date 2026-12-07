@@ -1,0 +1,982 @@
+{
+  "schema_version": "1.0",
+  "scope": "Draft learning paths connecting course outlines; lesson development is in progress. Planned subjects are awaiting outlines.",
+  "paths": [
+    {
+      "id": "physics-ai-foundation",
+      "group": "physics-ai",
+      "title": "Physics AI Foundation",
+      "kind": "foundation",
+      "subject": null,
+      "foundation_subjects": [
+        "numerical-methods",
+        "physics-optimization",
+        "physics-simulation",
+        "physics-ai"
+      ],
+      "foundation": [
+        {
+          "subject": "numerical-methods",
+          "title": "Introduction to Numerical Methods",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "pages/physics-ai.html#numerical-methods"
+        },
+        {
+          "subject": "physics-optimization",
+          "title": "Introduction to Optimization",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "pages/physics-ai.html#physics-optimization"
+        },
+        {
+          "subject": "physics-simulation",
+          "title": "Introduction to Simulation",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "pages/physics-ai.html#physics-simulation"
+        },
+        {
+          "subject": "physics-ai",
+          "title": "Introduction to Physics AI Methods",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "physics-ai-methods",
+          "url": "courses/physics-ai/physics-ai-foundation/physics-ai-methods/index.html"
+        }
+      ],
+      "system": [],
+      "course_count": 4,
+      "available": 1,
+      "planned": 3,
+      "outcome": "Explore the introductory Foundation course outlines. Lesson development is in progress.",
+      "status": "includes-planned-courses"
+    },
+    {
+      "id": "physics-ai-fluid",
+      "group": "physics-ai",
+      "title": "Physics AI for Fluid Dynamics",
+      "kind": "system",
+      "subject": "fluid",
+      "foundation_subjects": [
+        "numerical-methods",
+        "physics-optimization",
+        "physics-simulation",
+        "physics-ai"
+      ],
+      "foundation": [
+        {
+          "subject": "numerical-methods",
+          "title": "Introduction to Numerical Methods",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "pages/physics-ai.html#numerical-methods"
+        },
+        {
+          "subject": "physics-optimization",
+          "title": "Introduction to Optimization",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "pages/physics-ai.html#physics-optimization"
+        },
+        {
+          "subject": "physics-simulation",
+          "title": "Introduction to Simulation",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "pages/physics-ai.html#physics-simulation"
+        },
+        {
+          "subject": "physics-ai",
+          "title": "Introduction to Physics AI Methods",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "physics-ai-methods",
+          "url": "courses/physics-ai/physics-ai-foundation/physics-ai-methods/index.html"
+        }
+      ],
+      "system": [
+        {
+          "subject": "fluid",
+          "title": "Introduction to Fluid Dynamics and Physics-Informed Learning",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "fluid-introductory",
+          "url": "courses/physics-ai/physics-ai-system/fluids/introductory/index.html"
+        },
+        {
+          "subject": "fluid",
+          "title": "Fluid Surrogates, Neural Operators and Numerical Verification",
+          "level": "Intermediate",
+          "status": "available",
+          "course_id": "fluid-intermediate",
+          "url": "courses/physics-ai/physics-ai-system/fluids/intermediate/index.html"
+        },
+        {
+          "subject": "fluid",
+          "title": "Advanced Fluid Modeling and Scientific Validation",
+          "level": "Advanced",
+          "status": "available",
+          "course_id": "fluid-advanced",
+          "url": "courses/physics-ai/physics-ai-system/fluids/advanced/index.html"
+        }
+      ],
+      "course_count": 7,
+      "available": 4,
+      "planned": 3,
+      "outcome": "Explore the planned module and lesson sequence for Fluid Dynamics. Lesson development is in progress.",
+      "status": "includes-planned-courses"
+    },
+    {
+      "id": "physics-ai-plasma",
+      "group": "physics-ai",
+      "title": "Physics AI for Plasma Dynamics",
+      "kind": "system",
+      "subject": "plasma",
+      "foundation_subjects": [
+        "numerical-methods",
+        "physics-optimization",
+        "physics-simulation",
+        "physics-ai"
+      ],
+      "foundation": [
+        {
+          "subject": "numerical-methods",
+          "title": "Introduction to Numerical Methods",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "pages/physics-ai.html#numerical-methods"
+        },
+        {
+          "subject": "physics-optimization",
+          "title": "Introduction to Optimization",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "pages/physics-ai.html#physics-optimization"
+        },
+        {
+          "subject": "physics-simulation",
+          "title": "Introduction to Simulation",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "pages/physics-ai.html#physics-simulation"
+        },
+        {
+          "subject": "physics-ai",
+          "title": "Introduction to Physics AI Methods",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "physics-ai-methods",
+          "url": "courses/physics-ai/physics-ai-foundation/physics-ai-methods/index.html"
+        }
+      ],
+      "system": [
+        {
+          "subject": "plasma",
+          "title": "Introduction to Plasma Dynamics and Physics-Informed Learning",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "plasma-introductory",
+          "url": "courses/physics-ai/physics-ai-system/plasma/introductory/index.html"
+        },
+        {
+          "subject": "plasma",
+          "title": "Plasma Surrogates, Inverse Problems and Neural Operators",
+          "level": "Intermediate",
+          "status": "available",
+          "course_id": "plasma-intermediate",
+          "url": "courses/physics-ai/physics-ai-system/plasma/intermediate/index.html"
+        },
+        {
+          "subject": "plasma",
+          "title": "Advanced Plasma Modeling and Integrated Simulation",
+          "level": "Advanced",
+          "status": "available",
+          "course_id": "plasma-advanced",
+          "url": "courses/physics-ai/physics-ai-system/plasma/advanced/index.html"
+        }
+      ],
+      "course_count": 7,
+      "available": 4,
+      "planned": 3,
+      "outcome": "Explore the planned module and lesson sequence for Plasma Dynamics. Lesson development is in progress.",
+      "status": "includes-planned-courses"
+    },
+    {
+      "id": "quantum-ai-foundation",
+      "group": "quantum-ai",
+      "title": "Quantum AI Foundation",
+      "kind": "foundation",
+      "subject": null,
+      "foundation_subjects": [
+        "quantum-algorithms",
+        "quantum-optimization",
+        "quantum-simulation",
+        "quantum-ml",
+        "error-correction",
+        "generative-quantum"
+      ],
+      "foundation": [
+        {
+          "subject": "quantum-algorithms",
+          "title": "Introduction to Quantum Algorithms",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "quantum-algorithms-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-algorithms/index.html"
+        },
+        {
+          "subject": "quantum-optimization",
+          "title": "Introduction to Quantum Optimization",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "quantum-optimization-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-optimization/index.html"
+        },
+        {
+          "subject": "quantum-simulation",
+          "title": "Introduction to Quantum Simulation",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "quantum-simulation-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-simulation/index.html"
+        },
+        {
+          "subject": "quantum-ml",
+          "title": "Introduction to Quantum Machine Learning",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "quantum-ml-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-machine-learning/index.html"
+        },
+        {
+          "subject": "error-correction",
+          "title": "Introduction to Quantum Error Correction",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "error-correction-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-error-correction/index.html"
+        },
+        {
+          "subject": "generative-quantum",
+          "title": "Introduction to Generative Quantum",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "generative-quantum-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/generative-quantum/index.html"
+        }
+      ],
+      "system": [],
+      "course_count": 6,
+      "available": 6,
+      "planned": 0,
+      "outcome": "Explore the introductory Foundation course outlines. Lesson development is in progress.",
+      "status": "curriculum-available"
+    },
+    {
+      "id": "quantum-ai-quantum-chemistry",
+      "group": "quantum-ai",
+      "title": "Quantum AI for Quantum Chemistry",
+      "kind": "system",
+      "subject": "quantum-chemistry",
+      "foundation_subjects": [
+        "quantum-algorithms",
+        "quantum-optimization",
+        "quantum-simulation",
+        "quantum-ml",
+        "error-correction",
+        "generative-quantum"
+      ],
+      "foundation": [
+        {
+          "subject": "quantum-algorithms",
+          "title": "Introduction to Quantum Algorithms",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "quantum-algorithms-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-algorithms/index.html"
+        },
+        {
+          "subject": "quantum-optimization",
+          "title": "Introduction to Quantum Optimization",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "quantum-optimization-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-optimization/index.html"
+        },
+        {
+          "subject": "quantum-simulation",
+          "title": "Introduction to Quantum Simulation",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "quantum-simulation-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-simulation/index.html"
+        },
+        {
+          "subject": "quantum-ml",
+          "title": "Introduction to Quantum Machine Learning",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "quantum-ml-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-machine-learning/index.html"
+        },
+        {
+          "subject": "error-correction",
+          "title": "Introduction to Quantum Error Correction",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "error-correction-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-error-correction/index.html"
+        },
+        {
+          "subject": "generative-quantum",
+          "title": "Introduction to Generative Quantum",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "generative-quantum-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/generative-quantum/index.html"
+        }
+      ],
+      "system": [
+        {
+          "subject": "quantum-chemistry",
+          "title": "Introduction to Computational Quantum Chemistry",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "quantum-chemistry-introductory",
+          "url": "courses/quantum-ai/quantum-ai-system/quantum-chemistry/introductory/index.html"
+        },
+        {
+          "subject": "quantum-chemistry",
+          "title": "Electronic Correlation, Active Spaces and Variational Algorithms",
+          "level": "Intermediate",
+          "status": "available",
+          "course_id": "quantum-chemistry-intermediate",
+          "url": "courses/quantum-ai/quantum-ai-system/quantum-chemistry/intermediate/index.html"
+        },
+        {
+          "subject": "quantum-chemistry",
+          "title": "Advanced Quantum Chemistry and Scientific Machine Learning",
+          "level": "Advanced",
+          "status": "available",
+          "course_id": "quantum-chemistry-advanced",
+          "url": "courses/quantum-ai/quantum-ai-system/quantum-chemistry/advanced/index.html"
+        }
+      ],
+      "course_count": 9,
+      "available": 9,
+      "planned": 0,
+      "outcome": "Explore the planned module and lesson sequence for Quantum Chemistry. Lesson development is in progress.",
+      "status": "curriculum-available"
+    },
+    {
+      "id": "quantum-ai-quantum-matter",
+      "group": "quantum-ai",
+      "title": "Quantum AI for Quantum Matter",
+      "kind": "system",
+      "subject": "quantum-matter",
+      "foundation_subjects": [
+        "quantum-algorithms",
+        "quantum-optimization",
+        "quantum-simulation",
+        "quantum-ml",
+        "error-correction",
+        "generative-quantum"
+      ],
+      "foundation": [
+        {
+          "subject": "quantum-algorithms",
+          "title": "Introduction to Quantum Algorithms",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "quantum-algorithms-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-algorithms/index.html"
+        },
+        {
+          "subject": "quantum-optimization",
+          "title": "Introduction to Quantum Optimization",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "quantum-optimization-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-optimization/index.html"
+        },
+        {
+          "subject": "quantum-simulation",
+          "title": "Introduction to Quantum Simulation",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "quantum-simulation-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-simulation/index.html"
+        },
+        {
+          "subject": "quantum-ml",
+          "title": "Introduction to Quantum Machine Learning",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "quantum-ml-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-machine-learning/index.html"
+        },
+        {
+          "subject": "error-correction",
+          "title": "Introduction to Quantum Error Correction",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "error-correction-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-error-correction/index.html"
+        },
+        {
+          "subject": "generative-quantum",
+          "title": "Introduction to Generative Quantum",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "generative-quantum-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/generative-quantum/index.html"
+        }
+      ],
+      "system": [
+        {
+          "subject": "quantum-matter",
+          "title": "Introduction to Computational Quantum Matter",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "quantum-matter-introductory",
+          "url": "courses/quantum-ai/quantum-ai-system/quantum-matter/introductory/index.html"
+        },
+        {
+          "subject": "quantum-matter",
+          "title": "Tensor Networks, Quantum Dynamics and Neural States",
+          "level": "Intermediate",
+          "status": "available",
+          "course_id": "quantum-matter-intermediate",
+          "url": "courses/quantum-ai/quantum-ai-system/quantum-matter/intermediate/index.html"
+        },
+        {
+          "subject": "quantum-matter",
+          "title": "Advanced Many-Body Modeling and Scientific Validation",
+          "level": "Advanced",
+          "status": "available",
+          "course_id": "quantum-matter-advanced",
+          "url": "courses/quantum-ai/quantum-ai-system/quantum-matter/advanced/index.html"
+        }
+      ],
+      "course_count": 9,
+      "available": 9,
+      "planned": 0,
+      "outcome": "Explore the planned module and lesson sequence for Quantum Matter. Lesson development is in progress.",
+      "status": "curriculum-available"
+    },
+    {
+      "id": "quantum-ai-quantum-fields",
+      "group": "quantum-ai",
+      "title": "Quantum AI for Quantum Fields",
+      "kind": "system",
+      "subject": "quantum-fields",
+      "foundation_subjects": [
+        "quantum-algorithms",
+        "quantum-optimization",
+        "quantum-simulation",
+        "quantum-ml",
+        "error-correction",
+        "generative-quantum"
+      ],
+      "foundation": [
+        {
+          "subject": "quantum-algorithms",
+          "title": "Introduction to Quantum Algorithms",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "quantum-algorithms-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-algorithms/index.html"
+        },
+        {
+          "subject": "quantum-optimization",
+          "title": "Introduction to Quantum Optimization",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "quantum-optimization-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-optimization/index.html"
+        },
+        {
+          "subject": "quantum-simulation",
+          "title": "Introduction to Quantum Simulation",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "quantum-simulation-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-simulation/index.html"
+        },
+        {
+          "subject": "quantum-ml",
+          "title": "Introduction to Quantum Machine Learning",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "quantum-ml-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-machine-learning/index.html"
+        },
+        {
+          "subject": "error-correction",
+          "title": "Introduction to Quantum Error Correction",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "error-correction-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-error-correction/index.html"
+        },
+        {
+          "subject": "generative-quantum",
+          "title": "Introduction to Generative Quantum",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "generative-quantum-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/generative-quantum/index.html"
+        }
+      ],
+      "system": [
+        {
+          "subject": "quantum-fields",
+          "title": "Quantum Fields · Introductory",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": "quantum-fields-introductory",
+          "url": "courses/quantum-ai/quantum-ai-system/quantum-fields/introductory/index.html"
+        },
+        {
+          "subject": "quantum-fields",
+          "title": "Quantum Fields · Intermediate",
+          "level": "Intermediate",
+          "status": "planned",
+          "course_id": "quantum-fields-intermediate",
+          "url": "courses/quantum-ai/quantum-ai-system/quantum-fields/intermediate/index.html"
+        },
+        {
+          "subject": "quantum-fields",
+          "title": "Quantum Fields · Advanced",
+          "level": "Advanced",
+          "status": "planned",
+          "course_id": "quantum-fields-advanced",
+          "url": "courses/quantum-ai/quantum-ai-system/quantum-fields/advanced/index.html"
+        }
+      ],
+      "course_count": 9,
+      "available": 6,
+      "planned": 3,
+      "outcome": "Planned subject. A course outline will be added later.",
+      "status": "includes-planned-courses"
+    },
+    {
+      "id": "bio-neuro-ai-foundation",
+      "group": "bio-neuro-ai",
+      "title": "Bio & Neuro AI Foundation",
+      "kind": "foundation",
+      "subject": null,
+      "foundation_subjects": [
+        "biophasor",
+        "neurophasor",
+        "regulatory-networks"
+      ],
+      "foundation": [
+        {
+          "subject": "biophasor",
+          "title": "Introduction to BioPhasor",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "pages/bio-neuro-ai.html#biophasor"
+        },
+        {
+          "subject": "neurophasor",
+          "title": "Introduction to NeuroPhasor",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "pages/bio-neuro-ai.html#neurophasor"
+        },
+        {
+          "subject": "regulatory-networks",
+          "title": "Introduction to Regulatory Networks",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "pages/bio-neuro-ai.html#regulatory-networks"
+        }
+      ],
+      "system": [],
+      "course_count": 3,
+      "available": 0,
+      "planned": 3,
+      "outcome": "Explore the introductory Foundation course outlines. Lesson development is in progress.",
+      "status": "includes-planned-courses"
+    },
+    {
+      "id": "bio-neuro-ai-omics",
+      "group": "bio-neuro-ai",
+      "title": "Bio & Neuro AI for Multi-Omics Integration",
+      "kind": "system",
+      "subject": "omics",
+      "foundation_subjects": [
+        "biophasor",
+        "neurophasor",
+        "regulatory-networks"
+      ],
+      "foundation": [
+        {
+          "subject": "biophasor",
+          "title": "Introduction to BioPhasor",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "pages/bio-neuro-ai.html#biophasor"
+        },
+        {
+          "subject": "neurophasor",
+          "title": "Introduction to NeuroPhasor",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "pages/bio-neuro-ai.html#neurophasor"
+        },
+        {
+          "subject": "regulatory-networks",
+          "title": "Introduction to Regulatory Networks",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "pages/bio-neuro-ai.html#regulatory-networks"
+        }
+      ],
+      "system": [
+        {
+          "subject": "omics",
+          "title": "Introduction to Multi-Omics Analysis",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "omics-introductory",
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-system/multi-omics-integration/introductory/index.html"
+        },
+        {
+          "subject": "omics",
+          "title": "Statistical and Machine Learning Methods for Multi-Omics Integration",
+          "level": "Intermediate",
+          "status": "available",
+          "course_id": "omics-intermediate",
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-system/multi-omics-integration/intermediate/index.html"
+        },
+        {
+          "subject": "omics",
+          "title": "Advanced Multi-Omics Models and Perturbation Prediction",
+          "level": "Advanced",
+          "status": "available",
+          "course_id": "omics-advanced",
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-system/multi-omics-integration/advanced/index.html"
+        }
+      ],
+      "course_count": 6,
+      "available": 3,
+      "planned": 3,
+      "outcome": "Explore the planned module and lesson sequence for Multi-Omics Integration. Lesson development is in progress.",
+      "status": "includes-planned-courses"
+    },
+    {
+      "id": "bio-neuro-ai-bci",
+      "group": "bio-neuro-ai",
+      "title": "Bio & Neuro AI for Brain Computer Interface",
+      "kind": "system",
+      "subject": "bci",
+      "foundation_subjects": [
+        "biophasor",
+        "neurophasor",
+        "regulatory-networks"
+      ],
+      "foundation": [
+        {
+          "subject": "biophasor",
+          "title": "Introduction to BioPhasor",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "pages/bio-neuro-ai.html#biophasor"
+        },
+        {
+          "subject": "neurophasor",
+          "title": "Introduction to NeuroPhasor",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "pages/bio-neuro-ai.html#neurophasor"
+        },
+        {
+          "subject": "regulatory-networks",
+          "title": "Introduction to Regulatory Networks",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "pages/bio-neuro-ai.html#regulatory-networks"
+        }
+      ],
+      "system": [
+        {
+          "subject": "bci",
+          "title": "Introduction to Brain Computer Interface",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "bci-introductory",
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-system/brain-computer-interface/introductory/index.html"
+        },
+        {
+          "subject": "bci",
+          "title": "Signal Processing, Statistical Learning and BCI Transfer",
+          "level": "Intermediate",
+          "status": "available",
+          "course_id": "bci-intermediate",
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-system/brain-computer-interface/intermediate/index.html"
+        },
+        {
+          "subject": "bci",
+          "title": "Advanced Neural Decoding and Adaptive BCI Systems",
+          "level": "Advanced",
+          "status": "available",
+          "course_id": "bci-advanced",
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-system/brain-computer-interface/advanced/index.html"
+        }
+      ],
+      "course_count": 6,
+      "available": 3,
+      "planned": 3,
+      "outcome": "Explore the planned module and lesson sequence for Brain Computer Interface. Lesson development is in progress.",
+      "status": "includes-planned-courses"
+    },
+    {
+      "id": "finance-foundation",
+      "group": "finance",
+      "title": "Econophysics AI Foundation",
+      "kind": "foundation",
+      "subject": null,
+      "foundation_subjects": [
+        "econometrics",
+        "options",
+        "portfolio"
+      ],
+      "foundation": [
+        {
+          "subject": "econometrics",
+          "title": "Introduction to Econometrics",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "pages/econophysics-ai.html#econometrics"
+        },
+        {
+          "subject": "options",
+          "title": "Introduction to Derivative Pricing",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "options-introductory",
+          "url": "courses/econophysics-ai/econophysics-ai-foundation/derivative-pricing/index.html"
+        },
+        {
+          "subject": "portfolio",
+          "title": "Introduction to Portfolio Optimization",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "portfolio-introductory",
+          "url": "courses/econophysics-ai/econophysics-ai-foundation/portfolio-optimization/index.html"
+        }
+      ],
+      "system": [],
+      "course_count": 3,
+      "available": 2,
+      "planned": 1,
+      "outcome": "Explore the introductory Foundation course outlines. Lesson development is in progress.",
+      "status": "includes-planned-courses"
+    },
+    {
+      "id": "finance-market",
+      "group": "finance",
+      "title": "Econophysics AI for Market Surrogates",
+      "kind": "system",
+      "subject": "market",
+      "foundation_subjects": [
+        "econometrics",
+        "options",
+        "portfolio"
+      ],
+      "foundation": [
+        {
+          "subject": "econometrics",
+          "title": "Introduction to Econometrics",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "pages/econophysics-ai.html#econometrics"
+        },
+        {
+          "subject": "options",
+          "title": "Introduction to Derivative Pricing",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "options-introductory",
+          "url": "courses/econophysics-ai/econophysics-ai-foundation/derivative-pricing/index.html"
+        },
+        {
+          "subject": "portfolio",
+          "title": "Introduction to Portfolio Optimization",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "portfolio-introductory",
+          "url": "courses/econophysics-ai/econophysics-ai-foundation/portfolio-optimization/index.html"
+        }
+      ],
+      "system": [
+        {
+          "subject": "market",
+          "title": "Introduction to Market Surrogates",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "market-introductory",
+          "url": "courses/econophysics-ai/econophysics-ai-system/market-surrogates/introductory/index.html"
+        },
+        {
+          "subject": "market",
+          "title": "Econometric, Agent-Based and Learned Market Models",
+          "level": "Intermediate",
+          "status": "available",
+          "course_id": "market-intermediate",
+          "url": "courses/econophysics-ai/econophysics-ai-system/market-surrogates/intermediate/index.html"
+        },
+        {
+          "subject": "market",
+          "title": "Advanced Market Simulation and Scenario Analysis",
+          "level": "Advanced",
+          "status": "available",
+          "course_id": "market-advanced",
+          "url": "courses/econophysics-ai/econophysics-ai-system/market-surrogates/advanced/index.html"
+        }
+      ],
+      "course_count": 6,
+      "available": 5,
+      "planned": 1,
+      "outcome": "Explore the planned module and lesson sequence for Market Surrogates. Lesson development is in progress.",
+      "status": "includes-planned-courses"
+    },
+    {
+      "id": "finance-futures",
+      "group": "finance",
+      "title": "Econophysics AI for Futures & Systematic Trading",
+      "kind": "system",
+      "subject": "futures",
+      "foundation_subjects": [
+        "econometrics",
+        "options",
+        "portfolio"
+      ],
+      "foundation": [
+        {
+          "subject": "econometrics",
+          "title": "Introduction to Econometrics",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "pages/econophysics-ai.html#econometrics"
+        },
+        {
+          "subject": "options",
+          "title": "Introduction to Derivative Pricing",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "options-introductory",
+          "url": "courses/econophysics-ai/econophysics-ai-foundation/derivative-pricing/index.html"
+        },
+        {
+          "subject": "portfolio",
+          "title": "Introduction to Portfolio Optimization",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "portfolio-introductory",
+          "url": "courses/econophysics-ai/econophysics-ai-foundation/portfolio-optimization/index.html"
+        }
+      ],
+      "system": [
+        {
+          "subject": "futures",
+          "title": "Introduction to Futures and Systematic Trading",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "futures-introductory",
+          "url": "courses/econophysics-ai/econophysics-ai-system/futures-systematic-trading/introductory/index.html"
+        },
+        {
+          "subject": "futures",
+          "title": "Time-Series Learning for Systematic Futures Research",
+          "level": "Intermediate",
+          "status": "available",
+          "course_id": "futures-intermediate",
+          "url": "courses/econophysics-ai/econophysics-ai-system/futures-systematic-trading/intermediate/index.html"
+        },
+        {
+          "subject": "futures",
+          "title": "Advanced Execution, Reinforcement Learning and Futures Systems",
+          "level": "Advanced",
+          "status": "available",
+          "course_id": "futures-advanced",
+          "url": "courses/econophysics-ai/econophysics-ai-system/futures-systematic-trading/advanced/index.html"
+        }
+      ],
+      "course_count": 6,
+      "available": 5,
+      "planned": 1,
+      "outcome": "Explore the planned module and lesson sequence for Futures & Systematic Trading. Lesson development is in progress.",
+      "status": "includes-planned-courses"
+    },
+    {
+      "id": "math-ai-foundation",
+      "group": "math-ai",
+      "title": "Math AI Foundation",
+      "kind": "foundation",
+      "subject": null,
+      "foundation_subjects": [
+        "mathematical-structure-tactics",
+        "modern-algebra",
+        "topology"
+      ],
+      "foundation": [
+        {
+          "subject": "mathematical-structure-tactics",
+          "title": "Introduction to Mathematical Structure and Tactics",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "pages/math-ai.html#mathematical-structure-tactics"
+        },
+        {
+          "subject": "modern-algebra",
+          "title": "Introduction to Modern Algebra",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "pages/math-ai.html#modern-algebra"
+        },
+        {
+          "subject": "topology",
+          "title": "Introduction to Topology",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "pages/math-ai.html#topology"
+        }
+      ],
+      "system": [],
+      "course_count": 3,
+      "available": 0,
+      "planned": 3,
+      "outcome": "Explore the introductory Foundation course outlines. Lesson development is in progress.",
+      "status": "includes-planned-courses"
+    }
+  ]
+}

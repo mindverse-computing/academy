@@ -1,0 +1,119 @@
+Plasma Surrogates, Inverse Problems and Neural Operators
+Intermediate
+MODULE AND LESSON OUTLINE DRAFT
+Lesson development is in progress.
+
+RECOMMENDED BACKGROUND
+The corresponding introductory subject outline, plus numerical linear algebra, statistical estimation and basic machine-learning concepts.
+
+LEVEL SCOPE
+Method-comparison level: connect physical or statistical assumptions to representations, numerical choices and independent evaluation.
+
+MODULE 1: Plasma model specification
+Connect physical approximations to computational and observation models.
+
+LESSON 1.1: MHD equilibrium and linear stability
+Distinguish force-balanced states from the growth or oscillation of small perturbations.
+Lesson development is in progress.
+
+LESSON 1.2: Vlasov–Poisson and particle-in-cell references
+Compare distribution-based evolution and particle sampling, including grid, particle and time-step errors.
+Lesson development is in progress.
+
+LESSON 1.3: Geometry and magnetic coordinates
+Outline geometry, topology and boundary information needed by a model.
+Lesson development is in progress.
+
+LESSON 1.4: Numerical references and error budgets
+Separate physical approximation from numerical discretization error.
+Lesson development is in progress.
+
+MODULE 2: Physics-informed plasma learning
+Outline constrained field learning for forward and inverse tasks.
+
+LESSON 2.1: Coupled field residuals
+Describe compatible residuals for multiple plasma variables.
+Lesson development is in progress.
+
+LESSON 2.2: Boundary and interface conditions
+Compare enforcement strategies for physical boundaries and interfaces.
+Lesson development is in progress.
+
+LESSON 2.3: Inverse equilibrium problems
+Relate magnetic or other observations to equilibrium reconstruction.
+Lesson development is in progress.
+
+LESSON 2.4: Diagnostic observation operators
+Explain the mapping from modeled states to measured signals.
+Lesson development is in progress.
+
+MODULE 3: Plasma operators and representations
+Study surrogates for families of plasma evolution problems.
+
+LESSON 3.1: Neural operator formulations
+Define inputs, outputs and conditions for a plasma solution operator.
+Lesson development is in progress.
+
+LESSON 3.2: Spectral operators for coupled fields
+Outline Fourier representations and their geometric assumptions.
+Lesson development is in progress.
+
+LESSON 3.3: Meshes and graph representations
+Describe geometric learning on nonuniform plasma discretizations.
+Lesson development is in progress.
+
+LESSON 3.4: Transport closures and kinetic surrogate targets
+Separate predicted fluxes, transport coefficients and distribution functions with their physical constraints.
+Lesson development is in progress.
+
+MODULE 4: Learning and experimental design
+Organize fitting and validation around physically meaningful regimes.
+
+LESSON 4.1: Training distributions and physical coverage
+Define parameter, forcing and initial-condition coverage.
+Lesson development is in progress.
+
+LESSON 4.2: Sampling and adaptive refinement
+Outline spatial, temporal and residual-based sampling strategies.
+Lesson development is in progress.
+
+LESSON 4.3: Identifiability and inverse regularization
+Assess constraints on unknown parameters from available observations.
+Lesson development is in progress.
+
+LESSON 4.4: Framework and solver integration
+Describe a compatible PhysicsNeMo or solver–surrogate workflow.
+Lesson development is in progress.
+
+MODULE 5: Plasma surrogate assessment
+Plan controlled checks of dynamical and physical reliability.
+
+LESSON 5.1: Held-out regime evaluation
+Separate interpolation from transfer across physical regimes.
+Lesson development is in progress.
+
+LESSON 5.2: Rollouts and stability
+Assess accumulated error in predicted plasma evolution.
+Lesson development is in progress.
+
+LESSON 5.3: Conservation and field constraints
+Outline balance-law and electromagnetic consistency checks.
+Lesson development is in progress.
+
+LESSON 5.4: Diagnostic and uncertainty comparisons
+Compare observable predictions with independent references and uncertainties.
+Lesson development is in progress.
+
+CURRICULUM REFERENCES
+Introduction to Plasma Physics I: syllabus and calendar
+MIT OpenCourseWare
+https://ocw.mit.edu/courses/22-611j-introduction-to-plasma-physics-i-fall-2006/pages/syllabus/
+Parallel Computing and Scientific Machine Learning: course overview
+MIT course materials
+https://book.sciml.ai/course/
+NVIDIA PhysicsNeMo Framework
+NVIDIA
+https://docs.nvidia.com/physicsnemo/latest/
+Nuclear Science and Engineering: plasma subjects
+MIT course catalog
+https://websis.mit.edu/catalog/m22c.html

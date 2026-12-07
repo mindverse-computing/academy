@@ -1,0 +1,113 @@
+Introduction to Quantum Machine Learning
+Introductory
+MODULE AND LESSON OUTLINE DRAFT
+Lesson development is in progress.
+
+RECOMMENDED BACKGROUND
+Basic supervised learning, probability and linear algebra, plus qubits, circuits and measurement.
+
+LEVEL SCOPE
+Introductory to this subject, with the stated background; advanced topics are conceptual orientations rather than full derivations.
+
+MODULE 1: Learning tasks and quantum representations
+Introduce the information and evaluation assumptions behind quantum learning models.
+
+LESSON 1.1: Supervised learning foundations
+Define inputs, targets, losses and independent evaluation splits.
+Lesson development is in progress.
+
+LESSON 1.2: Quantum states as feature representations
+Relate classical data to a chosen quantum-state encoding.
+Lesson development is in progress.
+
+LESSON 1.3: Basis, angle and amplitude encodings
+Compare retained information and state-preparation requirements.
+Lesson development is in progress.
+
+LESSON 1.4: Data access and computational cost
+Identify which input and readout costs a learning claim must include.
+Lesson development is in progress.
+
+MODULE 2: Variational prediction models
+Outline parameterized circuits used as trainable predictors.
+
+LESSON 2.1: Parameterized quantum circuits
+Describe trainable rotations and entangling structures.
+Lesson development is in progress.
+
+LESSON 2.2: Expectation-based predictors
+Relate measured observables to real-valued model outputs.
+Lesson development is in progress.
+
+LESSON 2.3: Sampling and probability readouts
+Describe class probabilities derived from circuit measurement outcomes.
+Lesson development is in progress.
+
+LESSON 2.4: Hybrid classical–quantum models
+Outline the interaction of classical preprocessing and quantum components.
+Lesson development is in progress.
+
+MODULE 3: Quantum kernel methods
+Introduce overlap-based similarities and classical learning with quantum features.
+
+LESSON 3.1: Fidelity kernels
+Define similarity through overlap between encoded quantum states.
+Lesson development is in progress.
+
+LESSON 3.2: Kernel estimation and matrix validity
+Outline finite-shot uncertainty and checks of symmetry and positive semidefiniteness in estimated kernels.
+Lesson development is in progress.
+
+LESSON 3.3: Classification with quantum kernels
+Describe a classical support-vector classifier using estimated similarities.
+Lesson development is in progress.
+
+LESSON 3.4: Regression and generalization
+Outline kernel regression and independent predictive evaluation.
+Lesson development is in progress.
+
+MODULE 4: Training and uncertainty
+Introduce the optimization and statistical issues of measured models.
+
+LESSON 4.1: Parameter-shift differentiation
+Describe circuit-gradient estimation under valid shift-rule assumptions.
+Lesson development is in progress.
+
+LESSON 4.2: Classical losses and gradient flow
+Relate circuit outputs to the final supervised-learning objective.
+Lesson development is in progress.
+
+LESSON 4.3: Shot noise and optimization variability
+Distinguish measurement uncertainty from optimizer and initialization effects.
+Lesson development is in progress.
+
+LESSON 4.4: Trainability and gradient concentration
+Introduce barren plateaus conceptually and separate vanishing gradients from measurement and optimization noise.
+Lesson development is in progress.
+
+MODULE 5: Comparisons and limitations
+Plan controlled assessment of small quantum learning studies.
+
+LESSON 5.1: Matched classical baselines
+Choose classical controls with comparable data and tuning budgets.
+Lesson development is in progress.
+
+LESSON 5.2: Cross-validation and leakage
+Separate feature construction, selection and final evaluation.
+Lesson development is in progress.
+
+LESSON 5.3: Capacity, encoding and resource sensitivity
+Distinguish model expressivity from useful generalization and account for encoding and readout costs.
+Lesson development is in progress.
+
+LESSON 5.4: Interpreting quantum-learning evidence
+Distinguish a useful finite model from a general advantage claim.
+Lesson development is in progress.
+
+CURRICULUM REFERENCES
+Introduction to quantum machine learning
+IBM Quantum Learning
+https://quantum.cloud.ibm.com/learning/en/courses/quantum-machine-learning/introduction
+Variational algorithm design: variational algorithms
+IBM Quantum Learning
+https://quantum.cloud.ibm.com/learning/en/courses/variational-algorithm-design/variational-algorithms

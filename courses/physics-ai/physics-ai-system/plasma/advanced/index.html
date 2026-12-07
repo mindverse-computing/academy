@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><script id="site-tag-bootstrap" data-google-tag="GT-K8DQBD5J" data-tag-manager="GTM-5FLHSQXH">
+      (() => {
+        window.dataLayer = window.dataLayer || [];
+        window.gtag =
+          window.gtag ||
+          function () {
+            window.dataLayer.push(arguments);
+          };
+        gtag('consent', 'default', {
+          ad_storage: 'denied',
+          ad_user_data: 'denied',
+          ad_personalization: 'denied',
+          analytics_storage: 'denied',
+        });
+
+        // Local files and development hosts must not create production analytics.
+        if (!['mindversecomputing.com', 'www.mindversecomputing.com'].includes(location.hostname) || !(location.pathname === '/academy' || location.pathname.startsWith('/academy/')))
+          return;
+        const { googleTag, tagManager } = document.currentScript.dataset;
+        // Contact-page query strings can contain free-text topics; omit them.
+        let referrer = '';
+        try {
+          const previous = new URL(document.referrer);
+          referrer = previous.origin + previous.pathname;
+        } catch {}
+        gtag('set', {
+          site_area: 'academy',
+          page_location: location.origin + location.pathname,
+          page_referrer: referrer,
+        });
+        gtag('js', new Date());
+        gtag('config', googleTag);
+
+        const google = document.createElement('script');
+        google.async = true;
+        google.src = 'https://www.googletagmanager.com/gtag/js?id=' + googleTag;
+        document.head.appendChild(google);
+
+        window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
+        const manager = document.createElement('script');
+        manager.async = true;
+        manager.src = 'https://www.googletagmanager.com/gtm.js?id=' + tagManager;
+        document.head.appendChild(manager);
+      })();
+    </script>
+
+<meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#090c10"/><meta name="author" content="Mindverse Academy"/><meta name="referrer" content="strict-origin-when-cross-origin"/>
+<title>Advanced Plasma Modeling and Integrated Simulation — Mindverse Academy</title><meta name="description" content="Outline kinetic reductions, instability and reconnection, multiscale coupling, learned plasma components and inference or control interfaces."/>
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"/>
+<link rel="canonical" href="https://www.mindversecomputing.com/academy/courses/physics-ai/physics-ai-system/plasma/advanced/"/>
+<meta property="og:type" content="website"/><meta property="og:site_name" content="Mindverse Academy"/><meta property="og:title" content="Advanced Plasma Modeling and Integrated Simulation"/><meta property="og:description" content="Outline kinetic reductions, instability and reconnection, multiscale coupling, learned plasma components and inference or control interfaces."/><meta property="og:url" content="https://www.mindversecomputing.com/academy/courses/physics-ai/physics-ai-system/plasma/advanced/"/><meta property="og:image" content="https://www.mindversecomputing.com/academy/assets/images/physics/fluid-dynamics.jpg"/><meta property="og:image:alt" content="Representative scientific modeling illustration"/><meta property="og:locale" content="en_US"/>
+<meta name="twitter:card" content="summary_large_image"/><meta name="twitter:site" content="@MindverseX"/><meta name="twitter:creator" content="@MindverseX"/><meta name="twitter:title" content="Advanced Plasma Modeling and Integrated Simulation"/><meta name="twitter:description" content="Outline kinetic reductions, instability and reconnection, multiscale coupling, learned plasma components and inference or control interfaces."/><meta name="twitter:image" content="https://www.mindversecomputing.com/academy/assets/images/physics/fluid-dynamics.jpg"/>
+<link rel="icon" href="../../../../../assets/images/favicon-32.png" type="image/png"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/><link rel="stylesheet" href="../../../../../assets/css/academy.css"/>
+
+
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "name": "Mindverse Academy",
+  "url": "https://www.mindversecomputing.com/academy/",
+  "logo": "https://www.mindversecomputing.com/academy/images/brand-mark.png",
+  "parentOrganization": {
+    "@type": "Organization",
+    "name": "Mindverse Computing"
+  },
+  "description": "Introductory foundations and specialist courses within Physics AI, Quantum AI, Bio & Neuro AI, Econophysics AI and Math AI.",
+  "sameAs": [
+    "https://x.com/MindverseX",
+    "https://www.linkedin.com/company/mindverse-computing",
+    "https://www.youtube.com/@mindversecomputing",
+    "https://www.facebook.com/MindverseComputing"
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "learning enquiries",
+    "url": "https://www.mindversecomputing.com/academy/contact.html"
+  }
+}</script><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "Advanced Plasma Modeling and Integrated Simulation",
+  "description": "Outline kinetic reductions, instability and reconnection, multiscale coupling, learned plasma components and inference or control interfaces.",
+  "educationalLevel": "Advanced",
+  "creativeWorkStatus": "In progress",
+  "hasPart": [
+    {
+      "@type": "LearningResource",
+      "name": "Kinetic reductions, instabilities and reconnection",
+      "description": "Specify advanced plasma descriptions through their ordering assumptions and retained mechanisms.",
+      "learningResourceType": "Module outline",
+      "hasPart": [
+        {
+          "@type": "LearningResource",
+          "name": "Vlasov and collisional kinetic models",
+          "description": "Contrast collisionless evolution with collisional relaxation and conservation requirements for collision operators.",
+          "learningResourceType": "Lesson outline",
+          "creativeWorkStatus": "In progress"
+        },
+        {
+          "@type": "LearningResource",
+          "name": "Drift-kinetic and gyrokinetic ordering",
+          "description": "Identify scale-separation assumptions and the degrees of freedom removed by kinetic reduction.",
+          "learningResourceType": "Lesson outline",
+          "creativeWorkStatus": "In progress"
+        },
+        {
+          "@type": "LearningResource",
+          "name": "Instabilities and turbulent transport",
+          "description": "Relate linear growth and nonlinear saturation to transport observables and reference simulations.",
+          "learningResourceType": "Lesson outline",
+          "creativeWorkStatus": "In progress"
+        },
+        {
+          "@type": "LearningResource",
+          "name": "Magnetic reconnection and model limits",
+          "description": "Distinguish ideal flux conservation from nonideal mechanisms enabling magnetic-topology changes.",
+          "learningResourceType": "Lesson outline",
+          "creativeWorkStatus": "In progress"
+        }
+      ]
+    },
+    {
+      "@type": "LearningResource",
+      "name": "Multiscale model composition",
+      "description": "Outline scientifically compatible coupling of plasma components.",
+      "learningResourceType": "Module outline",
+      "hasPart": [
+        {
+          "@type": "LearningResource",
+          "name": "State and unit compatibility",
+          "description": "Specify shared variables, normalization and coordinate conventions.",
+          "learningResourceType": "Lesson outline",
+          "creativeWorkStatus": "In progress"
+        },
+        {
+          "@type": "LearningResource",
+          "name": "Fluxes and conservative coupling",
+          "description": "Describe particle, momentum and energy exchanges between components.",
+          "learningResourceType": "Lesson outline",
+          "creativeWorkStatus": "In progress"
+        },
+        {
+          "@type": "LearningResource",
+          "name": "Time-scale separation",
+          "description": "Assess reduced closures and multirate coupling assumptions.",
+          "learningResourceType": "Lesson outline",
+          "creativeWorkStatus": "In progress"
+        },
+        {
+          "@type": "LearningResource",
+          "name": "Heating, transport and diagnostic coupling",
+          "description": "Relate source deposition, evolving transport and diagnostic observation operators in an integrated simulation.",
+          "learningResourceType": "Lesson outline",
+          "creativeWorkStatus": "In progress"
+        }
+      ]
+    },
+    {
+      "@type": "LearningResource",
+      "name": "Learned models and transfer",
+      "description": "Study adaptation and use of surrogate components in plasma systems.",
+      "learningResourceType": "Module outline",
+      "hasPart": [
+        {
+          "@type": "LearningResource",
+          "name": "Domain-specific representation learning",
+          "description": "Examine how plasma fields and observations enter learned representations.",
+          "learningResourceType": "Lesson outline",
+          "creativeWorkStatus": "In progress"
+        },
+        {
+          "@type": "LearningResource",
+          "name": "Pretrained continuum-model adaptation",
+          "description": "Outline task-specific checks before transferring a foundation model.",
+          "learningResourceType": "Lesson outline",
+          "creativeWorkStatus": "In progress"
+        },
+        {
+          "@type": "LearningResource",
+          "name": "Data coverage and active simulation",
+          "description": "Describe selection of informative simulation conditions.",
+          "learningResourceType": "Lesson outline",
+          "creativeWorkStatus": "In progress"
+        },
+        {
+          "@type": "LearningResource",
+          "name": "Transfer across operating regimes and devices",
+          "description": "Separate changes in plasma parameters from changes in device geometry, diagnostics and boundary conditions.",
+          "learningResourceType": "Lesson outline",
+          "creativeWorkStatus": "In progress"
+        }
+      ]
+    },
+    {
+      "@type": "LearningResource",
+      "name": "Inference and control interfaces",
+      "description": "Connect plasma predictions to observation and decision models.",
+      "learningResourceType": "Module outline",
+      "hasPart": [
+        {
+          "@type": "LearningResource",
+          "name": "Diagnostic state estimation",
+          "description": "Outline reconstruction of states from indirect or sparse measurements.",
+          "learningResourceType": "Lesson outline",
+          "creativeWorkStatus": "In progress"
+        },
+        {
+          "@type": "LearningResource",
+          "name": "Uncertainty across coupled components",
+          "description": "Track observation, parameter and surrogate uncertainty.",
+          "learningResourceType": "Lesson outline",
+          "creativeWorkStatus": "In progress"
+        },
+        {
+          "@type": "LearningResource",
+          "name": "Control-oriented reduced models",
+          "description": "Distinguish predictive accuracy from suitability for closed-loop use.",
+          "learningResourceType": "Lesson outline",
+          "creativeWorkStatus": "In progress"
+        },
+        {
+          "@type": "LearningResource",
+          "name": "Constraints and operating envelopes",
+          "description": "Identify physical limits and failure conditions for proposed control studies.",
+          "learningResourceType": "Lesson outline",
+          "creativeWorkStatus": "In progress"
+        }
+      ]
+    },
+    {
+      "@type": "LearningResource",
+      "name": "Validation and scientific updates",
+      "description": "Plan reproducible assessment of an evolving plasma-modeling system.",
+      "learningResourceType": "Module outline",
+      "hasPart": [
+        {
+          "@type": "LearningResource",
+          "name": "Coupled and long-horizon tests",
+          "description": "Assess balance laws and dynamical behavior at system level.",
+          "learningResourceType": "Lesson outline",
+          "creativeWorkStatus": "In progress"
+        },
+        {
+          "@type": "LearningResource",
+          "name": "Continual adaptation and forgetting",
+          "description": "Compare improvements on new regimes with retention on earlier ones.",
+          "learningResourceType": "Lesson outline",
+          "creativeWorkStatus": "In progress"
+        },
+        {
+          "@type": "LearningResource",
+          "name": "Reproducible scientific records",
+          "description": "Identify model, data and configuration versions needed for comparisons.",
+          "learningResourceType": "Lesson outline",
+          "creativeWorkStatus": "In progress"
+        },
+        {
+          "@type": "LearningResource",
+          "name": "Limits of device-level interpretation",
+          "description": "Distinguish reduced simulation evidence from experimental device validation.",
+          "learningResourceType": "Lesson outline",
+          "creativeWorkStatus": "In progress"
+        }
+      ]
+    }
+  ]
+}</script>
+<script defer src="../../../../../assets/js/academy-analytics.js"></script><script defer src="../../../../../assets/js/subscription-service.js"></script><script defer src="../../../../../assets/js/academy.js"></script><link rel="stylesheet" href="../../../../../assets/css/workspace-academy.css"><link rel="stylesheet" href="../../../../../assets/vendor/katex/katex.min.css"><script defer src="../../../../../assets/vendor/katex/katex.min.js"></script><script defer src="../../../../../assets/vendor/katex/contrib/auto-render.min.js"></script><script defer src="../../../../../assets/js/workspace-academy.js"></script></head>
+<body><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5FLHSQXH" height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager" aria-hidden="true"></iframe></noscript>
+<a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="container nav-wrap"><a class="brand" href="../../../../../index.html"><img src="../../../../../assets/images/brand-mark.png" width="36" height="36" alt=""><span class="brand-name">Mindverse <strong>Academy</strong></span></a><button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button><nav class="main-nav academy-main-nav" id="main-nav" aria-label="Main navigation"><div class="academy-category-navigation"><details class="academy-category-dropdown" data-nav-category="physics-ai" data-theme="physics"><summary>Physics AI</summary><div class="academy-dropdown-panel"><p class="category-overview-link"><a class="text-link" href="../../../../../pages/physics-ai.html">View all Physics AI courses</a></p><div class="academy-dropdown-columns"><section class="academy-dropdown-column" aria-labelledby="topnav-physics-ai-foundation"><h2 id="topnav-physics-ai-foundation">Physics AI Foundations</h2><ul><li><a data-nav-subject="numerical-methods" href="../../../../../pages/physics-ai.html#numerical-methods"><span>Numerical Methods</span><span class="nav-planned">Planned</span></a></li><li><a data-nav-subject="physics-optimization" href="../../../../../pages/physics-ai.html#physics-optimization"><span>Optimization</span><span class="nav-planned">Planned</span></a></li><li><a data-nav-subject="physics-simulation" href="../../../../../pages/physics-ai.html#physics-simulation"><span>Simulation</span><span class="nav-planned">Planned</span></a></li><li><a data-nav-subject="physics-ai" href="../../../../../pages/physics-ai.html#subject-physics-ai"><span>Physics AI Methods</span></a></li></ul></section><section class="academy-dropdown-column" aria-labelledby="topnav-physics-ai-specialization"><h2 id="topnav-physics-ai-specialization">Physical systems</h2><ul><li><a data-nav-subject="fluid" href="../../../../../pages/physics-ai.html#fluid"><span>Fluid Dynamics</span></a></li><li><a data-nav-subject="plasma" href="../../../../../pages/physics-ai.html#plasma"><span>Plasma Dynamics</span></a></li><li><a data-nav-subject="thermal" href="../../../../../pages/physics-ai.html#thermal"><span>Thermal Physics</span><span class="nav-planned">Planned</span></a></li><li><a data-nav-subject="electrodynamics" href="../../../../../pages/physics-ai.html#electrodynamics"><span>Electrodynamics</span><span class="nav-planned">Planned</span></a></li></ul></section></div></div></details><details class="academy-category-dropdown" data-nav-category="quantum-ai" data-theme="quantum"><summary>Quantum AI</summary><div class="academy-dropdown-panel"><p class="category-overview-link"><a class="text-link" href="../../../../../pages/quantum-ai.html">View all Quantum AI courses</a></p><div class="academy-dropdown-columns"><section class="academy-dropdown-column" aria-labelledby="topnav-quantum-ai-foundation"><h2 id="topnav-quantum-ai-foundation">Quantum AI Foundations</h2><ul><li><a data-nav-subject="quantum-algorithms" href="../../../../../pages/quantum-ai.html#quantum-algorithms"><span>Quantum Algorithms</span></a></li><li><a data-nav-subject="quantum-optimization" href="../../../../../pages/quantum-ai.html#quantum-optimization"><span>Quantum Optimization</span></a></li><li><a data-nav-subject="quantum-simulation" href="../../../../../pages/quantum-ai.html#quantum-simulation"><span>Quantum Simulation</span></a></li><li><a data-nav-subject="quantum-ml" href="../../../../../pages/quantum-ai.html#quantum-ml"><span>Quantum Machine Learning</span></a></li><li><a data-nav-subject="error-correction" href="../../../../../pages/quantum-ai.html#error-correction"><span>Quantum Error Correction</span></a></li><li><a data-nav-subject="generative-quantum" href="../../../../../pages/quantum-ai.html#generative-quantum"><span>Generative Quantum</span></a></li></ul></section><section class="academy-dropdown-column" aria-labelledby="topnav-quantum-ai-specialization"><h2 id="topnav-quantum-ai-specialization">Quantum systems</h2><ul><li><a data-nav-subject="quantum-chemistry" href="../../../../../pages/quantum-ai.html#quantum-chemistry"><span>Quantum Chemistry</span></a></li><li><a data-nav-subject="quantum-matter" href="../../../../../pages/quantum-ai.html#quantum-matter"><span>Quantum Matter</span></a></li><li><a data-nav-subject="quantum-fields" href="../../../../../pages/quantum-ai.html#quantum-fields"><span>Quantum Fields</span><span class="nav-planned">Planned</span></a></li></ul></section></div></div></details><details class="academy-category-dropdown" data-nav-category="bio-neuro-ai" data-theme="bio"><summary>Bio &amp; Neuro AI</summary><div class="academy-dropdown-panel"><p class="category-overview-link"><a class="text-link" href="../../../../../pages/bio-neuro-ai.html">View all Bio &amp; Neuro AI courses</a></p><div class="academy-dropdown-columns"><section class="academy-dropdown-column" aria-labelledby="topnav-bio-neuro-ai-foundation"><h2 id="topnav-bio-neuro-ai-foundation">Bio &amp; Neuro Foundation</h2><ul><li><a data-nav-subject="biophasor" href="../../../../../pages/bio-neuro-ai.html#biophasor"><span>BioPhasor</span><span class="nav-planned">Planned</span></a></li><li><a data-nav-subject="neurophasor" href="../../../../../pages/bio-neuro-ai.html#neurophasor"><span>NeuroPhasor</span><span class="nav-planned">Planned</span></a></li><li><a data-nav-subject="regulatory-networks" href="../../../../../pages/bio-neuro-ai.html#regulatory-networks"><span>Regulatory Networks</span><span class="nav-planned">Planned</span></a></li></ul></section><section class="academy-dropdown-column" aria-labelledby="topnav-bio-neuro-ai-specialization"><h2 id="topnav-bio-neuro-ai-specialization">Biological &amp; Neural Systems</h2><ul><li><a data-nav-subject="omics" href="../../../../../pages/bio-neuro-ai.html#omics"><span>Multi-Omics Integration</span></a></li><li><a data-nav-subject="bci" href="../../../../../pages/bio-neuro-ai.html#bci"><span>Brain Computer Interface</span></a></li></ul></section></div></div></details><details class="academy-category-dropdown" data-nav-category="finance" data-theme="finance"><summary>Econophysics AI</summary><div class="academy-dropdown-panel"><p class="category-overview-link"><a class="text-link" href="../../../../../pages/econophysics-ai.html">View all Econophysics AI courses</a></p><div class="academy-dropdown-columns"><section class="academy-dropdown-column" aria-labelledby="topnav-finance-foundation"><h2 id="topnav-finance-foundation">Econophysics AI Foundation</h2><ul><li><a data-nav-subject="econometrics" href="../../../../../pages/econophysics-ai.html#econometrics"><span>Econometrics</span><span class="nav-planned">Planned</span></a></li><li><a data-nav-subject="options" href="../../../../../pages/econophysics-ai.html#options"><span>Derivative Pricing</span></a></li><li><a data-nav-subject="portfolio" href="../../../../../pages/econophysics-ai.html#portfolio"><span>Portfolio Optimization</span></a></li></ul></section><section class="academy-dropdown-column" aria-labelledby="topnav-finance-specialization"><h2 id="topnav-finance-specialization">Econophysics Systems</h2><ul><li><a data-nav-subject="market" href="../../../../../pages/econophysics-ai.html#market"><span>Market Surrogates</span></a></li><li><a data-nav-subject="futures" href="../../../../../pages/econophysics-ai.html#futures"><span>Futures &amp; Systematic Trading</span></a></li><li><a data-nav-subject="quantum-finance" href="../../../../../pages/econophysics-ai.html#quantum-finance"><span>Quantum Finance</span><span class="nav-planned">Planned</span></a></li></ul></section></div></div></details><details class="academy-category-dropdown" data-nav-category="math-ai" data-theme="math"><summary>Math AI</summary><div class="academy-dropdown-panel"><p class="category-overview-link"><a class="text-link" href="../../../../../pages/math-ai.html">View all Math AI courses</a></p><div class="academy-dropdown-columns"><section class="academy-dropdown-column" aria-labelledby="topnav-math-ai-foundation"><h2 id="topnav-math-ai-foundation">Math AI Foundation</h2><ul><li><a data-nav-subject="mathematical-structure-tactics" href="../../../../../pages/math-ai.html#mathematical-structure-tactics"><span>Mathematical Structure and Tactics</span><span class="nav-planned">Planned</span></a></li><li><a data-nav-subject="modern-algebra" href="../../../../../pages/math-ai.html#modern-algebra"><span>Modern Algebra</span><span class="nav-planned">Planned</span></a></li><li><a data-nav-subject="topology" href="../../../../../pages/math-ai.html#topology"><span>Topology</span><span class="nav-planned">Planned</span></a></li></ul></section><section class="academy-dropdown-column" aria-labelledby="topnav-math-ai-specialization"><h2 id="topnav-math-ai-specialization">Math Systems</h2><ul><li><a data-nav-subject="quantum-linear-algebra" href="../../../../../pages/math-ai.html#quantum-linear-algebra"><span>Quantum Linear Algebra &amp; Spectral Methods</span><span class="nav-planned">Planned</span></a></li><li><a data-nav-subject="group-theory-representation" href="../../../../../pages/math-ai.html#group-theory-representation"><span>Group Theory and Representation</span><span class="nav-planned">Planned</span></a></li><li><a data-nav-subject="algebraic-topology" href="../../../../../pages/math-ai.html#algebraic-topology"><span>Algebraic Topology</span><span class="nav-planned">Planned</span></a></li></ul></section></div></div></details></div><a class="academy-page-link current" href="../../../../../pages/courses.html">Courses</a><a class="academy-page-link" href="../../../../../pages/paths.html">Learning paths</a><a class="academy-page-link" href="../../../../../pages/resources.html">Sources</a><a class="academy-page-link" href="../../../../../pages/programme.html">Draft guide</a></nav></div></header><main id="main"><div class="container course-trail"><a class="text-link" href="../../../../../pages/physics-ai.html#plasma">All Plasma Dynamics course outlines</a></div><section class="integrated-intro container"><p class="eyebrow">Plasma Dynamics / Advanced</p><h1>Advanced Plasma Modeling and Integrated Simulation</h1><p class="course-development-status"><span data-course-status="in-progress">Course in progress</span></p><p class="lead">Outline kinetic reductions, instability and reconnection, multiscale coupling, learned plasma components and inference or control interfaces.</p></section><section class="container course-summary"><p>5 modules · 20 lesson outlines</p><p class="draft-notice">Module and lesson outlines only. Lesson development is in progress.</p><a class="button secondary" href="syllabus.txt">Download course outline</a><div class="draft-background"><p><strong>Recommended background:</strong> The corresponding intermediate subject outline and its numerical, statistical and model-evaluation concepts.</p><p><strong>Level scope:</strong> Research-method level: compare specialized formulations and their limitations; this outline does not imply a completed research implementation.</p></div></section><section class="container draft-course-outline" id="modules"><div class="integration-filter-status"><h2>Modules and lesson outlines</h2><button class="text-button" id="expand-modules" aria-expanded="false">Expand all modules</button></div><details class="integrated-module draft-module" id="plasma-advanced-m01" data-draft-module><summary><span class="module-summary-copy"><span class="module-number">Module 1 · 4 lessons</span><span class="module-summary-title">Kinetic reductions, instabilities and reconnection</span><span class="module-outline-summary">Specify advanced plasma descriptions through their ordering assumptions and retained mechanisms.</span></span></summary><div class="module-content"><ol class="lesson-outline-list"><li class="lesson-outline" id="plasma-advanced-m01-l01" data-lesson-outline><p class="lesson-number">Lesson 1.1</p><h3>Vlasov and collisional kinetic models</h3><p>Contrast collisionless evolution with collisional relaxation and conservation requirements for collision operators.</p><p class="lesson-development-status">Lesson development is in progress.</p></li><li class="lesson-outline" id="plasma-advanced-m01-l02" data-lesson-outline><p class="lesson-number">Lesson 1.2</p><h3>Drift-kinetic and gyrokinetic ordering</h3><p>Identify scale-separation assumptions and the degrees of freedom removed by kinetic reduction.</p><p class="lesson-development-status">Lesson development is in progress.</p></li><li class="lesson-outline" id="plasma-advanced-m01-l03" data-lesson-outline><p class="lesson-number">Lesson 1.3</p><h3>Instabilities and turbulent transport</h3><p>Relate linear growth and nonlinear saturation to transport observables and reference simulations.</p><p class="lesson-development-status">Lesson development is in progress.</p></li><li class="lesson-outline" id="plasma-advanced-m01-l04" data-lesson-outline><p class="lesson-number">Lesson 1.4</p><h3>Magnetic reconnection and model limits</h3><p>Distinguish ideal flux conservation from nonideal mechanisms enabling magnetic-topology changes.</p><p class="lesson-development-status">Lesson development is in progress.</p></li></ol></div></details><details class="integrated-module draft-module" id="plasma-advanced-m02" data-draft-module><summary><span class="module-summary-copy"><span class="module-number">Module 2 · 4 lessons</span><span class="module-summary-title">Multiscale model composition</span><span class="module-outline-summary">Outline scientifically compatible coupling of plasma components.</span></span></summary><div class="module-content"><ol class="lesson-outline-list"><li class="lesson-outline" id="plasma-advanced-m02-l01" data-lesson-outline><p class="lesson-number">Lesson 2.1</p><h3>State and unit compatibility</h3><p>Specify shared variables, normalization and coordinate conventions.</p><p class="lesson-development-status">Lesson development is in progress.</p></li><li class="lesson-outline" id="plasma-advanced-m02-l02" data-lesson-outline><p class="lesson-number">Lesson 2.2</p><h3>Fluxes and conservative coupling</h3><p>Describe particle, momentum and energy exchanges between components.</p><p class="lesson-development-status">Lesson development is in progress.</p></li><li class="lesson-outline" id="plasma-advanced-m02-l03" data-lesson-outline><p class="lesson-number">Lesson 2.3</p><h3>Time-scale separation</h3><p>Assess reduced closures and multirate coupling assumptions.</p><p class="lesson-development-status">Lesson development is in progress.</p></li><li class="lesson-outline" id="plasma-advanced-m02-l04" data-lesson-outline><p class="lesson-number">Lesson 2.4</p><h3>Heating, transport and diagnostic coupling</h3><p>Relate source deposition, evolving transport and diagnostic observation operators in an integrated simulation.</p><p class="lesson-development-status">Lesson development is in progress.</p></li></ol></div></details><details class="integrated-module draft-module" id="plasma-advanced-m03" data-draft-module><summary><span class="module-summary-copy"><span class="module-number">Module 3 · 4 lessons</span><span class="module-summary-title">Learned models and transfer</span><span class="module-outline-summary">Study adaptation and use of surrogate components in plasma systems.</span></span></summary><div class="module-content"><ol class="lesson-outline-list"><li class="lesson-outline" id="plasma-advanced-m03-l01" data-lesson-outline><p class="lesson-number">Lesson 3.1</p><h3>Domain-specific representation learning</h3><p>Examine how plasma fields and observations enter learned representations.</p><p class="lesson-development-status">Lesson development is in progress.</p></li><li class="lesson-outline" id="plasma-advanced-m03-l02" data-lesson-outline><p class="lesson-number">Lesson 3.2</p><h3>Pretrained continuum-model adaptation</h3><p>Outline task-specific checks before transferring a foundation model.</p><p class="lesson-development-status">Lesson development is in progress.</p></li><li class="lesson-outline" id="plasma-advanced-m03-l03" data-lesson-outline><p class="lesson-number">Lesson 3.3</p><h3>Data coverage and active simulation</h3><p>Describe selection of informative simulation conditions.</p><p class="lesson-development-status">Lesson development is in progress.</p></li><li class="lesson-outline" id="plasma-advanced-m03-l04" data-lesson-outline><p class="lesson-number">Lesson 3.4</p><h3>Transfer across operating regimes and devices</h3><p>Separate changes in plasma parameters from changes in device geometry, diagnostics and boundary conditions.</p><p class="lesson-development-status">Lesson development is in progress.</p></li></ol></div></details><details class="integrated-module draft-module" id="plasma-advanced-m04" data-draft-module><summary><span class="module-summary-copy"><span class="module-number">Module 4 · 4 lessons</span><span class="module-summary-title">Inference and control interfaces</span><span class="module-outline-summary">Connect plasma predictions to observation and decision models.</span></span></summary><div class="module-content"><ol class="lesson-outline-list"><li class="lesson-outline" id="plasma-advanced-m04-l01" data-lesson-outline><p class="lesson-number">Lesson 4.1</p><h3>Diagnostic state estimation</h3><p>Outline reconstruction of states from indirect or sparse measurements.</p><p class="lesson-development-status">Lesson development is in progress.</p></li><li class="lesson-outline" id="plasma-advanced-m04-l02" data-lesson-outline><p class="lesson-number">Lesson 4.2</p><h3>Uncertainty across coupled components</h3><p>Track observation, parameter and surrogate uncertainty.</p><p class="lesson-development-status">Lesson development is in progress.</p></li><li class="lesson-outline" id="plasma-advanced-m04-l03" data-lesson-outline><p class="lesson-number">Lesson 4.3</p><h3>Control-oriented reduced models</h3><p>Distinguish predictive accuracy from suitability for closed-loop use.</p><p class="lesson-development-status">Lesson development is in progress.</p></li><li class="lesson-outline" id="plasma-advanced-m04-l04" data-lesson-outline><p class="lesson-number">Lesson 4.4</p><h3>Constraints and operating envelopes</h3><p>Identify physical limits and failure conditions for proposed control studies.</p><p class="lesson-development-status">Lesson development is in progress.</p></li></ol></div></details><details class="integrated-module draft-module" id="plasma-advanced-m05" data-draft-module><summary><span class="module-summary-copy"><span class="module-number">Module 5 · 4 lessons</span><span class="module-summary-title">Validation and scientific updates</span><span class="module-outline-summary">Plan reproducible assessment of an evolving plasma-modeling system.</span></span></summary><div class="module-content"><ol class="lesson-outline-list"><li class="lesson-outline" id="plasma-advanced-m05-l01" data-lesson-outline><p class="lesson-number">Lesson 5.1</p><h3>Coupled and long-horizon tests</h3><p>Assess balance laws and dynamical behavior at system level.</p><p class="lesson-development-status">Lesson development is in progress.</p></li><li class="lesson-outline" id="plasma-advanced-m05-l02" data-lesson-outline><p class="lesson-number">Lesson 5.2</p><h3>Continual adaptation and forgetting</h3><p>Compare improvements on new regimes with retention on earlier ones.</p><p class="lesson-development-status">Lesson development is in progress.</p></li><li class="lesson-outline" id="plasma-advanced-m05-l03" data-lesson-outline><p class="lesson-number">Lesson 5.3</p><h3>Reproducible scientific records</h3><p>Identify model, data and configuration versions needed for comparisons.</p><p class="lesson-development-status">Lesson development is in progress.</p></li><li class="lesson-outline" id="plasma-advanced-m05-l04" data-lesson-outline><p class="lesson-number">Lesson 5.4</p><h3>Limits of device-level interpretation</h3><p>Distinguish reduced simulation evidence from experimental device validation.</p><p class="lesson-development-status">Lesson development is in progress.</p></li></ol></div></details></section><section class="container draft-references"><details class="curriculum-references"><summary>Curriculum references</summary><p>References inform the outline; detailed lessons are still in development.</p><ul><li><a class="text-link" href="https://ocw.mit.edu/courses/22-611j-introduction-to-plasma-physics-i-fall-2006/pages/syllabus/">Introduction to Plasma Physics I: syllabus and calendar</a><p class="meta">MIT OpenCourseWare</p></li><li><a class="text-link" href="https://book.sciml.ai/course/">Parallel Computing and Scientific Machine Learning: course overview</a><p class="meta">MIT course materials</p></li><li><a class="text-link" href="https://websis.mit.edu/catalog/m22c.html">Nuclear Science and Engineering: plasma subjects</a><p class="meta">MIT course catalog</p></li><li><a class="text-link" href="https://docs.nvidia.com/physicsnemo/latest/">NVIDIA PhysicsNeMo Framework</a><p class="meta">NVIDIA</p></li></ul></details></section><span id="preparation" data-legacy-anchor="modules"></span><span id="study-plan" data-legacy-anchor="modules"></span><span id="capstone" data-legacy-anchor="modules"></span><span id="source-context" data-legacy-anchor="modules"></span><span id="plasma-advanced-01" data-legacy-anchor="modules"></span><span id="plasma-advanced-02" data-legacy-anchor="modules"></span><span id="plasma-advanced-03" data-legacy-anchor="modules"></span><span id="plasma-advanced-04" data-legacy-anchor="modules"></span><span id="plasma-advanced-05" data-legacy-anchor="modules"></span><span id="plasma-advanced-06" data-legacy-anchor="modules"></span><span id="plasma-advanced-07" data-legacy-anchor="modules"></span><span id="plasma-advanced-08" data-legacy-anchor="modules"></span><span id="plasma-advanced-09" data-legacy-anchor="modules"></span><span id="plasma-advanced-10" data-legacy-anchor="modules"></span></main><footer class="site-footer"><div class="container integrated-footer"><a class="brand" href="../../../../../index.html">Mindverse Academy</a><p>Learn the model. Examine the evidence.</p><nav aria-label="Academy collections"><a class="" href="../../../../../pages/physics-ai.html">Physics AI</a><a class="" href="../../../../../pages/quantum-ai.html">Quantum AI</a><a class="" href="../../../../../pages/bio-neuro-ai.html">Bio &amp; Neuro AI</a><a class="" href="../../../../../pages/econophysics-ai.html">Econophysics AI</a><a class="" href="../../../../../pages/math-ai.html">Math AI</a></nav><p class="meta">Integrated from the dedicated subject academies · 6 December 2026 · Module and lesson outline draft</p><p class="meta">Lesson development is in progress.</p></div><div class="container family-footer"><nav aria-label="Mindverse websites"><a href="https://www.mindversecomputing.com/">Mindverse Computing</a><a href="https://www.mindversecomputing.com/academy/">Academy</a><a href="https://www.mindversecomputing.com/studio/">Studio</a></nav></div></footer></body></html>

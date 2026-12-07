@@ -1,0 +1,119 @@
+Advanced Quantum Chemistry and Scientific Machine Learning
+Advanced
+MODULE AND LESSON OUTLINE DRAFT
+Lesson development is in progress.
+
+RECOMMENDED BACKGROUND
+The corresponding intermediate subject outline and its numerical, statistical and model-evaluation concepts.
+
+LEVEL SCOPE
+Research-method level: compare specialized formulations and their limitations; this outline does not imply a completed research implementation.
+
+MODULE 1: Scientific scope and reference hierarchy
+Define a research question with compatible molecular observables and references.
+
+LESSON 1.1: Electronic and nuclear modeling boundaries
+Distinguish the state variables and approximations of each component.
+Lesson development is in progress.
+
+LESSON 1.2: Reference hierarchies
+Compare the fidelity and cost of candidate electronic-structure references.
+Lesson development is in progress.
+
+LESSON 1.3: Target observables and acceptance criteria
+Connect intended molecular predictions to measurable comparison criteria.
+Lesson development is in progress.
+
+LESSON 1.4: Model discrepancy and uncertainty
+Separate representation limits from uncertain parameters or data.
+Lesson development is in progress.
+
+MODULE 2: Neural electronic states
+Outline learned wavefunction representations and variational estimation.
+
+LESSON 2.1: Antisymmetric neural representations
+Describe architectural requirements imposed by fermionic exchange.
+Lesson development is in progress.
+
+LESSON 2.2: Variational Monte Carlo
+Introduce sampling-based estimation of wavefunction energies and observables.
+Lesson development is in progress.
+
+LESSON 2.3: Optimization and correlated samples
+Outline estimator and optimization uncertainties in sampled calculations.
+Lesson development is in progress.
+
+LESSON 2.4: Symmetry and transfer
+Describe constraints and tests for transfer between molecular configurations.
+Lesson development is in progress.
+
+MODULE 3: Surrogates and generative proposals
+Distinguish learned molecular tools with different scientific roles.
+
+LESSON 3.1: Atomistic energy and force models
+Separate interatomic potentials from electronic wavefunction models.
+Lesson development is in progress.
+
+LESSON 3.2: Domain and reference-level compatibility
+Assess chemical coverage and the theory level a surrogate approximates.
+Lesson development is in progress.
+
+LESSON 3.3: Generative circuits and parameters
+Outline learned proposals for quantum state preparation.
+Lesson development is in progress.
+
+LESSON 3.4: Surrogate forces and physical consistency
+Outline energy–force consistency, molecular symmetries and held-out geometric tests for atomistic surrogate proposals.
+Lesson development is in progress.
+
+MODULE 4: Phase estimation and fault-tolerant chemistry
+Outline algorithmic requirements beyond small variational molecular calculations.
+
+LESSON 4.1: Eigenstate preparation and phase estimation
+Relate trial-state overlap and controlled evolution to energy-estimation success and precision.
+Lesson development is in progress.
+
+LESSON 4.2: Hamiltonian simulation and operator structure
+Contrast product-formula and block-encoding approaches with explicit access and approximation assumptions.
+Lesson development is in progress.
+
+LESSON 4.3: Basis, factorization and precision costs
+Assess how orbital representations and operator approximations affect chemical errors and algorithm resources.
+Lesson development is in progress.
+
+LESSON 4.4: Logical and physical resource estimates
+Separate logical qubits and operations from hardware overheads under stated error-correction assumptions.
+Lesson development is in progress.
+
+MODULE 5: Research evaluation and reproducibility
+Plan an independently interpretable advanced molecular study.
+
+LESSON 5.1: Transfer and held-out molecular tests
+Distinguish interpolation, new geometries and new chemical systems.
+Lesson development is in progress.
+
+LESSON 5.2: Observable-level validation
+Assess physical quantities beyond a single fitted energy metric.
+Lesson development is in progress.
+
+LESSON 5.3: Data and model provenance
+Identify reference, dataset and configuration information needed for reproduction.
+Lesson development is in progress.
+
+LESSON 5.4: Scientific limitations and conclusions
+Restrict claims to the molecular regimes and computations actually assessed.
+Lesson development is in progress.
+
+CURRICULUM REFERENCES
+Self-consistent field methods and electronic-structure user guide
+PySCF
+https://pyscf.org/user/scf.html
+Variational Quantum Eigensolver
+IBM Quantum Learning
+https://quantum.cloud.ibm.com/learning/en/courses/quantum-diagonalization-algorithms/vqe
+Ab-Initio Solution of the Many-Electron Schrödinger Equation with Deep Neural Networks
+Pfau et al.; Physical Review Research (2020)
+https://arxiv.org/abs/1909.02487
+Quantum Chemistry in the Age of Quantum Computing
+Cao et al.; Chemical Reviews (2019)
+https://arxiv.org/abs/1812.09976

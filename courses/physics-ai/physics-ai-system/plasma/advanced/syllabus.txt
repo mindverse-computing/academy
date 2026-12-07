@@ -1,0 +1,119 @@
+Advanced Plasma Modeling and Integrated Simulation
+Advanced
+MODULE AND LESSON OUTLINE DRAFT
+Lesson development is in progress.
+
+RECOMMENDED BACKGROUND
+The corresponding intermediate subject outline and its numerical, statistical and model-evaluation concepts.
+
+LEVEL SCOPE
+Research-method level: compare specialized formulations and their limitations; this outline does not imply a completed research implementation.
+
+MODULE 1: Kinetic reductions, instabilities and reconnection
+Specify advanced plasma descriptions through their ordering assumptions and retained mechanisms.
+
+LESSON 1.1: Vlasov and collisional kinetic models
+Contrast collisionless evolution with collisional relaxation and conservation requirements for collision operators.
+Lesson development is in progress.
+
+LESSON 1.2: Drift-kinetic and gyrokinetic ordering
+Identify scale-separation assumptions and the degrees of freedom removed by kinetic reduction.
+Lesson development is in progress.
+
+LESSON 1.3: Instabilities and turbulent transport
+Relate linear growth and nonlinear saturation to transport observables and reference simulations.
+Lesson development is in progress.
+
+LESSON 1.4: Magnetic reconnection and model limits
+Distinguish ideal flux conservation from nonideal mechanisms enabling magnetic-topology changes.
+Lesson development is in progress.
+
+MODULE 2: Multiscale model composition
+Outline scientifically compatible coupling of plasma components.
+
+LESSON 2.1: State and unit compatibility
+Specify shared variables, normalization and coordinate conventions.
+Lesson development is in progress.
+
+LESSON 2.2: Fluxes and conservative coupling
+Describe particle, momentum and energy exchanges between components.
+Lesson development is in progress.
+
+LESSON 2.3: Time-scale separation
+Assess reduced closures and multirate coupling assumptions.
+Lesson development is in progress.
+
+LESSON 2.4: Heating, transport and diagnostic coupling
+Relate source deposition, evolving transport and diagnostic observation operators in an integrated simulation.
+Lesson development is in progress.
+
+MODULE 3: Learned models and transfer
+Study adaptation and use of surrogate components in plasma systems.
+
+LESSON 3.1: Domain-specific representation learning
+Examine how plasma fields and observations enter learned representations.
+Lesson development is in progress.
+
+LESSON 3.2: Pretrained continuum-model adaptation
+Outline task-specific checks before transferring a foundation model.
+Lesson development is in progress.
+
+LESSON 3.3: Data coverage and active simulation
+Describe selection of informative simulation conditions.
+Lesson development is in progress.
+
+LESSON 3.4: Transfer across operating regimes and devices
+Separate changes in plasma parameters from changes in device geometry, diagnostics and boundary conditions.
+Lesson development is in progress.
+
+MODULE 4: Inference and control interfaces
+Connect plasma predictions to observation and decision models.
+
+LESSON 4.1: Diagnostic state estimation
+Outline reconstruction of states from indirect or sparse measurements.
+Lesson development is in progress.
+
+LESSON 4.2: Uncertainty across coupled components
+Track observation, parameter and surrogate uncertainty.
+Lesson development is in progress.
+
+LESSON 4.3: Control-oriented reduced models
+Distinguish predictive accuracy from suitability for closed-loop use.
+Lesson development is in progress.
+
+LESSON 4.4: Constraints and operating envelopes
+Identify physical limits and failure conditions for proposed control studies.
+Lesson development is in progress.
+
+MODULE 5: Validation and scientific updates
+Plan reproducible assessment of an evolving plasma-modeling system.
+
+LESSON 5.1: Coupled and long-horizon tests
+Assess balance laws and dynamical behavior at system level.
+Lesson development is in progress.
+
+LESSON 5.2: Continual adaptation and forgetting
+Compare improvements on new regimes with retention on earlier ones.
+Lesson development is in progress.
+
+LESSON 5.3: Reproducible scientific records
+Identify model, data and configuration versions needed for comparisons.
+Lesson development is in progress.
+
+LESSON 5.4: Limits of device-level interpretation
+Distinguish reduced simulation evidence from experimental device validation.
+Lesson development is in progress.
+
+CURRICULUM REFERENCES
+Introduction to Plasma Physics I: syllabus and calendar
+MIT OpenCourseWare
+https://ocw.mit.edu/courses/22-611j-introduction-to-plasma-physics-i-fall-2006/pages/syllabus/
+Parallel Computing and Scientific Machine Learning: course overview
+MIT course materials
+https://book.sciml.ai/course/
+Nuclear Science and Engineering: plasma subjects
+MIT course catalog
+https://websis.mit.edu/catalog/m22c.html
+NVIDIA PhysicsNeMo Framework
+NVIDIA
+https://docs.nvidia.com/physicsnemo/latest/

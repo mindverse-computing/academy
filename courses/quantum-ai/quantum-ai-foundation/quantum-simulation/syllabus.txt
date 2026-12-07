@@ -1,0 +1,116 @@
+Introduction to Quantum Simulation
+Introductory
+MODULE AND LESSON OUTLINE DRAFT
+Lesson development is in progress.
+
+RECOMMENDED BACKGROUND
+Elementary quantum mechanics and differential equations, plus qubits, gates and measurement.
+
+LEVEL SCOPE
+Introductory to this subject, with the stated background; advanced topics are conceptual orientations rather than full derivations.
+
+MODULE 1: Hamiltonians and finite systems
+Introduce the mathematical objects used to simulate quantum dynamics.
+
+LESSON 1.1: States and Hamiltonians
+Relate a finite state space to its energy and evolution operator.
+Lesson development is in progress.
+
+LESSON 1.2: Unitary time evolution
+Outline the connection between Schrödinger evolution and matrix exponentials.
+Lesson development is in progress.
+
+LESSON 1.3: Observables and expectation values
+Describe how physical questions determine measured quantities.
+Lesson development is in progress.
+
+LESSON 1.4: Finite representations and reference solutions
+Identify truncation and diagonalization assumptions in small systems.
+Lesson development is in progress.
+
+MODULE 2: Spins and interacting dynamics
+Outline representative models of interacting two-level systems.
+
+LESSON 2.1: Driven spins and Rabi oscillations
+Introduce a driven two-level model and population dynamics.
+Lesson development is in progress.
+
+LESSON 2.2: Two-spin exchange
+Describe excitation transfer and entanglement between coupled spins.
+Lesson development is in progress.
+
+LESSON 2.3: Ising-chain quenches
+Outline sudden parameter changes and finite-chain observables.
+Lesson development is in progress.
+
+LESSON 2.4: Heisenberg spin transport
+Introduce local spin excitations, boundary effects and conserved quantities.
+Lesson development is in progress.
+
+MODULE 3: Digital simulation and encodings
+Outline how model evolution is represented by quantum circuits.
+
+LESSON 3.1: Product-formula principles
+Describe approximations built from simpler Hamiltonian evolutions.
+Lesson development is in progress.
+
+LESSON 3.2: Product-formula error and hardware noise
+Distinguish splitting approximation, evolution time, circuit depth and physical gate errors.
+Lesson development is in progress.
+
+LESSON 3.3: Fermionic anticommutation
+Introduce occupation representations and fermionic sign conventions.
+Lesson development is in progress.
+
+LESSON 3.4: Jordan–Wigner mapping
+Outline the conversion of fermionic operators into qubit operators.
+Lesson development is in progress.
+
+MODULE 4: Truncation, noise and open systems
+Distinguish physical noise from finite-model and numerical approximations.
+
+LESSON 4.1: Wavepackets on a finite grid
+Introduce spatial discretization and boundary effects in scattering.
+Lesson development is in progress.
+
+LESSON 4.2: Truncated harmonic oscillators
+Describe occupation cutoffs and their convergence checks.
+Lesson development is in progress.
+
+LESSON 4.3: Density operators and reduced dynamics
+Introduce mixed states and partial traces before describing system–environment evolution.
+Lesson development is in progress.
+
+LESSON 4.4: Amplitude-damping channels
+Outline a simple noise channel and its observable consequences.
+Lesson development is in progress.
+
+MODULE 5: Ground states and simulation assessment
+Introduce variational preparation and appropriate interpretation of results.
+
+LESSON 5.1: Variational ground-state principles
+Explain ansatz states and energy minimization under a fixed Hamiltonian.
+Lesson development is in progress.
+
+LESSON 5.2: A small molecular VQE
+Outline a finite-basis molecular example and its exact reference.
+Lesson development is in progress.
+
+LESSON 5.3: Conservation and convergence checks
+Identify tests for normalization, conserved quantities and representation errors.
+Lesson development is in progress.
+
+LESSON 5.4: Digital, analog and classical simulation
+Distinguish programmable circuits, analog model emulation and classical numerical references.
+Lesson development is in progress.
+
+CURRICULUM REFERENCES
+Fundamentals of quantum algorithms
+IBM Quantum Learning
+https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms
+Variational Quantum Eigensolver
+IBM Quantum Learning
+https://quantum.cloud.ibm.com/learning/en/courses/quantum-diagonalization-algorithms/vqe
+Quantum channel basics
+IBM Quantum Learning
+https://quantum.cloud.ibm.com/learning/en/courses/general-formulation-of-quantum-information/quantum-channels/quantum-channel-basics

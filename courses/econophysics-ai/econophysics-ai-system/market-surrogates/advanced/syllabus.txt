@@ -1,0 +1,119 @@
+Advanced Market Simulation and Scenario Analysis
+Advanced
+MODULE AND LESSON OUTLINE DRAFT
+Lesson development is in progress.
+
+RECOMMENDED BACKGROUND
+The corresponding intermediate subject outline and its numerical, statistical and model-evaluation concepts.
+
+LEVEL SCOPE
+Research-method level: compare specialized formulations and their limitations; this outline does not imply a completed research implementation.
+
+MODULE 1: Research questions and identifiability
+Define a bounded advanced market-simulation study.
+
+LESSON 1.1: Observable-centered research design
+Translate an economic question into model outputs and testable comparisons.
+Lesson development is in progress.
+
+LESSON 1.2: Structural calibration
+Assess whether observations constrain the proposed model mechanisms.
+Lesson development is in progress.
+
+LESSON 1.3: Identification and model discrepancy
+Distinguish uncertain parameters from missing or incorrect mechanisms.
+Lesson development is in progress.
+
+LESSON 1.4: Reference models and rejection criteria
+Specify alternatives that could challenge the proposed explanation.
+Lesson development is in progress.
+
+MODULE 2: Interacting agents and networks
+Outline market mechanisms with explicit accounting and interaction rules.
+
+LESSON 2.1: Agent heterogeneity and constraints
+Define differences in agent information, resources and decision rules.
+Lesson development is in progress.
+
+LESSON 2.2: Stock–flow consistency and balance sheets
+Reconcile stocks, transaction flows, wealth and financing assumptions across heterogeneous agents.
+Lesson development is in progress.
+
+LESSON 2.3: Networks, clearing and contagion
+Distinguish bilateral exposures, clearing rules and propagation mechanisms under specified solvency or liquidity assumptions.
+Lesson development is in progress.
+
+LESSON 2.4: Feedback and contagion
+Outline amplification mechanisms without assuming universal empirical validity.
+Lesson development is in progress.
+
+MODULE 3: Scenario and stress experiments
+Design interpretable counterfactual-style simulation comparisons.
+
+LESSON 3.1: Policy and geopolitical scenarios
+Specify modeled interventions and their exogenous assumptions.
+Lesson development is in progress.
+
+LESSON 3.2: Paired ensembles
+Outline comparisons with controlled random variation and matched initial states.
+Lesson development is in progress.
+
+LESSON 3.3: Structural and parameter stress
+Assess sensitivity to alternative mechanisms and calibrated values.
+Lesson development is in progress.
+
+LESSON 3.4: Limits of counterfactual claims
+Distinguish a model-based scenario from an identified real-world effect.
+Lesson development is in progress.
+
+MODULE 4: Observation, prediction and adaptation
+Relate simulation states to new economic information.
+
+LESSON 4.1: Kalman and particle-filter perspectives
+Compare linear-Gaussian filtering with sampled nonlinear state inference and their observation-model assumptions.
+Lesson development is in progress.
+
+LESSON 4.2: Forecast and scenario uncertainty
+Distinguish predictive intervals from uncertainty in scenario mechanisms.
+Lesson development is in progress.
+
+LESSON 4.3: Sequential model adaptation
+Outline updates using only information available at each time.
+Lesson development is in progress.
+
+LESSON 4.4: Retention under regime changes
+Assess whether adaptation degrades earlier benchmark behavior.
+Lesson development is in progress.
+
+MODULE 5: Research evaluation and reproducibility
+Plan scientific reporting of an integrated market model.
+
+LESSON 5.1: Competing hypotheses and controls
+Define comparisons that isolate proposed economic mechanisms.
+Lesson development is in progress.
+
+LESSON 5.2: Data and configuration lineage
+Identify point-in-time data, assumptions and model versions.
+Lesson development is in progress.
+
+LESSON 5.3: Cost and resource reporting
+Account for simulation, calibration and learned-model computation.
+Lesson development is in progress.
+
+LESSON 5.4: Scientific conclusions and limitations
+Restrict interpretation to the observational or simulated evidence available.
+Lesson development is in progress.
+
+CURRICULUM REFERENCES
+Finance Theory I: course resources
+MIT OpenCourseWare
+https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/download/
+Linear State Space Models
+Sargent and Stachurski, QuantEcon
+https://python.quantecon.org/linear_models.html
+Forecasting: Principles and Practice — The forecaster’s toolbox
+Hyndman and Athanasopoulos
+https://otexts.com/fpp3/toolbox.html
+Agent-based modeling at central banks: recent developments and new challenges
+Borsos et al.; Bank of England Staff Working Paper 1122 (2025)
+https://www.bankofengland.co.uk/working-paper/2025/agent-based-modeling-at-central-banks-recent-developments-and-new-challenges

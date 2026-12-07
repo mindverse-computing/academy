@@ -1,0 +1,119 @@
+Fluid Surrogates, Neural Operators and Numerical Verification
+Intermediate
+MODULE AND LESSON OUTLINE DRAFT
+Lesson development is in progress.
+
+RECOMMENDED BACKGROUND
+The corresponding introductory subject outline, plus numerical linear algebra, statistical estimation and basic machine-learning concepts.
+
+LEVEL SCOPE
+Method-comparison level: connect physical or statistical assumptions to representations, numerical choices and independent evaluation.
+
+MODULE 1: Numerical verification and inverse problems
+Connect fluid discretization, observations and learned model evaluation.
+
+LESSON 1.1: Finite-volume fluxes and time integration
+Outline discrete conservation, numerical stability and spatial or temporal refinement studies.
+Lesson development is in progress.
+
+LESSON 1.2: Observation models and inverse objectives
+Relate measured quantities to unknown flow fields or parameters.
+Lesson development is in progress.
+
+LESSON 1.3: Geometry and boundary representation
+Compare coordinate, grid and surface descriptions of a flow domain.
+Lesson development is in progress.
+
+LESSON 1.4: Parameter sensitivity and identifiability
+Outline sensitivity-based reasoning about recoverable flow parameters.
+Lesson development is in progress.
+
+MODULE 2: Physics-informed flow surrogates
+Organize constrained learning for geometry-dependent flow problems.
+
+LESSON 2.1: Coupled residual formulations
+Describe coupled momentum and continuity objectives and their scaling.
+Lesson development is in progress.
+
+LESSON 2.2: Boundary enforcement strategies
+Compare hard constraints, penalties and interface formulations.
+Lesson development is in progress.
+
+LESSON 2.3: Adaptive collocation and sampling
+Introduce residual-based sampling and its evaluation requirements.
+Lesson development is in progress.
+
+LESSON 2.4: PhysicsNeMo workflow design
+Outline a model workflow with explicit fields, constraints and geometry.
+Lesson development is in progress.
+
+MODULE 3: Operators and mesh-based learning
+Compare scientific representations for families of flow solutions.
+
+LESSON 3.1: Operator learning formulations
+Distinguish learning a solution operator from fitting a single solution.
+Lesson development is in progress.
+
+LESSON 3.2: Fourier neural operators
+Describe spectral operator layers, nonperiodic boundary treatment and resolution-transfer assumptions.
+Lesson development is in progress.
+
+LESSON 3.3: Mesh graphs and message passing
+Describe node, edge and geometric features in mesh-based flow learning.
+Lesson development is in progress.
+
+LESSON 3.4: Resolution and geometry transfer
+Define tests for changes in mesh, domain and discretization.
+Lesson development is in progress.
+
+MODULE 4: Boundary layers, turbulence and compressible regimes
+Distinguish physical regimes and the additional modeling requirements they impose.
+
+LESSON 4.1: Boundary layers and separation
+Relate wall shear and drag to near-wall gradients, pressure gradients and spatial resolution.
+Lesson development is in progress.
+
+LESSON 4.2: DNS, LES and RANS
+Distinguish resolved flow scales, filtering, averaging and the resulting closure requirements.
+Lesson development is in progress.
+
+LESSON 4.3: Compressible conservation laws
+Outline mass, momentum and energy balances, thermodynamic closure and shock-capturing requirements.
+Lesson development is in progress.
+
+LESSON 4.4: Learned closures and solver corrections
+Identify the physical quantity replaced by a learned closure and the constraints it must respect.
+Lesson development is in progress.
+
+MODULE 5: Comparative flow assessment
+Design a controlled intermediate surrogate comparison.
+
+LESSON 5.1: Training and evaluation regimes
+Define held-out geometries, forcings and initial conditions.
+Lesson development is in progress.
+
+LESSON 5.2: Rollout stability and accumulated error
+Distinguish short-step accuracy from sustained dynamical fidelity.
+Lesson development is in progress.
+
+LESSON 5.3: Conservation and engineering outputs
+Compare balance laws and application-relevant integral quantities.
+Lesson development is in progress.
+
+LESSON 5.4: Uncertainty and applicability limits
+Outline uncertainty reporting and failure analysis outside training conditions.
+Lesson development is in progress.
+
+CURRICULUM REFERENCES
+Advanced Fluid Mechanics: topic calendar
+MIT OpenCourseWare
+https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/pages/calendar/
+Parallel Computing and Scientific Machine Learning: course overview
+MIT course materials
+https://book.sciml.ai/course/
+Numerical Fluid Mechanics: lecture notes and references
+MIT OpenCourseWare
+https://ocw.mit.edu/courses/2-29-numerical-fluid-mechanics-spring-2015/pages/lecture-notes-and-references/
+NVIDIA PhysicsNeMo Framework
+NVIDIA
+https://docs.nvidia.com/physicsnemo/latest/
