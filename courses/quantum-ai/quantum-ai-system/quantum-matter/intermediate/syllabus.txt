@@ -1,7 +1,7 @@
 Tensor Networks, Quantum Dynamics and Neural States
 Intermediate
-MODULE AND LESSON OUTLINE DRAFT
-Lesson development is in progress.
+COURSE MODULE PLAN
+Course lessons are in progress.
 
 RECOMMENDED BACKGROUND
 The corresponding introductory subject outline, plus numerical linear algebra, statistical estimation and basic machine-learning concepts. Finite many-body Hamiltonians and basic entanglement notation are assumed.
@@ -11,109 +11,38 @@ Method-comparison level: connect physical or statistical assumptions to represen
 
 MODULE 1: Exact methods and state representations
 Establish finite numerical references and compressed many-body states.
-
-LESSON 1.1: Sparse Hamiltonians
-Describe sparse operators and compatible basis sectors.
-Lesson development is in progress.
-
-LESSON 1.2: Exact diagonalization and convergence
-Outline eigensolver checks and finite-size limitations.
-Lesson development is in progress.
-
-LESSON 1.3: Schmidt decomposition
-Relate bipartite structure to compressed-state representations.
-Lesson development is in progress.
-
-LESSON 1.4: Matrix product states
-Introduce bond dimension and approximation of entangled states.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 2: Ground states with tensor networks
 Outline variational tensor-network calculations and their diagnostics.
-
-LESSON 2.1: DMRG in one-dimensional systems
-Describe variational ground-state optimization with matrix product states and its entanglement-dependent limitations.
-Lesson development is in progress.
-
-LESSON 2.2: Sweeps and local optimization
-Outline the iterative structure of a DMRG calculation.
-Lesson development is in progress.
-
-LESSON 2.3: Truncation and sector checks
-Separate representation error from wrong-symmetry solutions.
-Lesson development is in progress.
-
-LESSON 2.4: Convergence studies
-Compare results across sweeps, bond dimensions and reference sizes.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 3: Dynamics and open systems
 Introduce controlled numerical evolution in closed and open models.
-
-LESSON 3.1: TEBD and product formulas
-Outline time evolution based on local propagators.
-Lesson development is in progress.
-
-LESSON 3.2: Time-dependent variational principles
-Describe evolution restricted to a variational state manifold.
-Lesson development is in progress.
-
-LESSON 3.3: Lindblad dynamics and quantum trajectories
-Compare density-matrix evolution with trajectory sampling under Markovian open-system assumptions.
-Lesson development is in progress.
-
-LESSON 3.4: Conservation and time-step checks
-Identify appropriate refinement and physical consistency tests.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 4: Neural states and sampling
 Outline learned variational many-body representations.
-
-LESSON 4.1: Neural quantum-state ansätze
-Describe learned amplitudes or phases and their physical constraints.
-Lesson development is in progress.
-
-LESSON 4.2: Variational Monte Carlo
-Introduce sampling-based energy estimation and optimization.
-Lesson development is in progress.
-
-LESSON 4.3: Autocorrelation and uncertainty
-Explain effective sample size and correlated-estimator limitations.
-Lesson development is in progress.
-
-LESSON 4.4: Particle and local-space truncation
-Assess finite occupation or local-Hilbert-space restrictions.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 5: Solver and surrogate comparisons
 Plan a controlled numerical and learned-model comparison.
-
-LESSON 5.1: Observable surrogates
-Distinguish observable prediction from representing a quantum state.
-Lesson development is in progress.
-
-LESSON 5.2: Model and data holdouts
-Define tests across couplings, states or finite systems.
-Lesson development is in progress.
-
-LESSON 5.3: Fair computational comparisons
-Include sampling, optimization and reference-solver costs.
-Lesson development is in progress.
-
-LESSON 5.4: Failure analysis and interpretation
-Identify circumstances where an apparent gain does not generalize.
-Lesson development is in progress.
+Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Solid State Physics
 David Tong, University of Cambridge
 https://davidtong.org/teaching/solid-state-physics/
+
 The density-matrix renormalization group in the age of matrix product states
 Ulrich Schollwöck; Annals of Physics (2011)
 https://arxiv.org/abs/1008.3477
+
 Solving the Quantum Many-Body Problem with Artificial Neural Networks
 Carleo and Troyer; Science (2017)
 https://arxiv.org/abs/1606.02318
+
 Quantum channel basics
 IBM Quantum Learning
 https://quantum.cloud.ibm.com/learning/en/courses/general-formulation-of-quantum-information/quantum-channels/quantum-channel-basics
+

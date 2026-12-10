@@ -1,0 +1,110 @@
+Introduction to Scientific Simulation
+Introductory
+COURSE MODULE PLAN
+Course lessons are in progress.
+
+RECOMMENDED BACKGROUND
+Numerical Methods core, especially time integration and one-dimensional spatial discretization, or equivalent; calculus, vectors and elementary mechanics. Probability is refreshed locally before Monte Carlo and stochastic dynamics. Optimization fitting concepts are helpful for Module 9.
+
+LEVEL SCOPE
+Extended introductory classical scientific simulation. Bounded one-dimensional fields and small particle/equilibrium models develop mechanisms and evidence; advanced stochastic analysis, production CFD and large-scale molecular simulation remain later study.
+
+MODULE 1: Scientific models, units and simulation contracts
+Build a complete first physical model from a question, a balance and a declared observable.
+Preparation: Numerical Methods core, especially time integration and one-dimensional spatial discretization, or equivalent; calculus, vectors and elementary mechanics. Probability is refreshed locally before Monte Carlo and stochastic dynamics. Optimization fitting concepts are helpful for Module 9.
+Course lessons are in progress.
+
+MODULE 2: Computational experiments, verification and validation
+Design checks and comparisons that separate numerical correctness from model adequacy.
+Preparation: Earlier modules and the locally stated mathematical preparation.
+Course lessons are in progress.
+
+MODULE 3: Deterministic dynamical-system simulations
+Connect state-space dynamics to energy, forcing, events, approximation and predictability.
+Preparation: Earlier modules and the locally stated mathematical preparation.
+Course lessons are in progress.
+
+MODULE 4: Fields, transport and spatially resolved models
+Interpret continuum balances, boundary exchange and grid observables in bounded one-dimensional studies.
+Preparation: Earlier modules and the locally stated mathematical preparation.
+Course lessons are in progress.
+
+MODULE 5: Randomness, Monte Carlo and statistical estimators
+Make random experiments reproducible and attach uncertainty to declared estimators.
+Preparation: Earlier modules and the locally stated mathematical preparation.
+Course lessons are in progress.
+
+MODULE 6: Markov-chain sampling and equilibrium evidence
+Build equilibrium sampling from exact small references, transition rules and correlation-aware diagnostics.
+Preparation: Earlier modules and the locally stated mathematical preparation.
+Course lessons are in progress.
+
+MODULE 7: Particle systems and molecular dynamics
+Derive interactions and trajectories while separating conservation, ensembles and finite-size assumptions.
+Preparation: Earlier modules and the locally stated mathematical preparation.
+Course lessons are in progress.
+
+MODULE 8: Brownian and stochastic dynamics
+Use explicit stochastic models, matching references and coupled paths to distinguish bias from sampling error.
+Preparation: Earlier modules and the locally stated mathematical preparation.
+Course lessons are in progress.
+
+MODULE 9: Sensitivity, calibration and uncertainty
+Connect model parameters to observations without conflating fitted accuracy, identifiability and predictive uncertainty.
+Preparation: Earlier modules and the locally stated mathematical preparation.
+Course lessons are in progress.
+
+MODULE 10: A complete reproducible simulation study
+Assemble a coupled thermal experiment with independent verification, calibration boundaries and uncertainty evidence.
+Preparation: Earlier modules and the locally stated mathematical preparation.
+Course lessons are in progress.
+
+CURRICULUM REFERENCES
+Verification and validation in computational fluid dynamics
+William L. Oberkampf and Timothy G. Trucano (2002), Sandia National Laboratories
+https://www.sandia.gov/research/publications/details/verification-and-validation-in-computational-fluid-dynamics-2002-03-01/
+
+Monte Carlo theory, methods and examples
+Art B. Owen; author-hosted book in progress
+https://artowen.su.domains/mc/
+
+Computer Simulation of Liquids (second edition)
+Michael P. Allen and Dominic J. Tildesley, Oxford University Press (2017)
+https://academic.oup.com/book/27866
+
+Applied Stochastic Differential Equations
+Simo Särkkä and Arno Solin, Cambridge University Press (2019)
+https://www.cambridge.org/core/books/applied-stochastic-differential-equations/6BB1B8B0819F8C12616E4A0C78C29EAA
+
+Fundamentals of Numerical Computation — Python edition
+Tobin A. Driscoll and Richard J. Braun
+https://fncbook.com/python/
+
+SciPy solve_ivp
+SciPy documentation
+https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.solve_ivp.html
+
+An Algorithmic Introduction to Numerical Simulation of Stochastic Differential Equations
+Desmond J. Higham, SIAM Review 43(3), 525–546 (2001)
+https://epubs.siam.org/doi/abs/10.1137/S0036144500378302
+
+LAMMPS Lennard–Jones pair styles
+LAMMPS official documentation
+https://docs.lammps.org/pair_lj.html
+
+LAMMPS lj/smooth/linear
+LAMMPS official documentation
+https://docs.lammps.org/latest/pair_lj_smooth_linear.html
+
+LAMMPS compute temp
+LAMMPS official documentation
+https://docs.lammps.org/latest/compute_temp.html
+
+Uncertainties of calibrated values
+NIST/SEMATECH e-Handbook
+https://itl.nist.gov/div898/handbook/mpc/section3/mpc367.htm
+
+Posterior Analysis
+Stan Reference Manual
+https://mc-stan.org/docs/reference-manual/analysis.html
+

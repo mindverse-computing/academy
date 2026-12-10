@@ -1,7 +1,7 @@
 Introduction to Derivative Pricing
 Introductory
-MODULE AND LESSON OUTLINE DRAFT
-Lesson development is in progress.
+COURSE MODULE PLAN
+Course lessons are in progress.
 
 RECOMMENDED BACKGROUND
 Algebra, elementary probability, calculus and basic financial instruments; stochastic calculus is not a prerequisite.
@@ -11,103 +11,30 @@ Introductory to this subject, with the stated background; advanced topics are co
 
 MODULE 1: Contracts, payoffs and valuation
 Introduce the financial quantities needed before pricing a derivative.
-
-LESSON 1.1: Contract specifications
-Describe underlying assets, exercise rights, maturity and contract multipliers.
-Lesson development is in progress.
-
-LESSON 1.2: Payoffs, premiums and profit
-Distinguish a contractual payoff from the holder's realized profit.
-Lesson development is in progress.
-
-LESSON 1.3: Discounting and present value
-Introduce the timing convention for comparing future cashflows.
-Lesson development is in progress.
-
-LESSON 1.4: No-arbitrage reasoning
-Explain the role of replication and consistency in valuation.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 2: Replication and stochastic models
 Outline the assumptions behind elementary derivative-pricing models.
-
-LESSON 2.1: European put–call parity
-State compatible exercise, maturity, underlying, financing and dividend assumptions for a parity relation.
-Lesson development is in progress.
-
-LESSON 2.2: Hedging and replication
-Relate dynamic or discrete holdings to derivative cashflows.
-Lesson development is in progress.
-
-LESSON 2.3: Geometric Brownian motion: orientation
-Introduce drift, diffusion and volatility conceptually without assuming prior stochastic-calculus derivations.
-Lesson development is in progress.
-
-LESSON 2.4: Risk-neutral valuation
-Distinguish a pricing measure from forecasting real-world returns.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 3: Analytical valuation and sensitivities
 Introduce a standard reference and its risk measures.
-
-LESSON 3.1: Black–Scholes model
-Outline the assumptions and inputs of a European option reference.
-Lesson development is in progress.
-
-LESSON 3.2: Prices and limiting cases
-Describe consistency checks at extreme strikes or maturities.
-Lesson development is in progress.
-
-LESSON 3.3: Delta, gamma and other sensitivities
-Introduce derivatives of price with respect to model inputs.
-Lesson development is in progress.
-
-LESSON 3.4: Units and finite-difference checks
-Explain how sensitivities are scaled and independently checked.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 4: Numerical pricing methods
 Outline discrete and simulation-based valuation approaches.
-
-LESSON 4.1: Binomial-tree valuation
-Describe backward induction in a finite-time price model.
-Lesson development is in progress.
-
-LESSON 4.2: American exercise decisions
-Distinguish early-exercise valuation from a European terminal payoff.
-Lesson development is in progress.
-
-LESSON 4.3: Monte Carlo pricing and early-exercise limits
-Introduce discounted payoff sampling and explain why American exercise requires an additional stopping method.
-Lesson development is in progress.
-
-LESSON 4.4: Sampling uncertainty and model error
-Separate numerical uncertainty from misspecified market assumptions.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 5: Pricing surrogates and interpretation
 Introduce learned approximation without replacing financial consistency.
-
-LESSON 5.1: Surrogate input and output definitions
-Specify which reference prices a learned model approximates.
-Lesson development is in progress.
-
-LESSON 5.2: Training and held-out parameters
-Distinguish interpolation from evaluation outside fitted conditions.
-Lesson development is in progress.
-
-LESSON 5.3: No-arbitrage diagnostics
-Outline monotonicity, bounds and convexity checks where applicable.
-Lesson development is in progress.
-
-LESSON 5.4: Scope of a pricing comparison
-Separate reference-model approximation from calibrated market validity.
-Lesson development is in progress.
+Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Finance Theory I: course resources
 MIT OpenCourseWare
 https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/download/
+
 Analytics of Finance: lecture notes
 MIT OpenCourseWare
 https://ocw.mit.edu/courses/15-450-analytics-of-finance-fall-2010/pages/lecture-notes/
+

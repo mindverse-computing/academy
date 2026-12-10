@@ -1,7 +1,7 @@
 Introduction to Plasma Dynamics and Physics-Informed Learning
 Introductory
-MODULE AND LESSON OUTLINE DRAFT
-Lesson development is in progress.
+COURSE MODULE PLAN
+Course lessons are in progress.
 
 RECOMMENDED BACKGROUND
 Calculus, vector analysis, elementary electromagnetism and differential equations; Physics AI Methods for surrogate terminology.
@@ -11,103 +11,30 @@ Introductory to this subject, with the stated background; advanced topics are co
 
 MODULE 1: Collective behavior and characteristic scales
 Introduce the conditions under which ionized matter behaves as a plasma.
-
-LESSON 1.1: Quasineutrality and collective response
-Distinguish collective plasma behavior from independent charged particles.
-Lesson development is in progress.
-
-LESSON 1.2: Debye screening
-Introduce electrostatic shielding and the interpretation of screening length.
-Lesson development is in progress.
-
-LESSON 1.3: Plasma frequency and time scales
-Relate collective oscillations to characteristic response times.
-Lesson development is in progress.
-
-LESSON 1.4: Collisionality and scale ordering
-Relate collision times and mean free paths to collective scales and fluid or kinetic model choice.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 2: Charged-particle dynamics
 Outline elementary particle motion in prescribed electromagnetic fields.
-
-LESSON 2.1: Lorentz force and gyromotion
-Describe cyclotron motion and the physical meaning of gyroradius.
-Lesson development is in progress.
-
-LESSON 2.2: Motion along magnetic fields
-Introduce parallel dynamics and simple magnetic-mirror reasoning.
-Lesson development is in progress.
-
-LESSON 2.3: Electric and magnetic drifts
-Outline guiding-center drifts and the assumptions of their use.
-Lesson development is in progress.
-
-LESSON 2.4: Confinement concepts
-Relate particle motion to elementary magnetic-confinement configurations.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 3: Fluid, kinetic and wave descriptions
 Introduce complementary mathematical descriptions of plasma behavior.
-
-LESSON 3.1: Distribution functions and moments
-Connect kinetic distributions with density, flow and pressure moments.
-Lesson development is in progress.
-
-LESSON 3.2: Two-fluid and MHD descriptions
-Introduce fluid moments, closure assumptions and the additional scale restrictions of magnetohydrodynamics.
-Lesson development is in progress.
-
-LESSON 3.3: Electrostatic waves
-Introduce linearization and elementary plasma-wave behavior.
-Lesson development is in progress.
-
-LESSON 3.4: Vlasov dynamics and Landau damping: orientation
-Introduce collisionless velocity-space evolution and phase mixing without requiring the full kinetic dispersion analysis.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 4: Boundaries and observations
 Relate reduced plasma models to physical conditions and measurements.
-
-LESSON 4.1: Plasma sheaths
-Introduce boundary-layer formation near material surfaces.
-Lesson development is in progress.
-
-LESSON 4.2: Equilibrium and transport concepts
-Distinguish force balance from particle or energy transport.
-Lesson development is in progress.
-
-LESSON 4.3: Diagnostic measurements
-Identify quantities measured by common plasma diagnostics.
-Lesson development is in progress.
-
-LESSON 4.4: Reduced computational references
-Outline a finite screening or wave problem with an independent solution.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 5: Introductory plasma surrogates
 Outline a first forward or inverse physics-informed model.
-
-LESSON 5.1: Neural approximation of plasma fields
-Describe coordinates, predicted fields and prescribed conditions.
-Lesson development is in progress.
-
-LESSON 5.2: Equation and boundary residuals
-Identify physical residuals and conditions in a learning objective.
-Lesson development is in progress.
-
-LESSON 5.3: Screening-parameter inference
-Explain how observations constrain a reduced electrostatic parameter.
-Lesson development is in progress.
-
-LESSON 5.4: Verification and limitations
-Outline reference comparisons and the scope of a first plasma surrogate.
-Lesson development is in progress.
+Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Introduction to Plasma Physics I: syllabus and calendar
 MIT OpenCourseWare
 https://ocw.mit.edu/courses/22-611j-introduction-to-plasma-physics-i-fall-2006/pages/syllabus/
+
 Parallel Computing and Scientific Machine Learning: course overview
 MIT course materials
 https://book.sciml.ai/course/
+

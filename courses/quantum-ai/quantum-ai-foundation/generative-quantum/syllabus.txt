@@ -1,7 +1,7 @@
 Introduction to Generative Quantum
 Introductory
-MODULE AND LESSON OUTLINE DRAFT
-Lesson development is in progress.
+COURSE MODULE PLAN
+Course lessons are in progress.
 
 RECOMMENDED BACKGROUND
 Elementary probability and machine learning, plus circuit notation, unitary gates and quantum measurement.
@@ -11,106 +11,34 @@ Introductory to this subject, with the stated background; advanced topics are co
 
 MODULE 1: Generative tasks and quantum objects
 Introduce the different meanings of generation in quantum computing.
-
-LESSON 1.1: Quantum states and Born distributions
-Relate a circuit state to its measurable probability distribution.
-Lesson development is in progress.
-
-LESSON 1.2: Classical and quantum generators
-Distinguish classical proposal models from quantum sampling models.
-Lesson development is in progress.
-
-LESSON 1.3: Circuit generation as a learning task
-Define the quantum objects and conditions to be generated.
-Lesson development is in progress.
-
-LESSON 1.4: Task specification and validity
-Identify constraints that a generated circuit or state must satisfy.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 2: Representations and circuit semantics
 Outline how quantum objects are encoded for a generative model.
-
-LESSON 2.1: Gate vocabularies and wire conventions
-Describe the symbols and ordering needed to represent circuits.
-Lesson development is in progress.
-
-LESSON 2.2: Circuit grammar
-Introduce rules for syntactically well-formed generated sequences.
-Lesson development is in progress.
-
-LESSON 2.3: Unitary action and equivalence
-Distinguish textual similarity from equivalent quantum behavior.
-Lesson development is in progress.
-
-LESSON 2.4: Data splits and duplication
-Outline leakage risks from related circuits and repeated targets.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 3: Born machines and distribution learning
 Introduce quantum sampling models before comparing classical circuit-generation methods.
-
-LESSON 3.1: Parameterized Born machines
-Relate measured bitstrings to the probability distribution defined by a trainable quantum circuit.
-Lesson development is in progress.
-
-LESSON 3.2: Distribution-matching objectives
-Introduce kernel-based discrepancies and distinguish sample-based objectives from exact likelihood access.
-Lesson development is in progress.
-
-LESSON 3.3: Finite shots and trainability
-Outline sampling uncertainty, circuit gradients and limits of small distribution-learning studies.
-Lesson development is in progress.
-
-LESSON 3.4: Classical and quantum generative controls
-Compare classical probability models with quantum sampling under matched targets and resource accounting.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 4: Conditional circuit proposals and verification
 Outline classical generative models for quantum objects as a separate research task.
-
-LESSON 4.1: Autoregressive circuit proposals
-Describe conditional gate-sequence generation and the role of attention-based representations.
-Lesson development is in progress.
-
-LESSON 4.2: Sampling and synthesis controls
-Compare generated candidates with simple circuit search under the same target and selection budget.
-Lesson development is in progress.
-
-LESSON 4.3: Behavioral verification
-Distinguish syntax checks from independent verification of a generated circuit’s quantum action.
-Lesson development is in progress.
-
-LESSON 4.4: Invalid proposals and selection effects
-Report validity, verified success and total proposal cost separately.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 5: Evaluation and scientific interpretation
 Plan a bounded generative-quantum comparison.
-
-LESSON 5.1: Held-out target evaluation
-Define genuinely unseen targets and compatible test conditions.
-Lesson development is in progress.
-
-LESSON 5.2: Quality and computational resources
-Compare validity, physical accuracy and total proposal costs.
-Lesson development is in progress.
-
-LESSON 5.3: State generation versus distribution matching
-Explain why matching measurement probabilities alone does not reconstruct an unknown quantum state.
-Lesson development is in progress.
-
-LESSON 5.4: Scope of generative claims
-Separate proposal quality from verified physical or computational improvement.
-Lesson development is in progress.
+Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Introduction to Deep Learning: course syllabus
 Carnegie Mellon University
 https://deeplearning.cs.cmu.edu/S26/
+
 Fundamentals of quantum algorithms
 IBM Quantum Learning
 https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms
+
 Quantum circuit Born machines
 PennyLane / Gopal Ramesh Dahale
 https://pennylane.ai/demos/tutorial_qcbm
+

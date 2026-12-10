@@ -1,7 +1,7 @@
 Introduction to Computational Quantum Chemistry
 Introductory
-MODULE AND LESSON OUTLINE DRAFT
-Lesson development is in progress.
+COURSE MODULE PLAN
+Course lessons are in progress.
 
 RECOMMENDED BACKGROUND
 Linear algebra, elementary quantum mechanics and basic molecular structure; introductory circuit concepts for the final modules.
@@ -11,106 +11,34 @@ Introductory to this subject, with the stated background; advanced topics are co
 
 MODULE 1: Molecular quantum models
 Introduce the approximations defining a finite electronic-structure problem.
-
-LESSON 1.1: Geometry, charge and spin
-Specify the molecular configuration and relevant electronic sector.
-Lesson development is in progress.
-
-LESSON 1.2: Born–Oppenheimer approximation
-Describe the separation of electronic and nuclear motion.
-Lesson development is in progress.
-
-LESSON 1.3: Orbital basis sets
-Introduce finite representations of molecular electronic states.
-Lesson development is in progress.
-
-LESSON 1.4: Energy conventions and units
-Distinguish electronic, nuclear and total-energy quantities.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 2: Mean-field electronic structure
 Outline the first classical reference for molecular calculations.
-
-LESSON 2.1: Orbitals and Slater determinants
-Relate antisymmetry to determinant-based wavefunctions.
-Lesson development is in progress.
-
-LESSON 2.2: Hartree–Fock principles
-Introduce variational optimization within a mean-field state family.
-Lesson development is in progress.
-
-LESSON 2.3: Self-consistent field calculations
-Outline the iterative construction of consistent orbitals and density.
-Lesson development is in progress.
-
-LESSON 2.4: Kohn–Sham DFT and correlation: orientation
-Distinguish approximate density functionals from Hartree–Fock and correlated wavefunction methods.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 3: Correlation and finite references
 Introduce correlated descriptions and independent benchmarks.
-
-LESSON 3.1: Configuration interaction
-Describe expansion in electronic configurations within a fixed basis.
-Lesson development is in progress.
-
-LESSON 3.2: Finite-basis exact diagonalization
-Explain what full configuration interaction is exact with respect to.
-Lesson development is in progress.
-
-LESSON 3.3: Basis and correlation errors
-Separate finite representation errors from solver approximations.
-Lesson development is in progress.
-
-LESSON 3.4: Comparing molecular energies
-Identify compatible states, geometries and references for a comparison.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 4: Fermions and quantum encodings
 Outline conversion from electronic operators to qubit representations.
-
-LESSON 4.1: Creation and annihilation operators
-Introduce occupation-number notation and anticommutation rules.
-Lesson development is in progress.
-
-LESSON 4.2: Second-quantized Hamiltonians
-Describe one- and two-electron contributions in an orbital basis.
-Lesson development is in progress.
-
-LESSON 4.3: Jordan–Wigner encoding
-Outline the mapping from fermionic operators to Pauli strings.
-Lesson development is in progress.
-
-LESSON 4.4: Particle number and symmetry sectors
-Explain why a state must remain in the intended electronic sector.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 5: Variational quantum chemistry
 Introduce small quantum-circuit calculations with independent checks.
-
-LESSON 5.1: Variational bounds and energy estimation
-State the fixed-Hamiltonian assumptions of an energy bound and distinguish statistical or mitigated estimates.
-Lesson development is in progress.
-
-LESSON 5.2: Ansatz and parameter optimization
-Outline state preparation and classical optimization choices.
-Lesson development is in progress.
-
-LESSON 5.3: A small hydrogen-molecule example
-Describe the scope of a finite-basis molecular demonstration.
-Lesson development is in progress.
-
-LESSON 5.4: Observables and interpretation
-Introduce reduced-density information and limits of finite energy comparisons.
-Lesson development is in progress.
+Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Self-consistent field methods and electronic-structure user guide
 PySCF
 https://pyscf.org/user/scf.html
+
 Variational Quantum Eigensolver
 IBM Quantum Learning
 https://quantum.cloud.ibm.com/learning/en/courses/quantum-diagonalization-algorithms/vqe
+
 Density functional theory
 PySCF
 https://pyscf.org/user/dft.html
+

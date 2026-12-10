@@ -1,7 +1,7 @@
 Introduction to Brain Computer Interface
 Introductory
-MODULE AND LESSON OUTLINE DRAFT
-Lesson development is in progress.
+COURSE MODULE PLAN
+Course lessons are in progress.
 
 RECOMMENDED BACKGROUND
 Elementary neurophysiology, probability, linear algebra and time-series concepts; EEG conventions are introduced here.
@@ -11,106 +11,34 @@ Introductory to this subject, with the stated background; advanced topics are co
 
 MODULE 1: Neural measurements and BCI systems
 Introduce signals, acquisition and intended communication or control tasks.
-
-LESSON 1.1: Neural activity and measured signals
-Distinguish physiological activity from an electrode or sensor observation.
-Lesson development is in progress.
-
-LESSON 1.2: Invasive and non-invasive interfaces
-Outline how recording modalities differ in resolution and use.
-Lesson development is in progress.
-
-LESSON 1.3: EEG channels, references and units
-Describe metadata needed to interpret a recording correctly.
-Lesson development is in progress.
-
-LESSON 1.4: BCI system components
-Introduce acquisition, preprocessing, decoding and feedback roles.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 2: Signal-processing foundations
 Outline the transformations used to describe recorded neural signals.
-
-LESSON 2.1: Sampling, aliasing and time resolution
-Relate bandwidth and sampling rate, including antialias filtering before downsampling.
-Lesson development is in progress.
-
-LESSON 2.2: Frequency representations
-Introduce spectra and frequency-band summaries of a signal.
-Lesson development is in progress.
-
-LESSON 2.3: Filtering and timing
-Describe passbands, phase effects and causal versus offline processing.
-Lesson development is in progress.
-
-LESSON 2.4: Epochs and event alignment
-Explain how trials and events define analysis windows.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 3: Artifacts and experimental paradigms
 Relate data quality to the type of BCI task.
-
-LESSON 3.1: Non-neural artifacts
-Introduce eye, muscle, movement and recording-related contamination.
-Lesson development is in progress.
-
-LESSON 3.2: Motor-imagery paradigms
-Describe task structure and relevant sensor-level observations.
-Lesson development is in progress.
-
-LESSON 3.3: Event-related potentials
-Introduce responses aligned to a specified stimulus or event.
-Lesson development is in progress.
-
-LESSON 3.4: Steady-state evoked responses
-Outline frequency-tagged stimulation and its decoding assumptions.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 4: Features and simple decoders
 Introduce interpretable statistical baselines before complex networks.
-
-LESSON 4.1: Feature construction
-Describe temporal, spectral and spatial summaries used for prediction.
-Lesson development is in progress.
-
-LESSON 4.2: LDA and regularized linear decoding
-Introduce discriminant models for neural features and explain why covariance regularization may be necessary.
-Lesson development is in progress.
-
-LESSON 4.3: Training and calibration
-Distinguish model fitting from adaptation using target-session data.
-Lesson development is in progress.
-
-LESSON 4.4: Accuracy, class balance and selection time
-Distinguish balanced metrics from task throughput, including the assumptions behind information-transfer rates.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 5: Evaluation and interpretation
 Plan a first reproducible neural-decoding comparison.
-
-LESSON 5.1: Subject and session splits
-Separate generalization across recordings, sessions and individuals.
-Lesson development is in progress.
-
-LESSON 5.2: Window and trial leakage
-Explain why overlapping or related windows need grouped evaluation.
-Lesson development is in progress.
-
-LESSON 5.3: Public-data metadata
-Identify event labels, montages and acquisition conditions in a dataset.
-Lesson development is in progress.
-
-LESSON 5.4: Limits of offline decoding
-Distinguish retrospective classification from an effective closed-loop interface.
-Lesson development is in progress.
+Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Introduction To Modern Brain-Computer Interface Design
 Christian Kothe, SCCN/UCSD
 https://eeglab.ucsd.edu/wiki/Introduction_To_Modern_Brain-Computer_Interface_Design
+
 The typical M/EEG workflow
 MNE-Python
 https://mne.tools/stable/documentation/cookbook.html
+
 API and Main Concepts
 MOABB
 https://moabb.neurotechx.com/docs/api.html
+

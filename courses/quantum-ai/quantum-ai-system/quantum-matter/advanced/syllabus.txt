@@ -1,7 +1,7 @@
 Advanced Many-Body Modeling and Scientific Validation
 Advanced
-MODULE AND LESSON OUTLINE DRAFT
-Lesson development is in progress.
+COURSE MODULE PLAN
+Course lessons are in progress.
 
 RECOMMENDED BACKGROUND
 The corresponding intermediate subject outline and its numerical, statistical and model-evaluation concepts.
@@ -11,106 +11,34 @@ Research-method level: compare specialized formulations and their limitations; t
 
 MODULE 1: Research questions and difficult regimes
 Define an observable-centered investigation of many-body physics.
-
-LESSON 1.1: Frustration and competing interactions
-Introduce regimes where classical or numerical references become challenging.
-Lesson development is in progress.
-
-LESSON 1.2: Disorder, temperature and ensembles
-Distinguish averaging over quenched disorder from thermal averages and dynamical sampling.
-Lesson development is in progress.
-
-LESSON 1.3: Reference uncertainty
-Separate physical ambiguity from solver and sampling errors.
-Lesson development is in progress.
-
-LESSON 1.4: Research observables and scope
-Define which finite-system results address the intended question.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 2: Symmetry, topology and scaling
 Outline constraints and extrapolations requiring careful interpretation.
-
-LESSON 2.1: Symmetry-aware representations
-Describe enforcement or verification of a physical symmetry sector.
-Lesson development is in progress.
-
-LESSON 2.2: Berry phases and topological invariants
-Specify symmetry, boundary and gap assumptions before interpreting Berry phases or Chern numbers.
-Lesson development is in progress.
-
-LESSON 2.3: Finite-size scaling
-Outline what multiple sizes contribute to critical-behavior analysis.
-Lesson development is in progress.
-
-LESSON 2.4: Critical inference versus prediction
-Distinguish fitted observables from evidence for a phase transition.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 3: Advanced learned states and transfer
 Study representations that generalize beyond one finite calculation.
-
-LESSON 3.1: Neural-state architecture choices
-Relate representation structure to symmetries and correlations.
-Lesson development is in progress.
-
-LESSON 3.2: Stochastic reconfiguration and sampling reliability
-Outline variational-state optimization, autocorrelation controls and convergence diagnostics in difficult regimes.
-Lesson development is in progress.
-
-LESSON 3.3: Transfer across couplings and sizes
-Define interpolation and extrapolation tests for learned models.
-Lesson development is in progress.
-
-LESSON 3.4: Uncertainty and model disagreement
-Assess whether learned predictions remain reliable in new regimes.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 4: Driven, open and materials systems
 Distinguish advanced physical roles within computational matter research.
-
-LESSON 4.1: Driven quantum dynamics
-Describe time-dependent forcing and relevant observables.
-Lesson development is in progress.
-
-LESSON 4.2: Dissipative and steady-state descriptions
-Outline open-system states and long-time evaluation criteria.
-Lesson development is in progress.
-
-LESSON 4.3: Coupling model components
-Identify compatible variables and approximation errors between components.
-Lesson development is in progress.
-
-LESSON 4.4: Materials potentials and quantum states
-Separate atomistic force models from electronic or many-body wavefunctions.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 5: Scientific comparison and reproducibility
 Plan a defensible advanced numerical study.
-
-LESSON 5.1: Independent solver comparisons
-Choose complementary references for an observable or physical regime.
-Lesson development is in progress.
-
-LESSON 5.2: Error and resource accounting
-Separate finite size, truncation, sampling and computational costs.
-Lesson development is in progress.
-
-LESSON 5.3: Controlled model updates
-Assess improvements while retaining performance on earlier test regimes.
-Lesson development is in progress.
-
-LESSON 5.4: Reproducible conclusions
-Specify the evidence and applicability limits required for scientific interpretation.
-Lesson development is in progress.
+Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Solid State Physics
 David Tong, University of Cambridge
 https://davidtong.org/teaching/solid-state-physics/
+
 The density-matrix renormalization group in the age of matrix product states
 Ulrich Schollwöck; Annals of Physics (2011)
 https://arxiv.org/abs/1008.3477
+
 Solving the Quantum Many-Body Problem with Artificial Neural Networks
 Carleo and Troyer; Science (2017)
 https://arxiv.org/abs/1606.02318
+

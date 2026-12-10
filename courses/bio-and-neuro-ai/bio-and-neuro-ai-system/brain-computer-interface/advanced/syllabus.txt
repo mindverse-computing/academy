@@ -1,7 +1,7 @@
 Advanced Neural Decoding and Adaptive BCI Systems
 Advanced
-MODULE AND LESSON OUTLINE DRAFT
-Lesson development is in progress.
+COURSE MODULE PLAN
+Course lessons are in progress.
 
 RECOMMENDED BACKGROUND
 The corresponding intermediate subject outline and its numerical, statistical and model-evaluation concepts.
@@ -11,109 +11,38 @@ Research-method level: compare specialized formulations and their limitations; t
 
 MODULE 1: Research scope and neural modalities
 Define the recording and behavioral boundaries of an advanced BCI study.
-
-LESSON 1.1: Intended task and observables
-Specify what the system should infer from the neural signal.
-Lesson development is in progress.
-
-LESSON 1.2: EEG, MEG and intracortical recordings
-Distinguish modality-specific representations and transfer assumptions.
-Lesson development is in progress.
-
-LESSON 1.3: Acquisition and behavioral context
-Identify information needed to interpret signal–target relationships.
-Lesson development is in progress.
-
-LESSON 1.4: Acceptance criteria and study scope
-Connect intended use to independently measurable research outcomes.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 2: Self-supervised and pretrained models
 Outline representation learning and adaptation across neural recordings.
-
-LESSON 2.1: Pretraining objectives
-Introduce reconstruction, contrastive and sequence-prediction approaches.
-Lesson development is in progress.
-
-LESSON 2.2: Sensor-aware and temporal representations
-Describe how layout and recording duration enter a model.
-Lesson development is in progress.
-
-LESSON 2.3: Frozen and adapted decoders
-Compare representation reuse with task-specific fine-tuning.
-Lesson development is in progress.
-
-LESSON 2.4: Overlap and domain-shift evaluation
-Assess pretraining leakage and new recording conditions.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 3: Dynamics, feedback and system interfaces
 Relate neural predictions to an explicitly timed system.
-
-LESSON 3.1: State-space decoding and Kalman filtering
-Relate latent neural or movement states to noisy observations and specify filtering assumptions.
-Lesson development is in progress.
-
-LESSON 3.2: Multimodal neural inference
-Outline alignment and compatibility of complementary information sources.
-Lesson development is in progress.
-
-LESSON 3.3: Causal decoding and coadaptive feedback
-Distinguish decoder updates from user adaptation and account for acquisition-to-feedback latency.
-Lesson development is in progress.
-
-LESSON 3.4: Delayed and stale observations
-Identify failures arising from asynchronous or outdated information.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 4: Uncertainty and adaptation
 Outline adaptive models without conflating improvement with user benefit.
-
-LESSON 4.1: Confidence and rejection behavior
-Assess uncertainty in relation to decoder decisions.
-Lesson development is in progress.
-
-LESSON 4.2: User and session variability
-Describe subgroup and session-specific generalization differences.
-Lesson development is in progress.
-
-LESSON 4.3: Continual updates and forgetting
-Compare new-session adaptation with retention of previous capabilities.
-Lesson development is in progress.
-
-LESSON 4.4: Adaptation-data limits
-Specify the labels, interactions and calibration budget available during updates.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 5: Research validation and interpretation
 Plan reproducible assessment and appropriate conclusions.
-
-LESSON 5.1: Closed-loop outcomes and participant safeguards
-Distinguish offline accuracy from interaction outcomes and identify consent, privacy and protocol requirements.
-Lesson development is in progress.
-
-LESSON 5.2: Independent controls and ablations
-Identify comparisons isolating representation, adaptation and feedback effects.
-Lesson development is in progress.
-
-LESSON 5.3: Data and model lineage
-Track recording permissions, preprocessing and compatible model versions.
-Lesson development is in progress.
-
-LESSON 5.4: Limits of neural-decoding claims
-Separate research prediction results from clinical or assistive effectiveness.
-Lesson development is in progress.
+Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Introduction To Modern Brain-Computer Interface Design
 Christian Kothe, SCCN/UCSD
 https://eeglab.ucsd.edu/wiki/Introduction_To_Modern_Brain-Computer_Interface_Design
+
 The typical M/EEG workflow
 MNE-Python
 https://mne.tools/stable/documentation/cookbook.html
+
 API and Main Concepts
 MOABB
 https://moabb.neurotechx.com/docs/api.html
+
 EEGNet: A Compact Convolutional Network for EEG-based Brain-Computer Interfaces
 Lawhern et al.; Journal of Neural Engineering (2018)
 https://arxiv.org/abs/1611.08024
+

@@ -1,7 +1,7 @@
 Introduction to Futures and Systematic Trading
 Introductory
-MODULE AND LESSON OUTLINE DRAFT
-Lesson development is in progress.
+COURSE MODULE PLAN
+Course lessons are in progress.
 
 RECOMMENDED BACKGROUND
 Basic financial arithmetic, probability and time-series data; contract conventions are introduced here.
@@ -11,103 +11,30 @@ Introductory to this subject, with the stated background; advanced topics are co
 
 MODULE 1: Futures contracts and accounting
 Introduce the traded instrument before studying systematic rules.
-
-LESSON 1.1: Contract specifications and ticks
-Describe quotation, tick size, multiplier and expiration conventions.
-Lesson development is in progress.
-
-LESSON 1.2: Daily settlement and margin
-Distinguish variation-margin cashflows, initial margin and trading profit, including daily mark-to-market conventions.
-Lesson development is in progress.
-
-LESSON 1.3: Positions and tick-valued profit
-Relate contract quantities and price changes to account outcomes.
-Lesson development is in progress.
-
-LESSON 1.4: Expiration, rolls and continuous-series artifacts
-Separate executable contract prices from adjusted continuous histories used for research.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 2: Information and simple signals
 Outline causal rule definitions using available observations.
-
-LESSON 2.1: Point-in-time market data
-Define which prices and other observations are known at a decision time.
-Lesson development is in progress.
-
-LESSON 2.2: Trend and breakout rules
-Introduce transparent directional signals and their assumptions.
-Lesson development is in progress.
-
-LESSON 2.3: Mean-reversion hypotheses
-Describe reversal rules and their dependence on market regime.
-Lesson development is in progress.
-
-LESSON 2.4: Signal timing and fills
-Distinguish an observed signal from a tradable execution assumption.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 3: Costs and risk controls
 Relate a systematic rule to explicit financial quantities.
-
-LESSON 3.1: Positions and exposure
-Describe how a signal determines contract holdings.
-Lesson development is in progress.
-
-LESSON 3.2: Transaction costs
-Outline commissions, spreads and other execution-cost assumptions.
-Lesson development is in progress.
-
-LESSON 3.3: Volatility and position scaling
-Introduce exposure changes based on an estimated risk scale.
-Lesson development is in progress.
-
-LESSON 3.4: Daily accounting
-Reconcile holdings, turnover and marked profit or loss over time.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 4: Introductory forecasting models
 Introduce supervised prediction as a separate task from trading decisions.
-
-LESSON 4.1: Return targets
-Define the forecast horizon and label convention.
-Lesson development is in progress.
-
-LESSON 4.2: Feature construction
-Describe causal predictors and training-only transformations.
-Lesson development is in progress.
-
-LESSON 4.3: Regression and classification baselines
-Outline simple statistical models for returns or directions.
-Lesson development is in progress.
-
-LESSON 4.4: Forecast versus decision quality
-Distinguish predictive accuracy from costed trading outcomes.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 5: Chronological evaluation
 Plan a transparent first systematic-futures comparison.
-
-LESSON 5.1: Training and evaluation periods
-Separate fitting and rule selection from future testing.
-Lesson development is in progress.
-
-LESSON 5.2: Research selection bias
-Explain why trying many rules affects observed performance.
-Lesson development is in progress.
-
-LESSON 5.3: Cost and regime stress
-Assess sensitivity to execution assumptions and adverse conditions.
-Lesson development is in progress.
-
-LESSON 5.4: Interpreting simulated results
-Distinguish a historical comparison from executable or future performance.
-Lesson development is in progress.
+Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Introduction to Futures
 CME Group
 https://www.cmegroup.com/education/courses/introduction-to-futures
+
 Forecasting: Principles and Practice — The forecaster’s toolbox
 Hyndman and Athanasopoulos
 https://otexts.com/fpp3/toolbox.html
+

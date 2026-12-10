@@ -1,7 +1,7 @@
 Introduction to Multi-Omics Analysis
 Introductory
-MODULE AND LESSON OUTLINE DRAFT
-Lesson development is in progress.
+COURSE MODULE PLAN
+Course lessons are in progress.
 
 RECOMMENDED BACKGROUND
 Basic molecular biology, probability, statistics and data-matrix interpretation; prior single-cell expertise is not assumed.
@@ -11,106 +11,34 @@ Introductory to this subject, with the stated background; advanced topics are co
 
 MODULE 1: Molecular measurements and data structures
 Introduce the biological units and assays represented in an omics dataset.
-
-LESSON 1.1: Genomic, epigenomic and molecular assays
-Distinguish genetic variants, chromatin accessibility, RNA, proteins and metabolites as different measured features.
-Lesson development is in progress.
-
-LESSON 1.2: Samples, cells and cohorts
-Identify the unit of observation and sources of biological replication.
-Lesson development is in progress.
-
-LESSON 1.3: Matrices and assay metadata
-Describe feature, observation and annotation structures used in analysis.
-Lesson development is in progress.
-
-LESSON 1.4: Missing values and measurement zeros
-Distinguish absent observations from low or zero measured abundance.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 2: Study design and data quality
 Outline the statistical foundations of a trustworthy first analysis.
-
-LESSON 2.1: Biological questions and estimands
-Connect an analysis question to a specified comparison or target.
-Lesson development is in progress.
-
-LESSON 2.2: Experimental design and confounding
-Introduce batch effects, covariates and limits of observational comparisons.
-Lesson development is in progress.
-
-LESSON 2.3: Assay-specific quality control
-Contrast count depth, chromatin-quality, protein-detection and sample-level checks across assay types.
-Lesson development is in progress.
-
-LESSON 2.4: Provenance and preprocessing decisions
-Record exclusions and transformations without using evaluation outcomes.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 3: Normalization and exploratory structure
 Introduce representations used before statistical or predictive modeling.
-
-LESSON 3.1: Counts and abundance scales
-Explain why measurement distributions affect transformation choices.
-Lesson development is in progress.
-
-LESSON 3.2: Normalization and transformations
-Outline common strategies and the assumptions they introduce.
-Lesson development is in progress.
-
-LESSON 3.3: Dimension reduction
-Introduce principal components as an exploratory representation.
-Lesson development is in progress.
-
-LESSON 3.4: Clustering and interpretation
-Distinguish exploratory grouping from validated biological classifications.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 4: Statistical and predictive baselines
 Outline elementary methods with clearly separated scientific objectives.
-
-LESSON 4.1: Regression and classification
-Introduce simple predictors and their input–target definitions.
-Lesson development is in progress.
-
-LESSON 4.2: Independent evaluation splits
-Distinguish sample, donor and cohort holdouts.
-Lesson development is in progress.
-
-LESSON 4.3: Differential expression and biological replication
-Introduce condition contrasts, effect sizes and donor-aware inference without treating individual cells as independent donors.
-Lesson development is in progress.
-
-LESSON 4.4: Multiple testing and uncertainty
-Introduce false-discovery control without equating it to predictive accuracy.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 5: Single cells and integrative questions
 Prepare the transition from individual assays to multi-omics studies.
-
-LESSON 5.1: Bulk versus single-cell analysis
-Compare biological resolution and statistical-unit assumptions.
-Lesson development is in progress.
-
-LESSON 5.2: Markers and donor-level inference
-Distinguish exploratory cell markers from replicated condition comparisons.
-Lesson development is in progress.
-
-LESSON 5.3: Paired and unpaired modalities
-Introduce the alignment question in combining molecular measurements.
-Lesson development is in progress.
-
-LESSON 5.4: Scope of an initial omics analysis
-Outline interpretation, uncertainty and reproducibility requirements.
-Lesson development is in progress.
+Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Best practices for single-cell analysis across modalities
 Heumos et al.; Nature Reviews Genetics (2023)
 https://pmc.ncbi.nlm.nih.gov/articles/PMC10066026/
+
 Paired integration
 Single-cell Best Practices authors
 https://www.sc-best-practices.org/multimodal-integration/paired-integration/
+
 Multi-Omics Factor Analysis: FAQ
 MOFA authors
 https://biofam.github.io/MOFA2/faq.html
+

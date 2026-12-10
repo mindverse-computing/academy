@@ -1,0 +1,90 @@
+Introduction to Optimization
+Introductory
+COURSE MODULE PLAN
+Course lessons are in progress.
+
+RECOMMENDED BACKGROUND
+Multivariable calculus, introductory linear algebra and Python/NumPy. Numerical Methods Modules 1–5 and 7, or equivalent; full PDE study is not required.
+
+LEVEL SCOPE
+Extended introductory classical optimization. Proof ideas and small transparent algorithms accompany library comparisons; advanced conic, integer and PDE-constrained theory remain later study.
+
+MODULE 1: Optimization problems, variables and constraints
+Formulate a decision with a domain, objective, constraints and evidence.
+Preparation: Multivariable calculus, introductory linear algebra and Python/NumPy. Numerical Methods Modules 1–5 and 7, or equivalent; full PDE study is not required.
+Course lessons are in progress.
+
+MODULE 2: Derivatives, convexity and optimality
+Build geometric and analytic conditions before interpreting solver termination.
+Preparation: Previous modules and the stated numerical-computing prerequisites.
+Course lessons are in progress.
+
+MODULE 3: Gradient methods, scaling and line search
+Derive descent and choose steps through interpretable model checks.
+Preparation: Previous modules and the stated numerical-computing prerequisites.
+Course lessons are in progress.
+
+MODULE 4: Newton, quasi-Newton and trust-region methods
+Use local curvature without assuming every Hessian produces a safe step.
+Preparation: Previous modules and the stated numerical-computing prerequisites.
+Course lessons are in progress.
+
+MODULE 5: Least squares, inverse problems and parameter fitting
+Attach parameter estimates to a specified residual model and identifiability evidence.
+Preparation: Previous modules and the stated numerical-computing prerequisites.
+Course lessons are in progress.
+
+MODULE 6: Linear and quadratic programming
+Use geometry and primal-dual residuals on small convex programs.
+Preparation: Previous modules and the stated numerical-computing prerequisites.
+Course lessons are in progress.
+
+MODULE 7: Nonlinear constraints and KKT conditions
+Keep feasibility, constraint qualifications and local optimality distinct.
+Preparation: Previous modules and the stated numerical-computing prerequisites.
+Course lessons are in progress.
+
+MODULE 8: Nonsmooth regularization and proximal methods
+Treat kinks through subgradients, proximal maps and explicit composite objectives.
+Preparation: Previous modules and the stated numerical-computing prerequisites.
+Course lessons are in progress.
+
+MODULE 9: Stochastic and derivative-free search
+Use randomness and scarce evaluations with explicit budgets and limited claims.
+Preparation: Previous modules and the stated numerical-computing prerequisites.
+Course lessons are in progress.
+
+MODULE 10: A complete verified optimization study
+Finish a constrained model with derivative checks, certificates and sensitivity.
+Preparation: Previous modules and the stated numerical-computing prerequisites.
+Course lessons are in progress.
+
+CURRICULUM REFERENCES
+Convex Optimization
+Stephen Boyd and Lieven Vandenberghe
+https://web.stanford.edu/~boyd/cvxbook/
+
+MIT Nonlinear Optimization: syllabus
+MIT OpenCourseWare (Spring 2025)
+https://ocw.mit.edu/courses/6-7220j-nonlinear-optimization-spring-2025/pages/syllabus/
+
+SciPy optimization and root finding
+SciPy documentation
+https://docs.scipy.org/doc/scipy/reference/optimize.html
+
+Numerical Optimization (second edition)
+Jorge Nocedal and Stephen J. Wright
+https://link.springer.com/book/10.1007/978-0-387-40065-5
+
+Proximal Algorithms
+Neal Parikh and Stephen Boyd (2014)
+https://web.stanford.edu/~boyd/papers/prox_algs.html
+
+Optimization Methods for Large-Scale Machine Learning
+Léon Bottou, Frank E. Curtis and Jorge Nocedal (2018)
+https://arxiv.org/abs/1606.04838
+
+Adam: A Method for Stochastic Optimization
+Diederik P. Kingma and Jimmy Ba (ICLR 2015)
+https://arxiv.org/abs/1412.6980
+

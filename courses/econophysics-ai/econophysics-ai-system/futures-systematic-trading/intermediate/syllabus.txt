@@ -1,7 +1,7 @@
 Time-Series Learning for Systematic Futures Research
 Intermediate
-MODULE AND LESSON OUTLINE DRAFT
-Lesson development is in progress.
+COURSE MODULE PLAN
+Course lessons are in progress.
 
 RECOMMENDED BACKGROUND
 The corresponding introductory subject outline, plus numerical linear algebra, statistical estimation and basic machine-learning concepts.
@@ -11,103 +11,30 @@ Method-comparison level: connect physical or statistical assumptions to represen
 
 MODULE 1: Chronological experimental design
 Define robust evaluation of financial time-series models.
-
-LESSON 1.1: Walk-forward comparisons
-Describe repeated training and evaluation using past-to-future ordering.
-Lesson development is in progress.
-
-LESSON 1.2: Overlapping labels and purged evaluation
-Explain horizon-aware separation of labels and information sets in chronological validation.
-Lesson development is in progress.
-
-LESSON 1.3: Point-in-time event features
-Account for publication times, revisions and unavailable observations.
-Lesson development is in progress.
-
-LESSON 1.4: Selection and multiplicity
-Outline controls for choosing among many research alternatives.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 2: Term structure and relative value
 Introduce relationships between futures contracts and maturities.
-
-LESSON 2.1: Futures curves, basis and cost of carry
-Distinguish observed futures maturities from forwards and specify financing, storage and convenience-yield assumptions.
-Lesson development is in progress.
-
-LESSON 2.2: Roll accounting and carry
-Separate a carry hypothesis from executed roll cashflows.
-Lesson development is in progress.
-
-LESSON 2.3: Spread and hedge definitions
-Outline relative-value positions with explicit units and lags.
-Lesson development is in progress.
-
-LESSON 2.4: Structural breaks
-Assess whether historical spread relationships remain stable.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 3: Volatility and nonlinear forecasts
 Outline candidate predictors and risk-related models.
-
-LESSON 3.1: Volatility forecasting
-Compare variance predictions with simple historical references.
-Lesson development is in progress.
-
-LESSON 3.2: Exposure scaling
-Describe failures caused by gaps or very small volatility estimates.
-Lesson development is in progress.
-
-LESSON 3.3: Nonlinear tabular models
-Outline tree or kernel approaches under matched feature definitions.
-Lesson development is in progress.
-
-LESSON 3.4: Chronological tuning
-Separate model selection from independent forecast comparisons.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 4: Temporal models and microstructure
 Relate sequence prediction to information and execution constraints.
-
-LESSON 4.1: Sequence-model context
-Define observed history and genuinely known future covariates.
-Lesson development is in progress.
-
-LESSON 4.2: Cross-series forecasting
-Outline use of related contracts without contaminating future targets.
-Lesson development is in progress.
-
-LESSON 4.3: Order-book events
-Introduce reconstruction of time-stamped quote and trade information.
-Lesson development is in progress.
-
-LESSON 4.4: Latency and execution limits
-Distinguish price-movement prediction from achievable order execution.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 5: Robustness and research interpretation
 Plan an intermediate commodity or contract benchmark.
-
-LESSON 5.1: Forecast and financial metrics
-Choose separate measures for prediction and costed decisions.
-Lesson development is in progress.
-
-LESSON 5.2: Parameter and regime sensitivity
-Assess dependence on tuning and market conditions.
-Lesson development is in progress.
-
-LESSON 5.3: Dependence-aware uncertainty
-Outline uncertainty estimates that respect temporal structure.
-Lesson development is in progress.
-
-LESSON 5.4: Scope of a futures benchmark
-State data, simulator and contract limitations affecting conclusions.
-Lesson development is in progress.
+Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Introduction to Futures
 CME Group
 https://www.cmegroup.com/education/courses/introduction-to-futures
+
 Forecasting: Principles and Practice — The forecaster’s toolbox
 Hyndman and Athanasopoulos
 https://otexts.com/fpp3/toolbox.html
+

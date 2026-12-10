@@ -1,0 +1,74 @@
+Introduction to PINN
+Introductory
+COURSE MODULE PLAN
+Course lessons are in progress.
+
+RECOMMENDED BACKGROUND
+Basic Python functions, arrays and loops; elementary calculus and linear algebra. Tensor shapes, automatic differentiation, ODE/PDE notation and physical balances are developed in the course. PhysicsNeMo is not required.
+
+LEVEL SCOPE
+An introductory, ten-module orientation to PINNs with five extensive lessons per module. Forward and inverse examples state their physical assumptions and evidence limits.
+
+MODULE 1: Differentiation, tensors and computational graphs
+Connect a physical measurement to a function, local sensitivities, computation graphs and a differentiable implementation.
+Preparation: Basic Python and elementary calculus; tensor shapes and local derivatives are developed here.
+Course lessons are in progress.
+
+MODULE 2: Multilayer perceptrons and learned representations
+Build a nonlinear coordinate model by opening neurons, hidden features, array operations and registered model state.
+Preparation: Module 1: values, chain rules, parameter state and tensor roles.
+Course lessons are in progress.
+
+MODULE 3: Learning, optimization and attention
+Develop the supervised update mechanism and introduce attention as a distinct way to exchange information between scientific tokens.
+Preparation: Modules 1–2: model values, gradients and batch shapes. Lessons 3.4–3.5 are optional attention enrichment.
+Course lessons are in progress.
+
+MODULE 4: Neural fields and coordinate derivatives
+Treat a smooth coordinate network as a field and follow first, second and mixed derivative paths. The learning prerequisites are Lessons 3.1–3.3; attention is optional context.
+Preparation: Modules 1–2 and Lessons 3.1–3.3: smooth models, differentiation and fitting. Attention is not assumed.
+Course lessons are in progress.
+
+MODULE 5: Physical laws, residuals and conditions
+Turn declared physical assumptions and conservation statements into equations, conditions and independently interpreted residuals.
+Preparation: Module 4: field derivatives and units; basic conservation is derived from the chosen systems.
+Course lessons are in progress.
+
+MODULE 6: A first PINN for a cooling object
+Build one complete coordinate-model study from a cooling equation and an initial value, with separate training and assessment evidence.
+Preparation: Modules 4–5 plus the optimizer and checkpoint roles in Lessons 3.1–3.3. Required normalization is introduced within the study.
+Course lessons are in progress.
+
+MODULE 7: A PINN for heat through a rod
+Extend the construction to a space-time field with endpoints, an initial profile, separate derivative paths and whole-domain heat transport.
+Preparation: Module 6: complete residual fitting and independent assessment; Module 4 supplies space-time derivatives.
+Course lessons are in progress.
+
+MODULE 8: Scaling and condition enforcement
+Transform inputs, fields, derivatives and objectives consistently while distinguishing physical equivalence from changes to optimization.
+Preparation: Modules 6–7: the cooling and rod examples supply concrete scaling and condition choices to generalize.
+Course lessons are in progress.
+
+MODULE 9: Sampling and diagnosing PINNs
+Make the empirical training measure explicit and diagnose field, residual and condition failures before choosing a targeted repair.
+Preparation: Modules 4–8: derivatives, residuals, scale factors and trial fields.
+Course lessons are in progress.
+
+MODULE 10: Inverse PINNs and identifiability
+Infer a physical coefficient while separating noisy observations, state approximation, structural ambiguity and parameter sensitivity.
+Preparation: Modules 5–9: complete forward problems, sampling and independent assessment; the coefficient-inference problem is introduced here.
+Course lessons are in progress.
+
+CURRICULUM REFERENCES
+Parallel Computing and Scientific Machine Learning: course overview
+MIT course materials
+https://book.sciml.ai/course/
+
+Learn the Basics
+PyTorch
+https://docs.pytorch.org/tutorials/beginner/basics/intro.html
+
+Physics Informed Deep Learning (Part I): Data-driven Solutions of Nonlinear Partial Differential Equations
+Raissi, Perdikaris and Karniadakis
+https://arxiv.org/abs/1711.10561
+

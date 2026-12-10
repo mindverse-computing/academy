@@ -1,7 +1,7 @@
 Econometric, Agent-Based and Learned Market Models
 Intermediate
-MODULE AND LESSON OUTLINE DRAFT
-Lesson development is in progress.
+COURSE MODULE PLAN
+Course lessons are in progress.
 
 RECOMMENDED BACKGROUND
 The corresponding introductory subject outline, plus numerical linear algebra, statistical estimation and basic machine-learning concepts.
@@ -11,109 +11,38 @@ Method-comparison level: connect physical or statistical assumptions to represen
 
 MODULE 1: Point-in-time economic data
 Define information sets suitable for reproducible market modeling.
-
-LESSON 1.1: Publication and revision histories
-Describe how economic data become available over time.
-Lesson development is in progress.
-
-LESSON 1.2: Temporal alignment
-Align predictors and targets without using unavailable future values.
-Lesson development is in progress.
-
-LESSON 1.3: Sector and input-output data
-Introduce structured measurements of economic relationships.
-Lesson development is in progress.
-
-LESSON 1.4: Data quality and missingness
-Outline checks on coverage, changing definitions and missing observations.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 2: Multivariate and latent-state models
 Outline established approaches to market and macroeconomic dynamics.
-
-LESSON 2.1: VARs, stationarity and cointegration
-Distinguish stationary lag models, integrated series and error-correction representations before interpreting forecasts.
-Lesson development is in progress.
-
-LESSON 2.2: Factor models
-Introduce shared low-dimensional variation across observed series.
-Lesson development is in progress.
-
-LESSON 2.3: Linear state-space models
-Distinguish evolving latent states from noisy observations.
-Lesson development is in progress.
-
-LESSON 2.4: Conditional volatility and regime changes
-Contrast GARCH-style variance dynamics with switching latent regimes and structural breaks.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 3: Structural and agent-based representations
 Compare explicit economic mechanisms and simulated interactions.
-
-LESSON 3.1: Leontief input–output transmission
-Introduce technical coefficients and fixed-coefficient assumptions, distinguishing accounting relationships from causal identification.
-Lesson development is in progress.
-
-LESSON 3.2: Structural identification
-Distinguish predictive equations from identified economic shocks.
-Lesson development is in progress.
-
-LESSON 3.3: Agent states and balance constraints
-Outline inventories, wealth and other conserved accounting quantities.
-Lesson development is in progress.
-
-LESSON 3.4: Market mechanisms and discrete events
-Introduce order, trade and clearing events as modeling components.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 4: Learned relationships and surrogates
 Outline statistical learning with controlled comparisons.
-
-LESSON 4.1: Nonlinear sector prediction
-Define an observed-data task for learning sector relationships.
-Lesson development is in progress.
-
-LESSON 4.2: Sequence models
-Describe temporal context and restrictions on future covariates.
-Lesson development is in progress.
-
-LESSON 4.3: Hybrid structural–learned models
-Identify where a learned component enters an explicit economic model.
-Lesson development is in progress.
-
-LESSON 4.4: Chronological model selection
-Separate fitting and tuning from final held-out comparisons.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 5: Calibration and scenario assessment
 Plan a reproducible intermediate benchmark.
-
-LESSON 5.1: Parameter calibration
-Outline which observations constrain a selected model's parameters.
-Lesson development is in progress.
-
-LESSON 5.2: Prediction and scenario metrics
-Choose measures appropriate to forecasts or simulated responses.
-Lesson development is in progress.
-
-LESSON 5.3: Uncertainty and sensitivity
-Separate parameter, data and model-structure uncertainty.
-Lesson development is in progress.
-
-LESSON 5.4: Interpreting policy comparisons
-State the identification assumptions needed before causal interpretation.
-Lesson development is in progress.
+Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Finance Theory I: course resources
 MIT OpenCourseWare
 https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/download/
+
 Linear State Space Models
 Sargent and Stachurski, QuantEcon
 https://python.quantecon.org/linear_models.html
+
 Forecasting: Principles and Practice — The forecaster’s toolbox
 Hyndman and Athanasopoulos
 https://otexts.com/fpp3/toolbox.html
+
 Agent-based modeling at central banks: recent developments and new challenges
 Borsos et al.; Bank of England Staff Working Paper 1122 (2025)
 https://www.bankofengland.co.uk/working-paper/2025/agent-based-modeling-at-central-banks-recent-developments-and-new-challenges
+

@@ -1,7 +1,7 @@
 Introduction to Market Surrogates
 Introductory
-MODULE AND LESSON OUTLINE DRAFT
-Lesson development is in progress.
+COURSE MODULE PLAN
+Course lessons are in progress.
 
 RECOMMENDED BACKGROUND
 Elementary statistics, regression and financial return conventions; no causal-identification expertise is assumed.
@@ -11,109 +11,38 @@ Introductory to this subject, with the stated background; advanced topics are co
 
 MODULE 1: Market models and observables
 Introduce the scientific scope of a market surrogate.
-
-LESSON 1.1: Prices, returns and market indices
-Distinguish adjusted price levels, simple returns, log returns and index aggregation conventions.
-Lesson development is in progress.
-
-LESSON 1.2: Markets and sectors
-Describe aggregation from individual assets to economic sectors.
-Lesson development is in progress.
-
-LESSON 1.3: Observational versus structural models
-Separate pattern prediction from an explicit economic mechanism.
-Lesson development is in progress.
-
-LESSON 1.4: Model purpose and scope
-Define the observable and time scale a surrogate is intended to represent.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 2: Economic channels and information
 Outline the contextual variables used in simple market studies.
-
-LESSON 2.1: Macroeconomic indicators
-Introduce economic activity, inflation and policy-related measurements.
-Lesson development is in progress.
-
-LESSON 2.2: Information availability
-Explain publication dates, revisions and point-in-time observations.
-Lesson development is in progress.
-
-LESSON 2.3: Energy and geopolitical events
-Describe possible channels without assuming identified causal effects.
-Lesson development is in progress.
-
-LESSON 2.4: Sector relationships
-Outline dependence and transmission hypotheses between economic sectors.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 3: Simple predictive models
 Establish forecasting baselines before complex surrogates.
-
-LESSON 3.1: Naive and historical baselines
-Introduce reference forecasts requiring minimal modeling assumptions.
-Lesson development is in progress.
-
-LESSON 3.2: Regression forecasts and time-series assumptions
-Outline lagged predictors, persistence and why trending price levels can produce misleading regressions.
-Lesson development is in progress.
-
-LESSON 3.3: Training and chronological holdouts
-Separate fitting, selection and later evaluation periods.
-Lesson development is in progress.
-
-LESSON 3.4: Forecast errors and uncertainty
-Distinguish predicted values from their uncertainty and observed errors.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 4: Scenario and agent-based ideas
 Introduce simulation concepts with bounded interpretation.
-
-LESSON 4.1: Exogenous shocks
-Describe a prescribed scenario change in a model input.
-Lesson development is in progress.
-
-LESSON 4.2: Paired scenario comparisons
-Outline comparable simulations with and without a specified change.
-Lesson development is in progress.
-
-LESSON 4.3: Heterogeneous agents
-Introduce agents with distinct states, rules or constraints.
-Lesson development is in progress.
-
-LESSON 4.4: Synthetic-model assumptions
-Explain why designed scenarios do not establish real-world causality.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 5: Model comparison and interpretation
 Plan a first transparent market-surrogate study.
-
-LESSON 5.1: Accounting consistency
-Identify checks on returns, contributions and aggregation.
-Lesson development is in progress.
-
-LESSON 5.2: Baseline and ablation comparisons
-Separate the effect of inputs from the complexity of a model.
-Lesson development is in progress.
-
-LESSON 5.3: Scenario sensitivity
-Assess dependence on shock size, timing and model assumptions.
-Lesson development is in progress.
-
-LESSON 5.4: Scientific limits of market forecasts
-Distinguish statistical associations, simulation behavior and causal evidence.
-Lesson development is in progress.
+Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Finance Theory I: course resources
 MIT OpenCourseWare
 https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/download/
+
 Linear State Space Models
 Sargent and Stachurski, QuantEcon
 https://python.quantecon.org/linear_models.html
+
 Forecasting: Principles and Practice — The forecaster’s toolbox
 Hyndman and Athanasopoulos
 https://otexts.com/fpp3/toolbox.html
+
 Agent-based modeling at central banks: recent developments and new challenges
 Borsos et al.; Bank of England Staff Working Paper 1122 (2025)
 https://www.bankofengland.co.uk/working-paper/2025/agent-based-modeling-at-central-banks-recent-developments-and-new-challenges
+

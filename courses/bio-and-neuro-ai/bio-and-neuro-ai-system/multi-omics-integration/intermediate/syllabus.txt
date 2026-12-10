@@ -1,7 +1,7 @@
 Statistical and Machine Learning Methods for Multi-Omics Integration
 Intermediate
-MODULE AND LESSON OUTLINE DRAFT
-Lesson development is in progress.
+COURSE MODULE PLAN
+Course lessons are in progress.
 
 RECOMMENDED BACKGROUND
 The corresponding introductory subject outline, plus numerical linear algebra, statistical estimation and basic machine-learning concepts.
@@ -11,109 +11,38 @@ Method-comparison level: connect physical or statistical assumptions to represen
 
 MODULE 1: Multiview study design
 Define the data alignment and scientific objective of an integration task.
-
-LESSON 1.1: Samples and modality correspondence
-Distinguish paired, unpaired and partially matched measurements.
-Lesson development is in progress.
-
-LESSON 1.2: Integration versus prediction
-Separate representation construction from cross-view or outcome prediction.
-Lesson development is in progress.
-
-LESSON 1.3: Feature scales and data leakage
-Outline preprocessing fitted only within the declared training procedure.
-Lesson development is in progress.
-
-LESSON 1.4: Evaluation units and holdouts
-Choose donor, study or cohort splits appropriate to the question.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 2: Statistical integration methods
 Introduce established approaches to shared molecular structure.
-
-LESSON 2.1: Early and late fusion
-Compare feature-level combination with prediction-level aggregation.
-Lesson development is in progress.
-
-LESSON 2.2: CCA and partial least squares
-Contrast correlation-based and covariance-based multiblock objectives, scaling assumptions and regularization needs.
-Lesson development is in progress.
-
-LESSON 2.3: MOFA and multiview latent factors
-Outline shared molecular factors, modality-specific loadings and missing measurements in bulk or single-cell data.
-Lesson development is in progress.
-
-LESSON 2.4: Factor stability and interpretation
-Assess whether components reflect biological structure or technical effects.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 3: Single-cell multimodal models
 Outline integration methods matched to cell-level assays.
-
-LESSON 3.1: Batch correction and overcorrection
-Distinguish technical adjustment from removal of biological differences.
-Lesson development is in progress.
-
-LESSON 3.2: Weighted nearest-neighbor integration
-Describe modality-weighted neighborhood fusion for paired cells and compare against unimodal representations.
-Lesson development is in progress.
-
-LESSON 3.3: totalVI and MultiVI: assay-specific likelihoods
-Distinguish RNA–protein and RNA–chromatin models, their measurement assumptions and latent cell representations.
-Lesson development is in progress.
-
-LESSON 3.4: Unpaired and mosaic integration
-Distinguish disjoint cells from missing modalities and identify the shared information used for alignment.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 4: Prediction and robustness
 Study integration through explicit predictive and stress-test objectives.
-
-LESSON 4.1: Cross-view prediction
-Separate predictor modalities from the measured target assay.
-Lesson development is in progress.
-
-LESSON 4.2: Assay loss and structured missingness
-Distinguish missing modalities from independent missing matrix entries.
-Lesson development is in progress.
-
-LESSON 4.3: Cohort and platform shifts
-Outline evaluation under changes in measurement or biological context.
-Lesson development is in progress.
-
-LESSON 4.4: Biological interpretation and uncertainty
-Separate stable associations from mechanistic or causal conclusions.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 5: Comparative integration assessment
 Plan a reproducible evaluation of multi-omics methods.
-
-LESSON 5.1: Unimodal and simple fusion baselines
-Establish controls before attributing gains to complex integration.
-Lesson development is in progress.
-
-LESSON 5.2: Representation and task metrics
-Match integration metrics to the intended biological use.
-Lesson development is in progress.
-
-LESSON 5.3: Selection and independent evaluation
-Separate tuning from final comparisons and retain failed stress cases.
-Lesson development is in progress.
-
-LESSON 5.4: Workflow reproducibility
-Identify assay, software and reference information required for repetition.
-Lesson development is in progress.
+Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Best practices for single-cell analysis across modalities
 Heumos et al.; Nature Reviews Genetics (2023)
 https://pmc.ncbi.nlm.nih.gov/articles/PMC10066026/
+
 Paired integration
 Single-cell Best Practices authors
 https://www.sc-best-practices.org/multimodal-integration/paired-integration/
+
 Multi-Omics Factor Analysis: FAQ
 MOFA authors
 https://biofam.github.io/MOFA2/faq.html
+
 Advanced integration
 Single-cell Best Practices authors
 https://www.sc-best-practices.org/multimodal-integration/advanced-integration/
+

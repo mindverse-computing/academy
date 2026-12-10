@@ -1,7 +1,7 @@
 Advanced Multi-Omics Models and Perturbation Prediction
 Advanced
-MODULE AND LESSON OUTLINE DRAFT
-Lesson development is in progress.
+COURSE MODULE PLAN
+Course lessons are in progress.
 
 RECOMMENDED BACKGROUND
 The corresponding intermediate subject outline and its numerical, statistical and model-evaluation concepts.
@@ -11,109 +11,38 @@ Research-method level: compare specialized formulations and their limitations; t
 
 MODULE 1: Research scope and biological models
 Define the molecular processes and observables of an advanced study.
-
-LESSON 1.1: Observational and intervention questions
-Distinguish association prediction from perturbation-response inference.
-Lesson development is in progress.
-
-LESSON 1.2: Assay coverage and biological context
-Describe which measurements and cellular contexts a model represents.
-Lesson development is in progress.
-
-LESSON 1.3: Mechanistic structure and identifiability
-Outline the role and limits of biological constraints.
-Lesson development is in progress.
-
-LESSON 1.4: Reference and data provenance
-Identify compatible annotations, cohorts and permitted data sources.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 2: Foundation representations and adaptation
 Outline transfer of pretrained biological models to a defined task.
-
-LESSON 2.1: Expression and sequence representations
-Distinguish gene-expression encoders from genomic sequence models.
-Lesson development is in progress.
-
-LESSON 2.2: Pretraining overlap and evaluation
-Assess whether downstream examples may overlap pretraining data.
-Lesson development is in progress.
-
-LESSON 2.3: Frozen, adapted and task-specific models
-Compare alternative uses of a pretrained representation.
-Lesson development is in progress.
-
-LESSON 2.4: Vocabulary, atlas and modality compatibility
-Check gene identifiers, assay coverage, preprocessing and biological context before adapting a pretrained model.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 3: Perturbation-response modeling
 Compare model outputs and generalization questions across interventions.
-
-LESSON 3.1: Control and baseline definitions
-Specify baseline cell states and simple response predictions.
-Lesson development is in progress.
-
-LESSON 3.2: Cell-level and population-level outputs
-Distinguish predicted expression distributions from aggregate response summaries.
-Lesson development is in progress.
-
-LESSON 3.3: Unseen perturbations and contexts
-Define separate tests for new interventions, cell types and combinations.
-Lesson development is in progress.
-
-LESSON 3.4: Variant effects, regulatory predictions and response
-Separate sequence-to-regulatory predictions from intervention-specific cellular expression or phenotype predictions.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 4: Integration, dynamics and uncertainty
 Outline composition of biological models without overstating their scope.
-
-LESSON 4.1: Missing-view behavior
-Define predictions when one or more modalities are unavailable.
-Lesson development is in progress.
-
-LESSON 4.2: Regulatory graphs, dynamics and identifiability
-Distinguish inferred associations from directed regulation and separate temporal order from intervention evidence.
-Lesson development is in progress.
-
-LESSON 4.3: Uncertainty and subgroup analysis
-Assess variation across donors, cohorts, sites and cellular contexts.
-Lesson development is in progress.
-
-LESSON 4.4: Model contribution and ablation
-Outline tests isolating the value of individual components.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 5: Scientific validation and model updates
 Plan reproducible evaluation across new biological datasets.
-
-LESSON 5.1: Independent biological follow-up
-Distinguish model predictions from experimentally established mechanisms.
-Lesson development is in progress.
-
-LESSON 5.2: Cohort and atlas updates
-Outline versioned incorporation of new observations.
-Lesson development is in progress.
-
-LESSON 5.3: Retention and distribution shift
-Assess changes in performance on earlier and new contexts.
-Lesson development is in progress.
-
-LESSON 5.4: Interpretation and scientific limits
-Restrict conclusions to supported assay, intervention and population settings.
-Lesson development is in progress.
+Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Best practices for single-cell analysis across modalities
 Heumos et al.; Nature Reviews Genetics (2023)
 https://pmc.ncbi.nlm.nih.gov/articles/PMC10066026/
+
 Paired integration
 Single-cell Best Practices authors
 https://www.sc-best-practices.org/multimodal-integration/paired-integration/
+
 Multi-Omics Factor Analysis: FAQ
 MOFA authors
 https://biofam.github.io/MOFA2/faq.html
+
 Advanced integration
 Single-cell Best Practices authors
 https://www.sc-best-practices.org/multimodal-integration/advanced-integration/
+

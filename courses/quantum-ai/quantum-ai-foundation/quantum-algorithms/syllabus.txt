@@ -1,110 +1,72 @@
 Introduction to Quantum Algorithms
 Introductory
-MODULE AND LESSON OUTLINE DRAFT
-Lesson development is in progress.
+COURSE MODULE PLAN
+Course lessons are in progress.
 
 RECOMMENDED BACKGROUND
-Complex numbers, elementary probability, vectors, matrices and tensor products; qubit notation is introduced here.
+Comfort with vectors, matrices, complex numbers, elementary probability and basic Python. The opening modules develop the quantum notation; no previous quantum computing course is required.
 
 LEVEL SCOPE
-Introductory to this subject, with the stated background; advanced topics are conceptual orientations rather than full derivations.
+An extended introductory sequence with worked finite examples. Simon, order finding and amplitude estimation are developed gradually; quantum walks and matrix transformations are explicitly bounded orientations rather than advanced theorem courses.
 
-MODULE 1: States, circuits and measurement
-Introduce the representations and operations needed to understand small quantum algorithms.
+MODULE 1: Qubits, amplitudes and interference
+Build the mathematical language through a one-qubit experiment. Connect complex amplitudes, relative phase, unitary gates and probabilities before assembling circuits. Establish the distinction between a simulator diagnostic and a quantity that can actually be estimated by measurement.
+Course lessons are in progress.
 
-LESSON 1.1: Qubit states and complex amplitudes
-Relate state vectors to normalization and measurement probabilities.
-Lesson development is in progress.
+MODULE 2: Registers, entanglement and measurement
+Extend the single-qubit language to registers with explicit tensor and bit conventions. Derive a Bell state, understand local measurement and reduced states, and build the measurement procedures required by later algorithms. Introduce shot uncertainty as part of the computation.
+Course lessons are in progress.
 
-LESSON 1.2: Gates and composite systems
-Introduce unitary gates, tensor products and controlled operations.
-Lesson development is in progress.
+MODULE 3: Reversible computation, oracles and phase kickback
+Construct an oracle from a small classical function instead of treating it as a free box. Develop ancillas, compute–use–uncompute and phase kickback, then use Deutsch’s algorithm to connect a reversible implementation with an interference-based answer.
+Course lessons are in progress.
 
-LESSON 1.3: Interference and phase kickback
-Describe how relative phases influence algorithmic measurement outcomes.
-Lesson development is in progress.
+MODULE 4: Query algorithms and hidden Boolean structure
+Use the oracle machinery to develop Deutsch–Jozsa, Bernstein–Vazirani and a small Simon example. Make promise conditions explicit and connect measured constraints to classical postprocessing. Explain query separations within their access models rather than presenting them as unrestricted practical speedups.
+Course lessons are in progress.
 
-LESSON 1.4: Entanglement and circuit interpretation
-Distinguish entangled states from classical correlations in simple circuits.
-Lesson development is in progress.
+MODULE 5: Grover search and amplitude amplification
+Derive search as a rotation between good and bad subspaces. Move from a single marked state to general state preparation and demonstrate overshooting, unknown success probability and verification. Keep query improvements conditional on a realizable predicate and preparation procedure.
+Course lessons are in progress.
 
-MODULE 2: Oracles and reversible computation
-Outline the access assumptions behind elementary query algorithms.
+MODULE 6: The quantum Fourier transform
+Build the QFT from the discrete Fourier transform and phase gradients. Derive the controlled-rotation circuit, inverse and bit-reversal convention. Use small exact cases to explain approximation and distinguish a coherent transform from reading out a full classical Fourier vector.
+Course lessons are in progress.
 
-LESSON 2.1: Classical functions as quantum oracles
-Describe reversible representations of a specified function.
-Lesson development is in progress.
+MODULE 7: Quantum phase estimation
+Use controlled powers and the inverse QFT to estimate a unitary eigenphase. Develop finite precision, spectral mixtures and an iterative variant, while accounting for controlled-evolution cost. Connect phase conventions to physical eigenvalues without making simulation the central subject.
+Course lessons are in progress.
 
-LESSON 2.2: Ancillas and uncomputation
-Explain when temporary quantum information must be coherently removed before reuse or interference.
-Lesson development is in progress.
+MODULE 8: Order finding and Shor’s algorithm
+Connect modular arithmetic to a periodic unitary and a measured phase. Develop continued fractions and classical factor recovery on a small instance. Explain which arithmetic circuits must scale and why a compiled demonstration is different from a general factoring implementation.
+Course lessons are in progress.
 
-LESSON 2.3: Deutsch and Deutsch–Jozsa algorithms
-Introduce promise problems and interference-based query reasoning.
-Lesson development is in progress.
+MODULE 9: Expectations, overlaps and amplitude estimation
+Organize measurement algorithms around the scalar quantity required by a task. Derive expectation and overlap procedures, then develop canonical amplitude estimation and a QFT-free orientation. Compare precision, repetitions and coherent depth with direct sampling under explicit access assumptions.
+Course lessons are in progress.
 
-LESSON 2.4: Bernstein–Vazirani algorithm
-Outline hidden-string recovery and its classical query comparison.
-Lesson development is in progress.
-
-MODULE 3: Fourier methods and phase information
-Introduce Fourier transforms and eigenphase-estimation principles.
-
-LESSON 3.1: Discrete and quantum Fourier transforms
-Compare classical Fourier representations with their circuit counterpart.
-Lesson development is in progress.
-
-LESSON 3.2: Controlled powers and phase estimation
-Relate controlled unitary evolution and the inverse Fourier transform to eigenphase readout.
-Lesson development is in progress.
-
-LESSON 3.3: Order finding and Shor’s algorithm: orientation
-Outline the reduction from integer factorization to order finding and its modular-arithmetic costs.
-Lesson development is in progress.
-
-LESSON 3.4: Precision, overlap and success probability
-Distinguish phase resolution, finite measurement probability and the initial state’s eigenvector overlap.
-Lesson development is in progress.
-
-MODULE 4: Search and amplitude amplification
-Outline quantum search under explicit oracle assumptions.
-
-LESSON 4.1: Unstructured search
-Define the marked-item problem and appropriate classical controls.
-Lesson development is in progress.
-
-LESSON 4.2: Grover iterations
-Describe oracle phase marking and the diffusion operation.
-Lesson development is in progress.
-
-LESSON 4.3: Iteration count and success probability
-Explain why search performance depends on the number of iterations.
-Lesson development is in progress.
-
-LESSON 4.4: Access costs and limits
-Identify oracle construction and state-preparation costs in a search claim.
-Lesson development is in progress.
-
-MODULE 5: Estimating quantum quantities
-Introduce measurement-based estimation of overlaps and expectations.
-
-LESSON 5.1: Expectation values and sampling
-Relate observables to finite-shot estimators and uncertainty.
-Lesson development is in progress.
-
-LESSON 5.2: Hadamard-test principles
-Outline controlled-interference estimation of real or imaginary expectations.
-Lesson development is in progress.
-
-LESSON 5.3: Overlap estimation
-Compare SWAP-test and compute–uncompute overlap ideas.
-Lesson development is in progress.
-
-LESSON 5.4: Algorithm comparison and interpretation
-Distinguish finite circuit demonstrations from end-to-end computational advantage.
-Lesson development is in progress.
+MODULE 10: From a circuit to a complete algorithm
+Bring input access, computation, measurement and classical processing into a single account. Introduce quantum walks and linear-algebra algorithms as bounded orientations, then complete a finite algorithm study. Separate logical scaling claims from noisy circuits and simulated demonstrations.
+Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Fundamentals of quantum algorithms
 IBM Quantum Learning
 https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms
+
+Bit-ordering in the Qiskit SDK
+IBM Quantum Documentation
+https://quantum.cloud.ibm.com/docs/en/qiskit/bit-ordering
+
+Quantum Amplitude Amplification and Estimation
+Brassard, Hoyer, Mosca and Tapp
+https://arxiv.org/abs/quant-ph/0005055
+
+Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer
+Peter W. Shor
+https://arxiv.org/abs/quant-ph/9508027
+
+Quantum singular value transformation and beyond: exponential improvements for quantum matrix arithmetics
+Gilyen, Su, Low and Wiebe
+https://arxiv.org/abs/1806.01838
+

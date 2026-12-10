@@ -1,116 +1,80 @@
 Introduction to Quantum Simulation
 Introductory
-MODULE AND LESSON OUTLINE DRAFT
-Lesson development is in progress.
+COURSE MODULE PLAN
+Course lessons are in progress.
 
 RECOMMENDED BACKGROUND
-Elementary quantum mechanics and differential equations, plus qubits, gates and measurement.
+Undergraduate linear algebra and elementary quantum mechanics, including states, Hamiltonians and the Schrodinger equation; basic calculus and Python. Quantum circuit and measurement knowledge equivalent to Quantum Algorithms Modules 1–3 is assumed.
 
 LEVEL SCOPE
-Introductory to this subject, with the stated background; advanced topics are conceptual orientations rather than full derivations.
+An introductory computational quantum-physics sequence using small finite models. Necessary particle, boson and fermion concepts are introduced locally. Variational dynamics, qubitization and quantum algorithms for classical equations are bounded orientations rather than full advanced methods.
 
-MODULE 1: Hamiltonians and finite systems
-Introduce the mathematical objects used to simulate quantum dynamics.
+MODULE 1: Physical models, Hamiltonians and measured predictions
+Begin with a finite physical question and connect its state, Hamiltonian and observables to a quantum computation. Establish units, basis conventions and independent finite references before introducing approximation. Use a driven spin to distinguish a model prediction from its sampled estimate.
+Course lessons are in progress.
 
-LESSON 1.1: States and Hamiltonians
-Relate a finite state space to its energy and evolution operator.
-Lesson development is in progress.
+MODULE 2: Digital time evolution and product formulas
+Derive local evolution gates and assemble noncommuting Hamiltonian terms using product formulas. Compare first- and second-order approximations against a finite reference. Track time step, circuit depth and observable error as distinct choices in a digital simulation.
+Course lessons are in progress.
 
-LESSON 1.2: Unitary time evolution
-Outline the connection between Schrödinger evolution and matrix exponentials.
-Lesson development is in progress.
+MODULE 3: Interacting spins, quenches and transport
+Use coupled spins to connect many-body Hamiltonians with measurable dynamics. Develop exchange, Ising quenches and short Heisenberg chains, emphasizing conserved quantities and finite boundaries. Extract physical conclusions from local observables rather than relying only on state fidelity.
+Course lessons are in progress.
 
-LESSON 1.3: Observables and expectation values
-Describe how physical questions determine measured quantities.
-Lesson development is in progress.
+MODULE 4: Particle wavepackets and finite-grid dynamics
+Encode a one-dimensional wavefunction on a finite grid and implement split-operator dynamics. Develop the coordinate and momentum conventions needed for QFT-based kinetic evolution. Study scattering through measured spatial probabilities while controlling box, spacing and time-step errors.
+Course lessons are in progress.
 
-LESSON 1.4: Finite representations and reference solutions
-Identify truncation and diagonalization assumptions in small systems.
-Lesson development is in progress.
+MODULE 5: Truncated oscillators and bosonic modes
+Represent a bosonic mode in a finite Fock space and expose the effect of truncation. Construct ladder operators, Hamiltonians and qubit encodings, then study a driven oscillator. Validate low-energy observables against increasing cutoffs rather than treating a finite encoding as an infinite oscillator.
+Course lessons are in progress.
 
-MODULE 2: Spins and interacting dynamics
-Outline representative models of interacting two-level systems.
+MODULE 6: Fermionic modes and Jordan–Wigner mappings
+Develop fermionic occupation states, anticommutation and parity strings before simulating interacting modes. Derive a Jordan–Wigner hopping term and use a Hubbard dimer as a controlled example. Preserve mode order, particle-number sectors and signs throughout the mapping and measurement.
+Course lessons are in progress.
 
-LESSON 2.1: Driven spins and Rabi oscillations
-Introduce a driven two-level model and population dynamics.
-Lesson development is in progress.
+MODULE 7: Variational ground-state estimation
+Develop VQE as a method for estimating the ground state of a specified finite Hamiltonian. Connect the variational principle, state preparation, Pauli-energy measurements and optimization. Separate ansatz restriction, optimization, sampling and hardware error in the resulting physical prediction.
+Course lessons are in progress.
 
-LESSON 2.2: Two-spin exchange
-Describe excitation transfer and entanglement between coupled spins.
-Lesson development is in progress.
+MODULE 8: Small molecular Hamiltonians and energy bookkeeping
+Use a small molecular example to show how a physical Hamiltonian reaches the VQE workflow. State geometry, basis and active-space assumptions, then retain every energy shift through mapping and optimization. This is an introductory method application rather than a complete quantum chemistry curriculum.
+Course lessons are in progress.
 
-LESSON 2.3: Ising-chain quenches
-Outline sudden parameter changes and finite-chain observables.
-Lesson development is in progress.
+MODULE 9: Mixed states, environments and thermal targets
+Extend closed-system dynamics to reduced states and quantum channels. Derive amplitude damping from an environment and introduce Lindblad evolution under explicit assumptions. Relate thermal states and measurement to the physical target while distinguishing intentional open dynamics from unwanted device noise.
+Course lessons are in progress.
 
-LESSON 2.4: Heisenberg spin transport
-Introduce local spin excitations, boundary effects and conserved quantities.
-Lesson development is in progress.
-
-MODULE 3: Digital simulation and encodings
-Outline how model evolution is represented by quantum circuits.
-
-LESSON 3.1: Product-formula principles
-Describe approximations built from simpler Hamiltonian evolutions.
-Lesson development is in progress.
-
-LESSON 3.2: Product-formula error and hardware noise
-Distinguish splitting approximation, evolution time, circuit depth and physical gate errors.
-Lesson development is in progress.
-
-LESSON 3.3: Fermionic anticommutation
-Introduce occupation representations and fermionic sign conventions.
-Lesson development is in progress.
-
-LESSON 3.4: Jordan–Wigner mapping
-Outline the conversion of fermionic operators into qubit operators.
-Lesson development is in progress.
-
-MODULE 4: Truncation, noise and open systems
-Distinguish physical noise from finite-model and numerical approximations.
-
-LESSON 4.1: Wavepackets on a finite grid
-Introduce spatial discretization and boundary effects in scattering.
-Lesson development is in progress.
-
-LESSON 4.2: Truncated harmonic oscillators
-Describe occupation cutoffs and their convergence checks.
-Lesson development is in progress.
-
-LESSON 4.3: Density operators and reduced dynamics
-Introduce mixed states and partial traces before describing system–environment evolution.
-Lesson development is in progress.
-
-LESSON 4.4: Amplitude-damping channels
-Outline a simple noise channel and its observable consequences.
-Lesson development is in progress.
-
-MODULE 5: Ground states and simulation assessment
-Introduce variational preparation and appropriate interpretation of results.
-
-LESSON 5.1: Variational ground-state principles
-Explain ansatz states and energy minimization under a fixed Hamiltonian.
-Lesson development is in progress.
-
-LESSON 5.2: A small molecular VQE
-Outline a finite-basis molecular example and its exact reference.
-Lesson development is in progress.
-
-LESSON 5.3: Conservation and convergence checks
-Identify tests for normalization, conserved quantities and representation errors.
-Lesson development is in progress.
-
-LESSON 5.4: Digital, analog and classical simulation
-Distinguish programmable circuits, analog model emulation and classical numerical references.
-Lesson development is in progress.
+MODULE 10: Simulation strategies and a complete physical study
+Connect the course’s finite models to a defensible simulation study. Introduce variational dynamics and advanced access models only as bounded extensions, then carry a chosen model through prediction, convergence and resource assessment. Preserve the distinction between quantum physical simulation and algorithms for classical equations.
+Course lessons are in progress.
 
 CURRICULUM REFERENCES
+Quantum Simulation
+Georgescu, Ashhab and Nori
+https://arxiv.org/abs/1308.6253
+
+A Theory of Trotter Error
+Childs, Su, Tran, Wiebe and Zhu
+https://arxiv.org/abs/1912.08854
+
+Bit-ordering in the Qiskit SDK
+IBM Quantum Documentation
+https://quantum.cloud.ibm.com/docs/en/qiskit/bit-ordering
+
 Fundamentals of quantum algorithms
 IBM Quantum Learning
 https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms
-Variational Quantum Eigensolver
-IBM Quantum Learning
-https://quantum.cloud.ibm.com/learning/en/courses/quantum-diagonalization-algorithms/vqe
-Quantum channel basics
-IBM Quantum Learning
-https://quantum.cloud.ibm.com/learning/en/courses/general-formulation-of-quantum-information/quantum-channels/quantum-channel-basics
+
+A variational eigenvalue solver on a quantum processor
+Peruzzo et al.
+https://arxiv.org/abs/1304.3061
+
+Variational Quantum Algorithms
+Cerezo et al.
+https://arxiv.org/abs/2012.09265
+
+Evaluating analytic gradients on quantum hardware
+Schuld, Bergholm, Gogolin, Izaac and Killoran
+https://arxiv.org/abs/1811.11184
+

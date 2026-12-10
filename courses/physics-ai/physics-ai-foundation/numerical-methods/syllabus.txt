@@ -1,0 +1,94 @@
+Introduction to Numerical Methods
+Introductory
+COURSE MODULE PLAN
+Course lessons are in progress.
+
+RECOMMENDED BACKGROUND
+Basic Python functions, loops and NumPy-style arrays; single-variable calculus, elementary multivariable derivatives and introductory linear algebra. Elementary ODE familiarity is helpful. Relevant PDE, weak-form and complex-number concepts are introduced locally.
+
+LEVEL SCOPE
+An extended introductory numerical-computing foundation for Physics AI. Core methods use small transparent examples and CPU Python. Finite elements, spectral PDE methods and GMRES receive bounded introductions; advanced convergence theory, complex geometries and distributed implementations are deferred.
+
+MODULE 1: Reliable numerical computation
+Establish a numerical answer as a quantity with units, an accuracy requirement, a computation and evidence. Distinguish problem sensitivity, algorithmic stability and observed convergence before selecting solvers.
+Preparation: Basic Python functions and arrays; elementary calculus and introductory vectors/matrices. Numerical-analysis vocabulary is developed here.
+Course lessons are in progress.
+
+MODULE 2: Scalar equations and fixed-point iteration
+Develop scalar equation solving from existence and bracketing through local fast methods. Make initial guesses, assumptions, safeguarded steps and stopping rules visible.
+Preparation: Module 1, continuity and elementary derivatives. All derivatives needed in the initial examples are provided analytically.
+Course lessons are in progress.
+
+MODULE 3: Linear systems and direct factorizations
+Build reliable square-system solutions from matrix structure and elimination. Retain factor reuse, scaling and error diagnostics, and explain why solving a system differs from explicitly forming an inverse.
+Preparation: Module 1 and introductory matrix multiplication. Scalar root finding is useful context but not an algebraic prerequisite.
+Course lessons are in progress.
+
+MODULE 4: Least squares, singular values and eigenvalues
+Use orthogonal geometry to fit data and analyze matrix structure, then develop small symmetric eigenproblems. Keep fitting residuals, numerical rank and eigenpair accuracy distinct.
+Preparation: Modules 1 and 3; orthogonality and elementary inner products. Relevant spectral concepts are introduced before the iterative algorithms.
+Course lessons are in progress.
+
+MODULE 5: Sparse solvers and nonlinear systems
+Exploit matrix structure through sparse storage and iterative algorithms, then use linear solves inside a small Newton method for coupled equations. Match stopping criteria and preconditioners to the actual problem.
+Preparation: Modules 1–4, including matrix norms, positive definiteness, orthogonality and basic eigenvalue ideas. The sparse test matrix is supplied before PDE derivations are introduced.
+Course lessons are in progress.
+
+MODULE 6: Interpolation, approximation and Fourier representations
+Choose representations according to smoothness, sample placement and the requested output. Move from interpolation to piecewise and orthogonal expansions, keeping off-grid accuracy and sampling limitations visible.
+Preparation: Modules 1 and 4. Simple complex numbers and Fourier phases are introduced locally; no quantum-computing background is required.
+Course lessons are in progress.
+
+MODULE 7: Numerical differentiation and integration
+Derive numerical calculus rules from local approximation, then assess step size, smoothness and adaptivity. Separate discretization estimates from rounding, data noise and unresolved integrand structure.
+Preparation: Modules 1, 2 and 6; elementary derivatives, integrals and Taylor expansions.
+Course lessons are in progress.
+
+MODULE 8: Initial-value problems and time integration
+Develop numerical time stepping from a specified initial-value problem, then connect stability, error control, events and physical structure. Introduce stiffness and geometric integration through small interpretable systems.
+Preparation: Modules 1–3 and 7, plus elementary ODE notation. Vector-state and first-order reformulations are introduced explicitly.
+Course lessons are in progress.
+
+MODULE 9: Boundary-value problems and spatial discretization
+Develop a first one-dimensional spatial problem through finite differences, conservative fluxes, linear finite elements and a bounded spectral orientation. Keep boundary conditions and verification attached to each discretization.
+Preparation: Modules 3–7; elementary derivatives and integrals. PDE and weak-form ideas are introduced on one-dimensional scalar problems, without assuming advanced functional analysis.
+Course lessons are in progress.
+
+MODULE 10: Evolution PDEs and a complete verified calculation
+Combine spatial operators and time steppers in introductory diffusion and linear transport problems. Finish with a complete numerical verification study in which spatial, temporal and algebraic errors are assessed separately.
+Preparation: Modules 1–9, particularly ODE stability, sparse solves, Fourier conventions and boundary-aware spatial discretization.
+Course lessons are in progress.
+
+CURRICULUM REFERENCES
+Fundamentals of Numerical Computation — Python edition
+Tobin A. Driscoll and Richard J. Braun
+https://fncbook.com/python/
+
+MIT 18.330: Introduction to Numerical Analysis — syllabus
+MIT OpenCourseWare, Laurent Demanet (Spring 2012)
+https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/pages/syllabus/
+
+MIT 18.330: Lecture notes and topic sequence
+MIT OpenCourseWare
+https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/pages/lecture-notes/
+
+MIT 18.336: Numerical Methods for PDEs — syllabus
+MIT OpenCourseWare, Benjamin Seibold (Spring 2009)
+https://ocw.mit.edu/courses/18-336-numerical-methods-for-partial-differential-equations-spring-2009/pages/syllabus/
+
+NumPy: Numerical data types and overflow
+NumPy documentation
+https://numpy.org/doc/stable/user/basics.types.html
+
+SciPy root_scalar
+SciPy documentation
+https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.root_scalar.html
+
+SciPy conjugate gradients
+SciPy documentation
+https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.linalg.cg.html
+
+SciPy solve_ivp
+SciPy documentation
+https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.solve_ivp.html
+

@@ -1,7 +1,7 @@
 Advanced Execution, Reinforcement Learning and Futures Systems
 Advanced
-MODULE AND LESSON OUTLINE DRAFT
-Lesson development is in progress.
+COURSE MODULE PLAN
+Course lessons are in progress.
 
 RECOMMENDED BACKGROUND
 The corresponding intermediate subject outline and its numerical, statistical and model-evaluation concepts. Basic stochastic processes and optimization are assumed; decision-process terminology is introduced first.
@@ -11,109 +11,38 @@ Research-method level: compare specialized formulations and their limitations; t
 
 MODULE 1: Decision processes and classical policy references
 Formulate trading or execution decisions before introducing reinforcement-learning algorithms.
-
-LESSON 1.1: MDPs, partial observability and information sets
-Specify decision-time information and distinguish a fully observed state from a noisy market observation.
-Lesson development is in progress.
-
-LESSON 1.2: Actions, constraints and transition models
-Relate orders or positions to admissible actions and the assumptions of a market simulator.
-Lesson development is in progress.
-
-LESSON 1.3: Rewards, returns and Bellman values
-Distinguish immediate accounting cashflows, cumulative objectives and state or action values.
-Lesson development is in progress.
-
-LESSON 1.4: Dynamic programming and transparent policy controls
-Introduce model-based policy references and simple decision rules before comparing learned strategies.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 2: Policy learning and offline limits
 Outline methodological choices in sequential optimization.
-
-LESSON 2.1: Actor–critic and policy-gradient principles
-Relate value estimation and policy updates to an explicitly defined simulated decision process.
-Lesson development is in progress.
-
-LESSON 2.2: Continuous-action policies
-Relate continuous model outputs to discrete contract decisions.
-Lesson development is in progress.
-
-LESSON 2.3: Offline learning and logged-action support
-Distinguish training from interaction and describe distribution-shift limits of fixed logged decisions.
-Lesson development is in progress.
-
-LESSON 2.4: Seed and scenario variability
-Separate learning randomness from uncertainty in market scenarios.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 3: Execution and financial constraints
 Connect policy outputs to realistic trading assumptions.
-
-LESSON 3.1: Order execution and fill models
-Specify how intended actions become hypothetical transactions.
-Lesson development is in progress.
-
-LESSON 3.2: Inventory and market impact
-Outline costs and risks introduced by accumulated positions.
-Lesson development is in progress.
-
-LESSON 3.3: Margin and liquidation
-Describe account constraints and forced-exit assumptions.
-Lesson development is in progress.
-
-LESSON 3.4: Nonpositive prices and exceptional events
-Identify accounting conventions valid outside ordinary price regimes.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 4: Multi-contract risk and adaptation
 Outline coherent modeling across instruments and changing conditions.
-
-LESSON 4.1: Joint exposures
-Express multiple contract positions in compatible risk units.
-Lesson development is in progress.
-
-LESSON 4.2: Correlation and allocation constraints
-Describe dependencies and limits across a portfolio of contracts.
-Lesson development is in progress.
-
-LESSON 4.3: Regime adaptation
-Outline sequential updates without using future observations.
-Lesson development is in progress.
-
-LESSON 4.4: Retention and policy comparison
-Assess whether adaptation improves new regimes while degrading earlier ones.
-Lesson development is in progress.
+Course lessons are in progress.
 
 MODULE 5: Independent evaluation and interpretation
 Plan reproducible advanced policy research.
-
-LESSON 5.1: Off-policy and simulator checks
-Distinguish observed-data evidence from counterfactual simulation assumptions.
-Lesson development is in progress.
-
-LESSON 5.2: Execution and cost stress
-Assess policies under alternative fills, latency and adverse costs.
-Lesson development is in progress.
-
-LESSON 5.3: Reproducible research records
-Identify data, policy, accounting and configuration versions.
-Lesson development is in progress.
-
-LESSON 5.4: Limits of trading-policy conclusions
-Separate research performance from live executability or future profitability.
-Lesson development is in progress.
+Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Introduction to Futures
 CME Group
 https://www.cmegroup.com/education/courses/introduction-to-futures
+
 Forecasting: Principles and Practice — The forecaster’s toolbox
 Hyndman and Athanasopoulos
 https://otexts.com/fpp3/toolbox.html
+
 Key Concepts in Reinforcement Learning
 OpenAI Spinning Up
 https://spinningup.openai.com/en/latest/spinningup/rl_intro.html
+
 Offline Reinforcement Learning: Tutorial, Review, and Perspectives on Open Problems
 Levine et al. (2020)
 https://arxiv.org/abs/2005.01643
+
