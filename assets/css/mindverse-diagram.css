@@ -1,7 +1,9 @@
-/* Mindverse: smooth edge bundles, visible labels, original editorial portrait. */
+/* Mindverse: smooth edge bundles, visible labels and a central wordmark. */
 .mindverse-interactive{color:#233c55;min-width:0;background:#fff}
 .mv-chart{width:100%;overflow:auto;overscroll-behavior-inline:contain;scrollbar-width:thin}
 .mv-orbit{display:block;width:100%;height:auto;max-width:none}
+.mv-center{pointer-events:none}
+.mv-center-label{fill:#233c55;font:650 38px/1 system-ui,sans-serif;letter-spacing:-1px}
 .mv-branch{color:var(--mv-color);cursor:pointer;outline:none}
 .mv-line{fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;opacity:.72;pointer-events:none;transition:filter .2s ease,stroke-width .2s ease,opacity .2s ease}
 .mv-sector-hit{fill:currentColor;fill-opacity:0;stroke:none;transition:fill-opacity .2s ease}
