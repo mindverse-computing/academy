@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "scope": "Proposed self-paced nano degree routes. Shared Agentic AI preparation is recommended and Planned; existing subject courses can be studied independently. No credential is awarded.",
-  "shared_preparation_note": "Introduction to Agentic AI is recommended shared preparation. It is Planned, so it is not an enforced prerequisite: you can begin existing subject courses now. If you need the model background, follow the full Agentic AI Foundations sequence first. Take shared courses once when combining paths.",
+  "scope": "Proposed self-paced nano degree routes. Shared Agentic AI preparation is recommended and in progress; existing subject courses can be studied independently. No credential is awarded.",
+  "shared_preparation_note": "Introduction to Agentic AI is recommended shared preparation. It is in progress, so it is not an enforced prerequisite: you can begin existing subject courses now. If you need the model background, follow the full Agentic AI Foundations sequence first. Take shared courses once when combining paths.",
   "shared_agentic_course": {
     "subject": "agentic-foundations",
     "title": "Introduction to Agentic AI",
@@ -86,7 +86,7 @@
       ],
       "build_goal": "Design your first personal Mindverse: a scientific question, a chosen subject, an agent task plan and a record of what still needs to be learned or tested.",
       "evidence_gate": "Produce a question-and-assumption sheet, traceable sources, bounded agent responsibilities and an independent acceptance checklist. A plan is not an executed system.",
-      "outcome": "A proposed Mindverse nano degree assembled from existing and Planned courses; it adds no new modules or lessons.",
+      "outcome": "A proposed Mindverse nano degree assembled from existing and in-progress courses; it adds no new modules or lessons.",
       "choice_label": "Choose one category Foundation path to continue",
       "choice_kind": "path",
       "choices": [
@@ -415,7 +415,7 @@
       "foundation_subjects": [],
       "build_goal": "Build a small physical modeling workflow in which you specify the equations and conditions, agents assist with implementation and experiment records, and an independent reference tests the result.",
       "evidence_gate": "Submit units and assumptions, the represented field and residual contract, reference errors, condition/balance checks and a failure case. Follow the chosen course prerequisites.",
-      "outcome": "A proposed Mindverse nano degree assembled from existing and Planned courses; it adds no new modules or lessons.",
+      "outcome": "A proposed Mindverse nano degree assembled from existing and in-progress courses; it adds no new modules or lessons.",
       "choice_label": "Choose one introductory physical system",
       "choice_kind": "course",
       "choices": [
@@ -786,8 +786,8 @@
         "modern-algebra"
       ],
       "build_goal": "Design a mathematical reasoning workspace that keeps the statement, assumptions, examples, proposed arguments and independent checks distinct.",
-      "evidence_gate": "Give an inspectable argument or finite calculation, a counterexample search and a clear list of verified and unresolved claims. All core courses in this route are Planned.",
-      "outcome": "A proposed Mindverse nano degree assembled from existing and Planned courses; it adds no new modules or lessons.",
+      "evidence_gate": "Give an inspectable argument or finite calculation, a counterexample search and a clear list of verified and unresolved claims. All core courses in this route are in progress.",
+      "outcome": "A proposed Mindverse nano degree assembled from existing and in-progress courses; it adds no new modules or lessons.",
       "choice_label": "",
       "choice_kind": null,
       "choices": [],
@@ -905,7 +905,7 @@
       "foundation_subjects": [],
       "build_goal": "Develop a finite quantum experiment from a stated physical or computational question, using agents to support circuit construction, simulation and experiment documentation.",
       "evidence_gate": "Record conventions and input access, an independent exact/classical reference, approximation and sampling error, resource costs and one negative or failure result.",
-      "outcome": "A proposed Mindverse nano degree assembled from existing and Planned courses; it adds no new modules or lessons.",
+      "outcome": "A proposed Mindverse nano degree assembled from existing and in-progress courses; it adds no new modules or lessons.",
       "choice_label": "",
       "choice_kind": null,
       "choices": [],
@@ -1381,7 +1381,7 @@
       "foundation_subjects": [],
       "build_goal": "Develop one molecular-data or neural-signal analysis workflow with a clear measurement contract, agent-supported implementation and human interpretation.",
       "evidence_gate": "Retain the data dictionary, train-only transforms, independent donor/subject/session split, classical control and uncertainty. A computational result alone is not biological or clinical validation.",
-      "outcome": "A proposed Mindverse nano degree assembled from existing and Planned courses; it adds no new modules or lessons.",
+      "outcome": "A proposed Mindverse nano degree assembled from existing and in-progress courses; it adds no new modules or lessons.",
       "choice_label": "Choose one measurement-focused introductory course",
       "choice_kind": "course",
       "choices": [
@@ -1697,7 +1697,7 @@
       "foundation_subjects": [],
       "build_goal": "Develop a quantitative research workspace connecting a market question, allocation/risk assumptions, agent-supported experiments and an inspectable decision record.",
       "evidence_gate": "Reconcile accounting, point-in-time information, chronological evaluation, costs and independent controls. Keep research findings separate from live trading or profitability claims.",
-      "outcome": "A proposed Mindverse nano degree assembled from existing and Planned courses; it adds no new modules or lessons.",
+      "outcome": "A proposed Mindverse nano degree assembled from existing and in-progress courses; it adds no new modules or lessons.",
       "choice_label": "",
       "choice_kind": null,
       "choices": [],

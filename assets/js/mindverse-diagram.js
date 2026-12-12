@@ -58,7 +58,7 @@
       for(const s of group.subjects){
         const li=node('li',null,s.id===sid?'mv-selected-subject':'');
         const a=node('a',s.title);a.href=s.url;li.append(a);
-        li.append(node('span',s.planned?'Planned':s.stage==='foundation'?'Introductory · In progress':'Course levels · In progress','mv-status'));
+        li.append(node('span',s.planned?'In progress':s.stage==='foundation'?'Introductory · In progress':'Course levels · In progress','mv-status'));
         if((s.id===sid || root.classList.contains('mv-expanded')) && !s.planned){const links=node('div',null,'mv-course-links');for(const c of s.courses){const a=node('a',c.level);a.href=c.url;a.title=c.title;links.append(a);}li.append(links);}
         list.append(li);
       }
