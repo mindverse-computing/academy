@@ -14,10 +14,12 @@
           analytics_storage: 'denied',
         });
 
+
         // Local files and development hosts must not create production analytics.
         if (!['mindversecomputing.com', 'www.mindversecomputing.com'].includes(location.hostname) || !(location.pathname === '/academy' || location.pathname.startsWith('/academy/')))
           return;
         const { googleTag, tagManager } = document.currentScript.dataset;
+        
         // Contact-page query strings can contain free-text topics; omit them.
         let referrer = '';
         try {
