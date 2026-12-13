@@ -1,4 +1,4 @@
-Statistical and Machine Learning Methods for Multi-Omics Integration
+Statistical and Machine Learning Methods for Integrating Multi-Omics Data
 Intermediate
 COURSE MODULE PLAN
 Course lessons are in progress.
@@ -11,23 +11,18 @@ Method-comparison level: connect physical or statistical assumptions to represen
 
 MODULE 1: Multiview study design
 Define the data alignment and scientific objective of an integration task.
-Course lessons are in progress.
 
 MODULE 2: Statistical integration methods
 Introduce established approaches to shared molecular structure.
-Course lessons are in progress.
 
 MODULE 3: Single-cell multimodal models
 Outline integration methods matched to cell-level assays.
-Course lessons are in progress.
 
 MODULE 4: Prediction and robustness
 Study integration through explicit predictive and stress-test objectives.
-Course lessons are in progress.
 
 MODULE 5: Comparative integration assessment
 Plan a reproducible evaluation of multi-omics methods.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Best practices for single-cell analysis across modalities

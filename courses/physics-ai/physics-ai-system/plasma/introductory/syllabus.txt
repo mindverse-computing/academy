@@ -11,23 +11,18 @@ Introductory to this subject, with the stated background; advanced topics are co
 
 MODULE 1: Collective behavior and characteristic scales
 Introduce the conditions under which ionized matter behaves as a plasma.
-Course lessons are in progress.
 
 MODULE 2: Charged-particle dynamics
 Outline elementary particle motion in prescribed electromagnetic fields.
-Course lessons are in progress.
 
 MODULE 3: Fluid, kinetic and wave descriptions
 Introduce complementary mathematical descriptions of plasma behavior.
-Course lessons are in progress.
 
 MODULE 4: Boundaries and observations
 Relate reduced plasma models to physical conditions and measurements.
-Course lessons are in progress.
 
 MODULE 5: Introductory plasma surrogates
 Outline a first forward or inverse physics-informed model.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Introduction to Plasma Physics I: syllabus and calendar

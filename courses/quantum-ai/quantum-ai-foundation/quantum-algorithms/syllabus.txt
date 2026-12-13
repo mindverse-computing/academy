@@ -11,43 +11,33 @@ An extended introductory sequence with worked finite examples. Simon, order find
 
 MODULE 1: Qubits, amplitudes and interference
 Build the mathematical language through a one-qubit experiment. Connect complex amplitudes, relative phase, unitary gates and probabilities before assembling circuits. Establish the distinction between a simulator diagnostic and a quantity that can actually be estimated by measurement.
-Course lessons are in progress.
 
 MODULE 2: Registers, entanglement and measurement
 Extend the single-qubit language to registers with explicit tensor and bit conventions. Derive a Bell state, understand local measurement and reduced states, and build the measurement procedures required by later algorithms. Introduce shot uncertainty as part of the computation.
-Course lessons are in progress.
 
 MODULE 3: Reversible computation, oracles and phase kickback
 Construct an oracle from a small classical function instead of treating it as a free box. Develop ancillas, compute–use–uncompute and phase kickback, then use Deutsch’s algorithm to connect a reversible implementation with an interference-based answer.
-Course lessons are in progress.
 
 MODULE 4: Query algorithms and hidden Boolean structure
 Use the oracle machinery to develop Deutsch–Jozsa, Bernstein–Vazirani and a small Simon example. Make promise conditions explicit and connect measured constraints to classical postprocessing. Explain query separations within their access models rather than presenting them as unrestricted practical speedups.
-Course lessons are in progress.
 
 MODULE 5: Grover search and amplitude amplification
 Derive search as a rotation between good and bad subspaces. Move from a single marked state to general state preparation and demonstrate overshooting, unknown success probability and verification. Keep query improvements conditional on a realizable predicate and preparation procedure.
-Course lessons are in progress.
 
 MODULE 6: The quantum Fourier transform
 Build the QFT from the discrete Fourier transform and phase gradients. Derive the controlled-rotation circuit, inverse and bit-reversal convention. Use small exact cases to explain approximation and distinguish a coherent transform from reading out a full classical Fourier vector.
-Course lessons are in progress.
 
 MODULE 7: Quantum phase estimation
 Use controlled powers and the inverse QFT to estimate a unitary eigenphase. Develop finite precision, spectral mixtures and an iterative variant, while accounting for controlled-evolution cost. Connect phase conventions to physical eigenvalues without making simulation the central subject.
-Course lessons are in progress.
 
 MODULE 8: Order finding and Shor’s algorithm
 Connect modular arithmetic to a periodic unitary and a measured phase. Develop continued fractions and classical factor recovery on a small instance. Explain which arithmetic circuits must scale and why a compiled demonstration is different from a general factoring implementation.
-Course lessons are in progress.
 
 MODULE 9: Expectations, overlaps and amplitude estimation
 Organize measurement algorithms around the scalar quantity required by a task. Derive expectation and overlap procedures, then develop canonical amplitude estimation and a QFT-free orientation. Compare precision, repetitions and coherent depth with direct sampling under explicit access assumptions.
-Course lessons are in progress.
 
 MODULE 10: From a circuit to a complete algorithm
 Bring input access, computation, measurement and classical processing into a single account. Introduce quantum walks and linear-algebra algorithms as bounded orientations, then complete a finite algorithm study. Separate logical scaling claims from noisy circuits and simulated demonstrations.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Fundamentals of quantum algorithms

@@ -11,23 +11,18 @@ Method-comparison level: connect physical or statistical assumptions to represen
 
 MODULE 1: Numerical verification and inverse problems
 Connect fluid discretization, observations and learned model evaluation.
-Course lessons are in progress.
 
 MODULE 2: Physics-informed flow surrogates
 Organize constrained learning for geometry-dependent flow problems.
-Course lessons are in progress.
 
 MODULE 3: Operators and mesh-based learning
 Compare scientific representations for families of flow solutions.
-Course lessons are in progress.
 
 MODULE 4: Boundary layers, turbulence and compressible regimes
 Distinguish physical regimes and the additional modeling requirements they impose.
-Course lessons are in progress.
 
 MODULE 5: Comparative flow assessment
 Design a controlled intermediate surrogate comparison.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Advanced Fluid Mechanics: topic calendar

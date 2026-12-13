@@ -11,23 +11,18 @@ Use small synthetic examples to compare exact calculations, sampling and simulat
 
 MODULE 1: A price you can check by hand
 Build a one-period model and calculate a European call price before constructing a circuit.
-Course lessons are in progress.
 
 MODULE 2: Encoding a payoff in a circuit
 Connect a financial expectation to the probability of measuring a qubit in state one.
-Course lessons are in progress.
 
 MODULE 3: Sampling and amplitude estimation
 Compare three ways to estimate the same expected payoff.
-Course lessons are in progress.
 
 MODULE 4: Loss probabilities and risk
 Estimate the probability that a loss exceeds a chosen threshold under a specified scenario distribution.
-Course lessons are in progress.
 
 MODULE 5: A small portfolio choice
 Compare a binary selection model with an exact list of feasible portfolios.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Option Pricing using Quantum Computers

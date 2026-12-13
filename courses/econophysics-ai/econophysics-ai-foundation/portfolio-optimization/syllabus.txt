@@ -11,23 +11,18 @@ Introductory to this subject, with the stated background; advanced topics are co
 
 MODULE 1: Portfolio quantities and accounting
 Introduce holdings, weights and wealth before optimization.
-Course lessons are in progress.
 
 MODULE 2: Risk and diversification
 Outline how asset dependence shapes portfolio uncertainty.
-Course lessons are in progress.
 
 MODULE 3: Constrained allocation methods
 Introduce elementary optimization formulations and their limits.
-Course lessons are in progress.
 
 MODULE 4: Risk measures and contributions
 Introduce complementary views of portfolio loss and exposure.
-Course lessons are in progress.
 
 MODULE 5: Costs and independent evaluation
 Plan a realistic introductory allocation comparison.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Finance Theory I: course resources

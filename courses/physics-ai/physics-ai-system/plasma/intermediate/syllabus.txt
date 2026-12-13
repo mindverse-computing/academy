@@ -11,23 +11,18 @@ Method-comparison level: connect physical or statistical assumptions to represen
 
 MODULE 1: Plasma model specification
 Connect physical approximations to computational and observation models.
-Course lessons are in progress.
 
 MODULE 2: Physics-informed plasma learning
 Outline constrained field learning for forward and inverse tasks.
-Course lessons are in progress.
 
 MODULE 3: Plasma operators and representations
 Study surrogates for families of plasma evolution problems.
-Course lessons are in progress.
 
 MODULE 4: Learning and experimental design
 Organize fitting and validation around physically meaningful regimes.
-Course lessons are in progress.
 
 MODULE 5: Plasma surrogate assessment
 Plan controlled checks of dynamical and physical reliability.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Introduction to Plasma Physics I: syllabus and calendar

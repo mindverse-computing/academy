@@ -12,52 +12,42 @@ Extended introductory classical scientific simulation. Bounded one-dimensional f
 MODULE 1: Scientific models, units and simulation contracts
 Build a complete first physical model from a question, a balance and a declared observable.
 Preparation: Numerical Methods core, especially time integration and one-dimensional spatial discretization, or equivalent; calculus, vectors and elementary mechanics. Probability is refreshed locally before Monte Carlo and stochastic dynamics. Optimization fitting concepts are helpful for Module 9.
-Course lessons are in progress.
 
 MODULE 2: Computational experiments, verification and validation
 Design checks and comparisons that separate numerical correctness from model adequacy.
 Preparation: Earlier modules and the locally stated mathematical preparation.
-Course lessons are in progress.
 
 MODULE 3: Deterministic dynamical-system simulations
 Connect state-space dynamics to energy, forcing, events, approximation and predictability.
 Preparation: Earlier modules and the locally stated mathematical preparation.
-Course lessons are in progress.
 
 MODULE 4: Fields, transport and spatially resolved models
 Interpret continuum balances, boundary exchange and grid observables in bounded one-dimensional studies.
 Preparation: Earlier modules and the locally stated mathematical preparation.
-Course lessons are in progress.
 
 MODULE 5: Randomness, Monte Carlo and statistical estimators
 Make random experiments reproducible and attach uncertainty to declared estimators.
 Preparation: Earlier modules and the locally stated mathematical preparation.
-Course lessons are in progress.
 
 MODULE 6: Markov-chain sampling and equilibrium evidence
 Build equilibrium sampling from exact small references, transition rules and correlation-aware diagnostics.
 Preparation: Earlier modules and the locally stated mathematical preparation.
-Course lessons are in progress.
 
 MODULE 7: Particle systems and molecular dynamics
 Derive interactions and trajectories while separating conservation, ensembles and finite-size assumptions.
 Preparation: Earlier modules and the locally stated mathematical preparation.
-Course lessons are in progress.
 
 MODULE 8: Brownian and stochastic dynamics
 Use explicit stochastic models, matching references and coupled paths to distinguish bias from sampling error.
 Preparation: Earlier modules and the locally stated mathematical preparation.
-Course lessons are in progress.
 
 MODULE 9: Sensitivity, calibration and uncertainty
 Connect model parameters to observations without conflating fitted accuracy, identifiability and predictive uncertainty.
 Preparation: Earlier modules and the locally stated mathematical preparation.
-Course lessons are in progress.
 
 MODULE 10: A complete reproducible simulation study
 Assemble a coupled thermal experiment with independent verification, calibration boundaries and uncertainty evidence.
 Preparation: Earlier modules and the locally stated mathematical preparation.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Verification and validation in computational fluid dynamics

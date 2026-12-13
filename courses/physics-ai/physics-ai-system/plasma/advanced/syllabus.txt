@@ -11,23 +11,18 @@ Research-method level: compare specialized formulations and their limitations; t
 
 MODULE 1: Kinetic reductions, instabilities and reconnection
 Specify advanced plasma descriptions through their ordering assumptions and retained mechanisms.
-Course lessons are in progress.
 
 MODULE 2: Multiscale model composition
 Outline scientifically compatible coupling of plasma components.
-Course lessons are in progress.
 
 MODULE 3: Learned models and transfer
 Study adaptation and use of surrogate components in plasma systems.
-Course lessons are in progress.
 
 MODULE 4: Inference and control interfaces
 Connect plasma predictions to observation and decision models.
-Course lessons are in progress.
 
 MODULE 5: Validation and scientific updates
 Plan reproducible assessment of an evolving plasma-modeling system.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Introduction to Plasma Physics I: syllabus and calendar

@@ -11,43 +11,33 @@ An introductory computational quantum-physics sequence using small finite models
 
 MODULE 1: Physical models, Hamiltonians and measured predictions
 Begin with a finite physical question and connect its state, Hamiltonian and observables to a quantum computation. Establish units, basis conventions and independent finite references before introducing approximation. Use a driven spin to distinguish a model prediction from its sampled estimate.
-Course lessons are in progress.
 
 MODULE 2: Digital time evolution and product formulas
 Derive local evolution gates and assemble noncommuting Hamiltonian terms using product formulas. Compare first- and second-order approximations against a finite reference. Track time step, circuit depth and observable error as distinct choices in a digital simulation.
-Course lessons are in progress.
 
 MODULE 3: Interacting spins, quenches and transport
 Use coupled spins to connect many-body Hamiltonians with measurable dynamics. Develop exchange, Ising quenches and short Heisenberg chains, emphasizing conserved quantities and finite boundaries. Extract physical conclusions from local observables rather than relying only on state fidelity.
-Course lessons are in progress.
 
 MODULE 4: Particle wavepackets and finite-grid dynamics
 Encode a one-dimensional wavefunction on a finite grid and implement split-operator dynamics. Develop the coordinate and momentum conventions needed for QFT-based kinetic evolution. Study scattering through measured spatial probabilities while controlling box, spacing and time-step errors.
-Course lessons are in progress.
 
 MODULE 5: Truncated oscillators and bosonic modes
 Represent a bosonic mode in a finite Fock space and expose the effect of truncation. Construct ladder operators, Hamiltonians and qubit encodings, then study a driven oscillator. Validate low-energy observables against increasing cutoffs rather than treating a finite encoding as an infinite oscillator.
-Course lessons are in progress.
 
 MODULE 6: Fermionic modes and Jordan–Wigner mappings
 Develop fermionic occupation states, anticommutation and parity strings before simulating interacting modes. Derive a Jordan–Wigner hopping term and use a Hubbard dimer as a controlled example. Preserve mode order, particle-number sectors and signs throughout the mapping and measurement.
-Course lessons are in progress.
 
 MODULE 7: Variational ground-state estimation
 Develop VQE as a method for estimating the ground state of a specified finite Hamiltonian. Connect the variational principle, state preparation, Pauli-energy measurements and optimization. Separate ansatz restriction, optimization, sampling and hardware error in the resulting physical prediction.
-Course lessons are in progress.
 
 MODULE 8: Small molecular Hamiltonians and energy bookkeeping
 Use a small molecular example to show how a physical Hamiltonian reaches the VQE workflow. State geometry, basis and active-space assumptions, then retain every energy shift through mapping and optimization. This is an introductory method application rather than a complete quantum chemistry curriculum.
-Course lessons are in progress.
 
 MODULE 9: Mixed states, environments and thermal targets
 Extend closed-system dynamics to reduced states and quantum channels. Derive amplitude damping from an environment and introduce Lindblad evolution under explicit assumptions. Relate thermal states and measurement to the physical target while distinguishing intentional open dynamics from unwanted device noise.
-Course lessons are in progress.
 
 MODULE 10: Simulation strategies and a complete physical study
 Connect the course’s finite models to a defensible simulation study. Introduce variational dynamics and advanced access models only as bounded extensions, then carry a chosen model through prediction, convergence and resource assessment. Preserve the distinction between quantum physical simulation and algorithms for classical equations.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Quantum Simulation

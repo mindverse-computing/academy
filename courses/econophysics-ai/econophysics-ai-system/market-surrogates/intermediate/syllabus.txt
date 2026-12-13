@@ -11,23 +11,18 @@ Method-comparison level: connect physical or statistical assumptions to represen
 
 MODULE 1: Point-in-time economic data
 Define information sets suitable for reproducible market modeling.
-Course lessons are in progress.
 
 MODULE 2: Multivariate and latent-state models
 Outline established approaches to market and macroeconomic dynamics.
-Course lessons are in progress.
 
 MODULE 3: Structural and agent-based representations
 Compare explicit economic mechanisms and simulated interactions.
-Course lessons are in progress.
 
 MODULE 4: Learned relationships and surrogates
 Outline statistical learning with controlled comparisons.
-Course lessons are in progress.
 
 MODULE 5: Calibration and scenario assessment
 Plan a reproducible intermediate benchmark.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Finance Theory I: course resources

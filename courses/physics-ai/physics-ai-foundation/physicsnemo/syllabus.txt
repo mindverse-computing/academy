@@ -12,52 +12,42 @@ An introductory, ten-module orientation to PhysicsNeMo and its scientific method
 MODULE 1: Building models with PhysicsNeMo
 Map an already specified physical calculation onto native framework components and verify interface and gradient equivalence.
 Preparation: PINN Modules 4–8 and Lessons 3.1–3.3: coordinate derivatives, physical wrappers, residual objectives, optimizer state and independent assessment.
-Course lessons are in progress.
 
 MODULE 2: PhysicsInformer and derivative methods
 Choose differentiation methods according to representation, geometry, boundary treatment and their complete parameter-backward path.
 Preparation: PhysicsNeMo Module 1 and PINN Module 4: native residual inputs and full-field derivatives. Finite-difference and Fourier fixtures are derived here.
-Course lessons are in progress.
 
 MODULE 3: From one solution to families of solutions
 Define function-to-function learning and organize physical cases, sensor representations, scaling and evaluation without case leakage.
 Preparation: PhysicsNeMo Modules 1–2 and PINN sampling principles: verified fields, derivative contracts and assessment roles; no operator-network experience is assumed.
-Course lessons are in progress.
 
 MODULE 4: Fourier ideas for physical fields
 Connect sampled physical waves, complex coefficients, phase, transport and derivative operations before introducing learned spectral layers.
 Preparation: PhysicsNeMo Module 3: finite function representations and whole-case splits. Complex coefficients and discrete Fourier conventions are introduced here.
-Course lessons are in progress.
 
 MODULE 5: Fourier neural operators
 Open an FNO into actual feature channels, spectral and local paths, physical boundary handling and independent family-level evaluation.
 Preparation: PhysicsNeMo Modules 3–4: whole-function partitions, Fourier coefficients and derivative conventions; Modules 1–2 supply native-interface checks.
-Course lessons are in progress.
 
 MODULE 6: Physics-informed neural operators
 Attach physically compatible residuals to a function-family model without hiding derivative, sampling or phase errors behind data fit.
 Preparation: PhysicsNeMo Modules 3–5 and Module 2: function families, native FNOs and compatible numerical derivatives.
-Course lessons are in progress.
 
 MODULE 7: DeepONet and separated operator representations
 Follow an input function through sensor samples and branch-trunk features to a continuous query field with physical constraints.
 Preparation: PhysicsNeMo Module 3 and PINN Module 4: input-function sensors, query coordinates and field derivatives. FNO-specific implementation is not required.
-Course lessons are in progress.
 
 MODULE 8: Graphs, meshes and physical interaction
 Connect physical connectivity, learned messages and known-law corrections while separating graph renumbering from changes in geometry or discretization.
 Preparation: PINN conservation principles and PhysicsNeMo Module 3: physical residuals and whole-case evaluation. Incidence matrices and triangular finite-element quantities are introduced here.
-Course lessons are in progress.
 
 MODULE 9: Reliability, uncertainty and validation
 Define the quantity of interest, observation model and evidence protocol before interpreting error bars or a surrogate's reliability.
 Preparation: Independent assessment from earlier studies and elementary integration. Likelihoods, priors, posterior normalization and interval targets are developed in the module.
-Course lessons are in progress.
 
 MODULE 10: A complete Physics AI modeling workflow
 Assemble a documented physical study with verified derivatives, retained state, independent assessment and a claim matched to its evidence.
 Preparation: PhysicsNeMo Modules 1–2 and 9, with PINN residual and scaling skills. Operator and graph modules supply comparison context; the final study uses a coordinate field.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Learn the Basics

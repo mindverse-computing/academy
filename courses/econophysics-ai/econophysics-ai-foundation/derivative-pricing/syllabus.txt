@@ -11,23 +11,18 @@ Introductory to this subject, with the stated background; advanced topics are co
 
 MODULE 1: Contracts, payoffs and valuation
 Introduce the financial quantities needed before pricing a derivative.
-Course lessons are in progress.
 
 MODULE 2: Replication and stochastic models
 Outline the assumptions behind elementary derivative-pricing models.
-Course lessons are in progress.
 
 MODULE 3: Analytical valuation and sensitivities
 Introduce a standard reference and its risk measures.
-Course lessons are in progress.
 
 MODULE 4: Numerical pricing methods
 Outline discrete and simulation-based valuation approaches.
-Course lessons are in progress.
 
 MODULE 5: Pricing surrogates and interpretation
 Introduce learned approximation without replacing financial consistency.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Finance Theory I: course resources

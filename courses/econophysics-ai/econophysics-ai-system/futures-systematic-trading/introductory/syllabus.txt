@@ -1,4 +1,4 @@
-Introduction to Futures and Systematic Trading
+Introduction to Agentic Trading
 Introductory
 COURSE MODULE PLAN
 Course lessons are in progress.
@@ -11,23 +11,18 @@ Introductory to this subject, with the stated background; advanced topics are co
 
 MODULE 1: Futures contracts and accounting
 Introduce the traded instrument before studying systematic rules.
-Course lessons are in progress.
 
 MODULE 2: Information and simple signals
 Outline causal rule definitions using available observations.
-Course lessons are in progress.
 
 MODULE 3: Costs and risk controls
 Relate a systematic rule to explicit financial quantities.
-Course lessons are in progress.
 
 MODULE 4: Introductory forecasting models
 Introduce supervised prediction as a separate task from trading decisions.
-Course lessons are in progress.
 
 MODULE 5: Chronological evaluation
 Plan a transparent first systematic-futures comparison.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Introduction to Futures

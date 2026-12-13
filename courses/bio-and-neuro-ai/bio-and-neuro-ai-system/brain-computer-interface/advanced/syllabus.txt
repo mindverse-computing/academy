@@ -11,23 +11,18 @@ Research-method level: compare specialized formulations and their limitations; t
 
 MODULE 1: Research scope and neural modalities
 Define the recording and behavioral boundaries of an advanced BCI study.
-Course lessons are in progress.
 
 MODULE 2: Self-supervised and pretrained models
 Outline representation learning and adaptation across neural recordings.
-Course lessons are in progress.
 
 MODULE 3: Dynamics, feedback and system interfaces
 Relate neural predictions to an explicitly timed system.
-Course lessons are in progress.
 
 MODULE 4: Uncertainty and adaptation
 Outline adaptive models without conflating improvement with user benefit.
-Course lessons are in progress.
 
 MODULE 5: Research validation and interpretation
 Plan reproducible assessment and appropriate conclusions.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Introduction To Modern Brain-Computer Interface Design

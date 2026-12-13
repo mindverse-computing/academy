@@ -11,23 +11,18 @@ Introductory to this subject, with the stated background; advanced topics are co
 
 MODULE 1: Continuum descriptions and flow scales
 Introduce the physical quantities and assumptions underlying fluid models.
-Course lessons are in progress.
 
 MODULE 2: Conservation equations and boundaries
 Outline mass and momentum balances for elementary flows.
-Course lessons are in progress.
 
 MODULE 3: Classical flow solutions
 Establish reference models before introducing learned surrogates.
-Course lessons are in progress.
 
 MODULE 4: Introductory physics-informed learning
 Outline neural approximations for reduced fluid problems.
-Course lessons are in progress.
 
 MODULE 5: Interpreting fluid surrogates
 Introduce appropriate comparisons and limits of a first model.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Advanced Fluid Mechanics: topic calendar

@@ -11,23 +11,18 @@ Method-comparison level: connect physical or statistical assumptions to represen
 
 MODULE 1: Reproducible decoding pipelines
 Define data processing and information availability throughout a BCI workflow.
-Course lessons are in progress.
 
 MODULE 2: Spatial and covariance methods
 Introduce established approaches to structured EEG representations.
-Course lessons are in progress.
 
 MODULE 3: Neural representations and models
 Outline deep decoding with matched data and selection budgets.
-Course lessons are in progress.
 
 MODULE 4: Transfer and causal operation
 Connect offline models to realistic changes in recording conditions.
-Course lessons are in progress.
 
 MODULE 5: Robustness and interpretation
 Plan evaluation beyond a single aggregate accuracy score.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Introduction To Modern Brain-Computer Interface Design

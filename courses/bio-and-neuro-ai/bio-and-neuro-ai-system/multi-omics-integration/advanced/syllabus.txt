@@ -11,23 +11,18 @@ Research-method level: compare specialized formulations and their limitations; t
 
 MODULE 1: Research scope and biological models
 Define the molecular processes and observables of an advanced study.
-Course lessons are in progress.
 
 MODULE 2: Foundation representations and adaptation
 Outline transfer of pretrained biological models to a defined task.
-Course lessons are in progress.
 
 MODULE 3: Perturbation-response modeling
 Compare model outputs and generalization questions across interventions.
-Course lessons are in progress.
 
 MODULE 4: Integration, dynamics and uncertainty
 Outline composition of biological models without overstating their scope.
-Course lessons are in progress.
 
 MODULE 5: Scientific validation and model updates
 Plan reproducible evaluation across new biological datasets.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Best practices for single-cell analysis across modalities

@@ -11,23 +11,18 @@ Research-method level: compare specialized formulations and their limitations; t
 
 MODULE 1: Research questions and identifiability
 Define a bounded advanced market-simulation study.
-Course lessons are in progress.
 
 MODULE 2: Interacting agents and networks
 Outline market mechanisms with explicit accounting and interaction rules.
-Course lessons are in progress.
 
 MODULE 3: Scenario and stress experiments
 Design interpretable counterfactual-style simulation comparisons.
-Course lessons are in progress.
 
 MODULE 4: Observation, prediction and adaptation
 Relate simulation states to new economic information.
-Course lessons are in progress.
 
 MODULE 5: Research evaluation and reproducibility
 Plan scientific reporting of an integrated market model.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Finance Theory I: course resources

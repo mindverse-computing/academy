@@ -1,4 +1,4 @@
-Introduction to Market Surrogates
+Introduction to Whole Market Simulation
 Introductory
 COURSE MODULE PLAN
 Course lessons are in progress.
@@ -11,23 +11,18 @@ Introductory to this subject, with the stated background; advanced topics are co
 
 MODULE 1: Market models and observables
 Introduce the scientific scope of a market surrogate.
-Course lessons are in progress.
 
 MODULE 2: Economic channels and information
 Outline the contextual variables used in simple market studies.
-Course lessons are in progress.
 
 MODULE 3: Simple predictive models
 Establish forecasting baselines before complex surrogates.
-Course lessons are in progress.
 
 MODULE 4: Scenario and agent-based ideas
 Introduce simulation concepts with bounded interpretation.
-Course lessons are in progress.
 
 MODULE 5: Model comparison and interpretation
 Plan a first transparent market-surrogate study.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Finance Theory I: course resources

@@ -1,4 +1,4 @@
-Introduction to Brain Computer Interface
+Introduction to the Large Brain Model
 Introductory
 COURSE MODULE PLAN
 Course lessons are in progress.
@@ -11,23 +11,18 @@ Introductory to this subject, with the stated background; advanced topics are co
 
 MODULE 1: Neural measurements and BCI systems
 Introduce signals, acquisition and intended communication or control tasks.
-Course lessons are in progress.
 
 MODULE 2: Signal-processing foundations
 Outline the transformations used to describe recorded neural signals.
-Course lessons are in progress.
 
 MODULE 3: Artifacts and experimental paradigms
 Relate data quality to the type of BCI task.
-Course lessons are in progress.
 
 MODULE 4: Features and simple decoders
 Introduce interpretable statistical baselines before complex networks.
-Course lessons are in progress.
 
 MODULE 5: Evaluation and interpretation
 Plan a first reproducible neural-decoding comparison.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Introduction To Modern Brain-Computer Interface Design

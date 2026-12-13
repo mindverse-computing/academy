@@ -11,23 +11,18 @@ Method-comparison level: connect physical or statistical assumptions to represen
 
 MODULE 1: Active spaces and correlated references
 Develop compatible finite molecular benchmarks before comparing algorithms.
-Course lessons are in progress.
 
 MODULE 2: Encodings and variational design
 Outline choices controlling qubit and ansatz complexity.
-Course lessons are in progress.
 
 MODULE 3: Measurement and optimization
 Develop a methodological outline for finite-resource quantum calculations.
-Course lessons are in progress.
 
 MODULE 4: States, derivatives and response
 Extend comparisons beyond a single ground-state energy.
-Course lessons are in progress.
 
 MODULE 5: Molecular benchmark design
 Organize a reproducible intermediate comparison.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Self-consistent field methods and electronic-structure user guide

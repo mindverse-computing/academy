@@ -11,23 +11,18 @@ Method-comparison level: connect physical or statistical assumptions to represen
 
 MODULE 1: Chronological experimental design
 Define robust evaluation of financial time-series models.
-Course lessons are in progress.
 
 MODULE 2: Term structure and relative value
 Introduce relationships between futures contracts and maturities.
-Course lessons are in progress.
 
 MODULE 3: Volatility and nonlinear forecasts
 Outline candidate predictors and risk-related models.
-Course lessons are in progress.
 
 MODULE 4: Temporal models and microstructure
 Relate sequence prediction to information and execution constraints.
-Course lessons are in progress.
 
 MODULE 5: Robustness and research interpretation
 Plan an intermediate commodity or contract benchmark.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Introduction to Futures

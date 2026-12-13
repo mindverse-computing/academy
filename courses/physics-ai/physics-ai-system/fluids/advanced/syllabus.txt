@@ -11,23 +11,18 @@ Research-method level: compare specialized formulations and their limitations; t
 
 MODULE 1: Turbulence, closures and physical model hierarchy
 Examine unresolved flow scales and their consequences for learned closures.
-Course lessons are in progress.
 
 MODULE 2: Reduced-order models and pretrained surrogates
 Compare compressed dynamical models with adaptation of pretrained flow representations.
-Course lessons are in progress.
 
 MODULE 3: Coupling and multiphysics interfaces
 Study compatibility and conservation between model components.
-Course lessons are in progress.
 
 MODULE 4: Inference, uncertainty and design
 Connect learned flow models to observations and constrained decisions.
-Course lessons are in progress.
 
 MODULE 5: Scientific validation and adaptation
 Plan reproducible evaluation of an evolving fluid research system.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Advanced Fluid Mechanics: topic calendar

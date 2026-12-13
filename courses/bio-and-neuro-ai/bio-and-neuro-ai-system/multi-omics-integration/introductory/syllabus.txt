@@ -1,4 +1,4 @@
-Introduction to Multi-Omics Analysis
+Introduction to the Large Omics Model
 Introductory
 COURSE MODULE PLAN
 Course lessons are in progress.
@@ -11,23 +11,18 @@ Introductory to this subject, with the stated background; advanced topics are co
 
 MODULE 1: Molecular measurements and data structures
 Introduce the biological units and assays represented in an omics dataset.
-Course lessons are in progress.
 
 MODULE 2: Study design and data quality
 Outline the statistical foundations of a trustworthy first analysis.
-Course lessons are in progress.
 
 MODULE 3: Normalization and exploratory structure
 Introduce representations used before statistical or predictive modeling.
-Course lessons are in progress.
 
 MODULE 4: Statistical and predictive baselines
 Outline elementary methods with clearly separated scientific objectives.
-Course lessons are in progress.
 
 MODULE 5: Single cells and integrative questions
 Prepare the transition from individual assays to multi-omics studies.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Best practices for single-cell analysis across modalities

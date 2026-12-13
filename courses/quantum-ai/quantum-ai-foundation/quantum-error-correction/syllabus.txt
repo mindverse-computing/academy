@@ -11,23 +11,18 @@ Introductory to this subject, with the stated background; advanced topics are co
 
 MODULE 1: Noise and quantum information
 Introduce errors in physical qubits and their mathematical descriptions.
-Course lessons are in progress.
 
 MODULE 2: Encoding and syndrome measurements
 Outline how redundancy reveals errors without directly measuring logical information.
-Course lessons are in progress.
 
 MODULE 3: Logical errors and decoding
 Introduce the decision problem solved by a decoder.
-Course lessons are in progress.
 
 MODULE 4: Learning and evaluating decoders
 Outline a limited learned-decoding study with appropriate statistical checks.
-Course lessons are in progress.
 
 MODULE 5: Correction boundaries and future topics
 Place small-code learning within the broader error-management landscape.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Foundations of quantum error correction

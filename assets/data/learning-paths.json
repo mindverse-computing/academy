@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "scope": "Proposed self-paced nano degree routes. Shared Agentic AI preparation is recommended and in progress; existing subject courses can be studied independently. No credential is awarded.",
-  "shared_preparation_note": "Introduction to Agentic AI is recommended shared preparation. It is in progress, so it is not an enforced prerequisite: you can begin existing subject courses now. If you need the model background, follow the full Agentic AI Foundations sequence first. Take shared courses once when combining paths.",
+  "scope": "Self-paced study plans in development. These routes do not confer credentials.",
+  "shared_preparation_note": "Practice assigning tasks, checking sources and reviewing an agent’s work. Take Introduction to Agentic AI once across all paths or start directly with your subject.",
   "shared_agentic_course": {
     "subject": "agentic-foundations",
     "title": "Introduction to Agentic AI",
@@ -13,453 +13,51 @@
     "requirement": "recommended"
   },
   "connections": {
-    "agentic-ai": {
-      "thinking": "Define a goal, break it into bounded tasks and decide what requires human judgment.",
-      "building": "Direct model, tool, memory and feedback workflows across your chosen subject.",
-      "evidence": "Check sources, tool outputs, reproducibility and failure handling."
-    },
     "physics-ai": {
-      "thinking": "Translate physical assumptions, quantities and governing laws into a model.",
-      "building": "Use agents to support numerical references, physics-informed models and experiment records.",
-      "evidence": "Check units, conditions, conservation, convergence and independent physical references."
+      "thinking": "Which conservation law and boundary conditions govern your system?",
+      "building": "Ask an agent to solve a simple case numerically before training a surrogate.",
+      "evidence": "Check the units and balances, then test a condition the model has never seen."
     },
     "math-ai": {
-      "thinking": "State definitions, assumptions and the exact claim before attempting a proof or computation.",
-      "building": "Use agents to explore examples, suggest arguments and organize symbolic or numerical checks.",
-      "evidence": "Inspect every inference, seek counterexamples and independently verify the conclusion."
+      "thinking": "What assumptions make a mathematical claim true?",
+      "building": "Ask an agent for small examples, a proof sketch and a possible counterexample.",
+      "evidence": "Verify each inference before using it to design a quantum algorithm."
     },
     "quantum-ai": {
-      "thinking": "Specify the state, operator, information access and measured quantity.",
-      "building": "Use agents to help construct finite circuits, simulators and comparison experiments.",
-      "evidence": "Compare with exact or classical controls; record approximation, shots, uncertainty and total cost."
-    },
-    "bio-neuro-ai": {
-      "thinking": "Start with the molecular or neural measurement and a question the study can address.",
-      "building": "Use agents to help organize preprocessing, models and reproducible analysis workflows.",
-      "evidence": "Retain assay/signal controls, independent donors or sessions, leakage checks and interpretation limits."
+      "thinking": "Which state, operator and observable describe the question?",
+      "building": "Have an agent translate the model into a circuit and a classical reference calculation.",
+      "evidence": "Track approximation error, sampling uncertainty and circuit cost separately."
     },
     "finance": {
-      "thinking": "Define the decision, accounting conventions, risk assumptions and available information.",
-      "building": "Use agents to support pricing, allocation, forecasts and bounded scenario experiments.",
-      "evidence": "Use chronological controls, realistic costs, uncertainty and independent baselines."
+      "thinking": "What information was available when a simulated decision was made?",
+      "building": "Ask agents to replay market scenarios and record assumptions about risk and costs.",
+      "evidence": "Reserve later data for evaluation and compare with a simple baseline."
+    },
+    "bio-neuro-ai": {
+      "thinking": "Which molecular measurement or neural signal can answer your question?",
+      "building": "Ask an agent to document processing steps and build a simple comparison model.",
+      "evidence": "Test on independent donors or recording sessions and report uncertainty."
+    },
+    "agentic-ai": {
+      "thinking": "Which decisions need your judgment and which tasks can an agent perform?",
+      "building": "Connect a language model to a tool, define its inputs and record each action.",
+      "evidence": "Inspect sources, replay a successful run and test how the agent handles failure."
     }
   },
   "paths": [
     {
-      "id": "personal-mindverse-foundations",
-      "group": "agentic-ai",
-      "title": "Personal Mindverse Foundations",
-      "kind": "mindverse",
-      "subject": null,
-      "shared": [],
-      "foundation": [
-        {
-          "subject": "agentic-transformers",
-          "title": "Introduction to Transformers",
-          "level": "Introductory",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/agentic-ai/agentic-ai-foundation/transformers/index.html"
-        },
-        {
-          "subject": "agentic-llm",
-          "title": "Introduction to LLMs",
-          "level": "Introductory",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/agentic-ai/agentic-ai-foundation/llm/index.html"
-        },
-        {
-          "subject": "agentic-foundations",
-          "title": "Introduction to Agentic AI",
-          "level": "Introductory",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/agentic-ai/agentic-ai-foundation/agentic-ai/index.html"
-        }
-      ],
-      "system": [],
-      "foundation_subjects": [
-        "agentic-transformers",
-        "agentic-llm",
-        "agentic-foundations"
-      ],
-      "build_goal": "Design your first personal Mindverse: a scientific question, a chosen subject, an agent task plan and a record of what still needs to be learned or tested.",
-      "evidence_gate": "Produce a question-and-assumption sheet, traceable sources, bounded agent responsibilities and an independent acceptance checklist. A plan is not an executed system.",
-      "outcome": "A proposed Mindverse nano degree assembled from existing and in-progress courses; it adds no new modules or lessons.",
-      "choice_label": "Choose one category Foundation path to continue",
-      "choice_kind": "path",
-      "choices": [
-        {
-          "id": "physics-ai-foundation",
-          "title": "Physics AI Foundation",
-          "url": "#degree-physics-ai-foundation",
-          "status": "includes-planned-courses",
-          "kind": "path"
-        },
-        {
-          "id": "math-ai-foundation",
-          "title": "Math AI Foundation",
-          "url": "#degree-math-ai-foundation",
-          "status": "includes-planned-courses",
-          "kind": "path"
-        },
-        {
-          "id": "quantum-ai-foundation",
-          "title": "Quantum AI Foundation",
-          "url": "#degree-quantum-ai-foundation",
-          "status": "includes-planned-courses",
-          "kind": "path"
-        },
-        {
-          "id": "bio-neuro-ai-foundation",
-          "title": "Bio & Neuro AI Foundation",
-          "url": "#degree-bio-neuro-ai-foundation",
-          "status": "includes-planned-courses",
-          "kind": "path"
-        },
-        {
-          "id": "finance-foundation",
-          "title": "Econophysics AI Foundation",
-          "url": "#degree-finance-foundation",
-          "status": "includes-planned-courses",
-          "kind": "path"
-        }
-      ],
-      "course_count": 3,
-      "available": 0,
-      "planned": 3,
-      "status": "includes-planned-courses",
-      "connection": {
-        "thinking": "Define a goal, break it into bounded tasks and decide what requires human judgment.",
-        "building": "Direct model, tool, memory and feedback workflows across your chosen subject.",
-        "evidence": "Check sources, tool outputs, reproducibility and failure handling."
-      }
-    },
-    {
-      "id": "agentic-ai-foundation",
-      "group": "agentic-ai",
-      "title": "Agentic AI Foundations",
-      "kind": "foundation",
-      "subject": null,
-      "foundation_subjects": [
-        "agentic-transformers",
-        "agentic-llm",
-        "agentic-foundations"
-      ],
-      "shared": [],
-      "foundation": [
-        {
-          "subject": "agentic-transformers",
-          "title": "Introduction to Transformers",
-          "level": "Introductory",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/agentic-ai/agentic-ai-foundation/transformers/index.html"
-        },
-        {
-          "subject": "agentic-llm",
-          "title": "Introduction to LLMs",
-          "level": "Introductory",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/agentic-ai/agentic-ai-foundation/llm/index.html"
-        },
-        {
-          "subject": "agentic-foundations",
-          "title": "Introduction to Agentic AI",
-          "level": "Introductory",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/agentic-ai/agentic-ai-foundation/agentic-ai/index.html"
-        }
-      ],
-      "system": [],
-      "build_goal": "Build the subject understanding and modeling habits needed to direct agents within Agentic AI.",
-      "evidence_gate": "Check sources, tool outputs, reproducibility and failure handling.",
-      "outcome": "Proposed study outcome. Course development and the complete path remain in progress.",
-      "course_count": 3,
-      "available": 0,
-      "planned": 3,
-      "status": "includes-planned-courses",
-      "connection": {
-        "thinking": "Define a goal, break it into bounded tasks and decide what requires human judgment.",
-        "building": "Direct model, tool, memory and feedback workflows across your chosen subject.",
-        "evidence": "Check sources, tool outputs, reproducibility and failure handling."
-      },
-      "choices": []
-    },
-    {
-      "id": "agentic-ai-agentic-large-language-models",
-      "group": "agentic-ai",
-      "title": "Agentic AI Systems for Large Language Models",
-      "kind": "system",
-      "subject": "agentic-large-language-models",
-      "foundation_subjects": [
-        "agentic-transformers",
-        "agentic-llm",
-        "agentic-foundations"
-      ],
-      "shared": [],
-      "foundation": [
-        {
-          "subject": "agentic-transformers",
-          "title": "Introduction to Transformers",
-          "level": "Introductory",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/agentic-ai/agentic-ai-foundation/transformers/index.html"
-        },
-        {
-          "subject": "agentic-llm",
-          "title": "Introduction to LLMs",
-          "level": "Introductory",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/agentic-ai/agentic-ai-foundation/llm/index.html"
-        },
-        {
-          "subject": "agentic-foundations",
-          "title": "Introduction to Agentic AI",
-          "level": "Introductory",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/agentic-ai/agentic-ai-foundation/agentic-ai/index.html"
-        }
-      ],
-      "system": [
-        {
-          "subject": "agentic-large-language-models",
-          "title": "Large Language Models",
-          "level": "Advanced",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/agentic-ai/agentic-ai-system/large-language-models/advanced/index.html"
-        }
-      ],
-      "build_goal": "Develop a bounded Large Language Models study from a clear question to a model and an independently checked result.",
-      "evidence_gate": "Check sources, tool outputs, reproducibility and failure handling.",
-      "outcome": "Proposed study outcome. Course development and the complete path remain in progress.",
-      "course_count": 4,
-      "available": 0,
-      "planned": 4,
-      "status": "includes-planned-courses",
-      "connection": {
-        "thinking": "Define a goal, break it into bounded tasks and decide what requires human judgment.",
-        "building": "Direct model, tool, memory and feedback workflows across your chosen subject.",
-        "evidence": "Check sources, tool outputs, reproducibility and failure handling."
-      },
-      "choices": []
-    },
-    {
-      "id": "agentic-ai-agentic-large-physics-models",
-      "group": "agentic-ai",
-      "title": "Agentic AI Systems for Large Physics Models",
-      "kind": "system",
-      "subject": "agentic-large-physics-models",
-      "foundation_subjects": [
-        "agentic-transformers",
-        "agentic-llm",
-        "agentic-foundations"
-      ],
-      "shared": [],
-      "foundation": [
-        {
-          "subject": "agentic-transformers",
-          "title": "Introduction to Transformers",
-          "level": "Introductory",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/agentic-ai/agentic-ai-foundation/transformers/index.html"
-        },
-        {
-          "subject": "agentic-llm",
-          "title": "Introduction to LLMs",
-          "level": "Introductory",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/agentic-ai/agentic-ai-foundation/llm/index.html"
-        },
-        {
-          "subject": "agentic-foundations",
-          "title": "Introduction to Agentic AI",
-          "level": "Introductory",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/agentic-ai/agentic-ai-foundation/agentic-ai/index.html"
-        }
-      ],
-      "system": [
-        {
-          "subject": "agentic-large-physics-models",
-          "title": "Large Physics Models",
-          "level": "Advanced",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/agentic-ai/agentic-ai-system/large-physics-models/advanced/index.html"
-        }
-      ],
-      "build_goal": "Develop a bounded Large Physics Models study from a clear question to a model and an independently checked result.",
-      "evidence_gate": "Check sources, tool outputs, reproducibility and failure handling.",
-      "outcome": "Proposed study outcome. Course development and the complete path remain in progress.",
-      "course_count": 4,
-      "available": 0,
-      "planned": 4,
-      "status": "includes-planned-courses",
-      "connection": {
-        "thinking": "Define a goal, break it into bounded tasks and decide what requires human judgment.",
-        "building": "Direct model, tool, memory and feedback workflows across your chosen subject.",
-        "evidence": "Check sources, tool outputs, reproducibility and failure handling."
-      },
-      "choices": []
-    },
-    {
-      "id": "agentic-ai-agentic-large-quantitative-models",
-      "group": "agentic-ai",
-      "title": "Agentic AI Systems for Large Quantitative Models",
-      "kind": "system",
-      "subject": "agentic-large-quantitative-models",
-      "foundation_subjects": [
-        "agentic-transformers",
-        "agentic-llm",
-        "agentic-foundations"
-      ],
-      "shared": [],
-      "foundation": [
-        {
-          "subject": "agentic-transformers",
-          "title": "Introduction to Transformers",
-          "level": "Introductory",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/agentic-ai/agentic-ai-foundation/transformers/index.html"
-        },
-        {
-          "subject": "agentic-llm",
-          "title": "Introduction to LLMs",
-          "level": "Introductory",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/agentic-ai/agentic-ai-foundation/llm/index.html"
-        },
-        {
-          "subject": "agentic-foundations",
-          "title": "Introduction to Agentic AI",
-          "level": "Introductory",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/agentic-ai/agentic-ai-foundation/agentic-ai/index.html"
-        }
-      ],
-      "system": [
-        {
-          "subject": "agentic-large-quantitative-models",
-          "title": "Large Quantitative Models",
-          "level": "Advanced",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/agentic-ai/agentic-ai-system/large-quantitative-models/advanced/index.html"
-        }
-      ],
-      "build_goal": "Develop a bounded Large Quantitative Models study from a clear question to a model and an independently checked result.",
-      "evidence_gate": "Check sources, tool outputs, reproducibility and failure handling.",
-      "outcome": "Proposed study outcome. Course development and the complete path remain in progress.",
-      "course_count": 4,
-      "available": 0,
-      "planned": 4,
-      "status": "includes-planned-courses",
-      "connection": {
-        "thinking": "Define a goal, break it into bounded tasks and decide what requires human judgment.",
-        "building": "Direct model, tool, memory and feedback workflows across your chosen subject.",
-        "evidence": "Check sources, tool outputs, reproducibility and failure handling."
-      },
-      "choices": []
-    },
-    {
-      "id": "agentic-physics-modeling",
-      "group": "physics-ai",
-      "title": "Agentic Physics Modeling",
-      "kind": "mindverse",
-      "subject": null,
-      "shared": [
-        {
-          "subject": "agentic-foundations",
-          "title": "Introduction to Agentic AI",
-          "level": "Introductory",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/agentic-ai/agentic-ai-foundation/agentic-ai/index.html",
-          "role": "Recommended shared preparation",
-          "requirement": "recommended"
-        }
-      ],
-      "foundation": [
-        {
-          "subject": "pinn",
-          "title": "Introduction to PINN",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "pinn",
-          "url": "courses/physics-ai/physics-ai-foundation/pinn/index.html"
-        },
-        {
-          "subject": "physicsnemo",
-          "title": "Introduction to PhysicsNeMo",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "physicsnemo",
-          "url": "courses/physics-ai/physics-ai-foundation/physicsnemo/index.html"
-        }
-      ],
-      "system": [],
-      "foundation_subjects": [],
-      "build_goal": "Build a small physical modeling workflow in which you specify the equations and conditions, agents assist with implementation and experiment records, and an independent reference tests the result.",
-      "evidence_gate": "Submit units and assumptions, the represented field and residual contract, reference errors, condition/balance checks and a failure case. Follow the chosen course prerequisites.",
-      "outcome": "A proposed Mindverse nano degree assembled from existing and in-progress courses; it adds no new modules or lessons.",
-      "choice_label": "Choose one introductory physical system",
-      "choice_kind": "course",
-      "choices": [
-        {
-          "subject": "fluid",
-          "title": "Introduction to Fluid Dynamics and Physics-Informed Learning",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "fluid-introductory",
-          "url": "courses/physics-ai/physics-ai-system/fluids/introductory/index.html",
-          "kind": "course"
-        },
-        {
-          "subject": "plasma",
-          "title": "Introduction to Plasma Dynamics and Physics-Informed Learning",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "plasma-introductory",
-          "url": "courses/physics-ai/physics-ai-system/plasma/introductory/index.html",
-          "kind": "course"
-        }
-      ],
-      "course_count": 3,
-      "available": 2,
-      "planned": 1,
-      "status": "includes-planned-courses",
-      "connection": {
-        "thinking": "Translate physical assumptions, quantities and governing laws into a model.",
-        "building": "Use agents to support numerical references, physics-informed models and experiment records.",
-        "evidence": "Check units, conditions, conservation, convergence and independent physical references."
-      }
-    },
-    {
       "id": "physics-ai-foundation",
       "group": "physics-ai",
-      "title": "Physics AI Foundation",
       "kind": "foundation",
+      "title": "Physics AI Foundation",
       "subject": null,
       "foundation_subjects": [
         "numerical-methods",
         "physics-optimization",
         "physics-simulation",
         "pinn",
-        "physicsnemo"
+        "physicsnemo",
+        "large-physics-model"
       ],
       "shared": [
         {
@@ -513,32 +111,134 @@
           "status": "available",
           "course_id": "physicsnemo",
           "url": "courses/physics-ai/physics-ai-foundation/physicsnemo/index.html"
+        },
+        {
+          "subject": "large-physics-model",
+          "title": "Introduction to Large Physics Model",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/physics-ai/physics-ai-foundation/large-physics-model/index.html"
         }
       ],
       "system": [],
-      "build_goal": "Build the subject understanding and modeling habits needed to direct agents within Physics AI.",
-      "evidence_gate": "Check units, conditions, conservation, convergence and independent physical references.",
-      "outcome": "Proposed study outcome. Course development and the complete path remain in progress.",
-      "course_count": 6,
+      "build_goal": "Solve a diffusion problem with numerical methods, then use optimization to fit a physics-informed neural network (PINN). Explore how PhysicsNeMo and a Large Physics Model (LPM) can extend the simulation.",
+      "evidence_gate": "Refine the numerical grid and compare both predictions with a reference solution.",
+      "outcome": "A convergence plot and a map of the prediction errors.",
+      "course_count": 7,
       "available": 5,
-      "planned": 1,
+      "planned": 2,
       "status": "includes-planned-courses",
       "connection": {
-        "thinking": "Translate physical assumptions, quantities and governing laws into a model.",
-        "building": "Use agents to support numerical references, physics-informed models and experiment records.",
-        "evidence": "Check units, conditions, conservation, convergence and independent physical references."
+        "thinking": "Which conservation law and boundary conditions govern your system?",
+        "building": "Ask an agent to solve a simple case numerically before training a surrogate.",
+        "evidence": "Check the units and balances, then test a condition the model has never seen."
       },
       "choices": []
     },
     {
+      "id": "agentic-physics-modeling",
+      "group": "physics-ai",
+      "kind": "mindverse",
+      "title": "Agentic Physics Modeling",
+      "subject": null,
+      "foundation_subjects": [
+        "pinn",
+        "physicsnemo",
+        "large-physics-model"
+      ],
+      "shared": [
+        {
+          "subject": "agentic-foundations",
+          "title": "Introduction to Agentic AI",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/agentic-ai/agentic-ai-foundation/agentic-ai/index.html",
+          "role": "Recommended shared preparation",
+          "requirement": "recommended"
+        }
+      ],
+      "foundation": [
+        {
+          "subject": "pinn",
+          "title": "Introduction to PINN",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "pinn",
+          "url": "courses/physics-ai/physics-ai-foundation/pinn/index.html"
+        },
+        {
+          "subject": "physicsnemo",
+          "title": "Introduction to PhysicsNeMo",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "physicsnemo",
+          "url": "courses/physics-ai/physics-ai-foundation/physicsnemo/index.html"
+        },
+        {
+          "subject": "large-physics-model",
+          "title": "Introduction to Large Physics Model",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/physics-ai/physics-ai-foundation/large-physics-model/index.html"
+        }
+      ],
+      "system": [],
+      "build_goal": "Choose a physical system below. Have an agent vary one input, record each simulation and identify where a surrogate stops tracking the reference.",
+      "evidence_gate": "Repeat the highest-error run independently and check the boundary conditions.",
+      "outcome": "A reproducible experiment with one documented failure case.",
+      "course_count": 4,
+      "available": 2,
+      "planned": 2,
+      "status": "includes-planned-courses",
+      "connection": {
+        "thinking": "Which conservation law and boundary conditions govern your system?",
+        "building": "Ask an agent to solve a simple case numerically before training a surrogate.",
+        "evidence": "Check the units and balances, then test a condition the model has never seen."
+      },
+      "choices": [
+        {
+          "id": "physics-ai-fluid",
+          "title": "Fluid Dynamics",
+          "url": "#degree-physics-ai-fluid",
+          "status": "includes-planned-courses",
+          "kind": "path"
+        },
+        {
+          "id": "physics-ai-plasma",
+          "title": "Plasma Dynamics",
+          "url": "#degree-physics-ai-plasma",
+          "status": "includes-planned-courses",
+          "kind": "path"
+        },
+        {
+          "id": "physics-ai-thermal",
+          "title": "Thermal Physics",
+          "url": "#degree-physics-ai-thermal",
+          "status": "includes-planned-courses",
+          "kind": "path"
+        },
+        {
+          "id": "physics-ai-electrodynamics",
+          "title": "Electrodynamics",
+          "url": "#degree-physics-ai-electrodynamics",
+          "status": "includes-planned-courses",
+          "kind": "path"
+        }
+      ],
+      "choice_kind": "path",
+      "choice_label": "Choose a specialization"
+    },
+    {
       "id": "physics-ai-fluid",
       "group": "physics-ai",
-      "title": "Physics AI for Fluid Dynamics",
       "kind": "system",
+      "title": "Fluid Dynamics",
       "subject": "fluid",
       "foundation_subjects": [
         "numerical-methods",
-        "physics-optimization",
         "physics-simulation",
         "pinn",
         "physicsnemo"
@@ -563,14 +263,6 @@
           "status": "available",
           "course_id": "numerical-methods",
           "url": "courses/physics-ai/physics-ai-foundation/numerical-methods/index.html"
-        },
-        {
-          "subject": "physics-optimization",
-          "title": "Introduction to Optimization",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "physics-optimization",
-          "url": "courses/physics-ai/physics-ai-foundation/optimization/index.html"
         },
         {
           "subject": "physics-simulation",
@@ -623,32 +315,32 @@
           "url": "courses/physics-ai/physics-ai-system/fluids/advanced/index.html"
         }
       ],
-      "build_goal": "Develop a bounded Fluid Dynamics study from a clear question to a model and an independently checked result.",
-      "evidence_gate": "Check units, conditions, conservation, convergence and independent physical references.",
-      "outcome": "Proposed study outcome. Course development and the complete path remain in progress.",
-      "course_count": 9,
-      "available": 8,
+      "build_goal": "Model flow through a channel. Compare a numerical solution with a PINN, then test a neural operator at a new inlet speed.",
+      "evidence_gate": "Check mass balance and compare velocity profiles at several cross sections.",
+      "outcome": "A flow benchmark with an error profile for each solver.",
+      "course_count": 8,
+      "available": 7,
       "planned": 1,
       "status": "includes-planned-courses",
       "connection": {
-        "thinking": "Translate physical assumptions, quantities and governing laws into a model.",
-        "building": "Use agents to support numerical references, physics-informed models and experiment records.",
-        "evidence": "Check units, conditions, conservation, convergence and independent physical references."
+        "thinking": "Which conservation law and boundary conditions govern your system?",
+        "building": "Ask an agent to solve a simple case numerically before training a surrogate.",
+        "evidence": "Check the units and balances, then test a condition the model has never seen."
       },
       "choices": []
     },
     {
       "id": "physics-ai-plasma",
       "group": "physics-ai",
-      "title": "Physics AI for Plasma Dynamics",
       "kind": "system",
+      "title": "Plasma Dynamics",
       "subject": "plasma",
       "foundation_subjects": [
         "numerical-methods",
-        "physics-optimization",
         "physics-simulation",
         "pinn",
-        "physicsnemo"
+        "physicsnemo",
+        "large-physics-model"
       ],
       "shared": [
         {
@@ -670,14 +362,6 @@
           "status": "available",
           "course_id": "numerical-methods",
           "url": "courses/physics-ai/physics-ai-foundation/numerical-methods/index.html"
-        },
-        {
-          "subject": "physics-optimization",
-          "title": "Introduction to Optimization",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "physics-optimization",
-          "url": "courses/physics-ai/physics-ai-foundation/optimization/index.html"
         },
         {
           "subject": "physics-simulation",
@@ -702,6 +386,14 @@
           "status": "available",
           "course_id": "physicsnemo",
           "url": "courses/physics-ai/physics-ai-foundation/physicsnemo/index.html"
+        },
+        {
+          "subject": "large-physics-model",
+          "title": "Introduction to Large Physics Model",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/physics-ai/physics-ai-foundation/large-physics-model/index.html"
         }
       ],
       "system": [
@@ -730,26 +422,31 @@
           "url": "courses/physics-ai/physics-ai-system/plasma/advanced/index.html"
         }
       ],
-      "build_goal": "Develop a bounded Plasma Dynamics study from a clear question to a model and an independently checked result.",
-      "evidence_gate": "Check units, conditions, conservation, convergence and independent physical references.",
-      "outcome": "Proposed study outcome. Course development and the complete path remain in progress.",
+      "build_goal": "Start with a plasma transport model, infer a coefficient from synthetic measurements and connect the surrogate to a system-specific LPM.",
+      "evidence_gate": "Recover the known coefficient and check particle balance on a separate run.",
+      "outcome": "A transport model with a record of where the inferred coefficient is reliable.",
       "course_count": 9,
-      "available": 8,
-      "planned": 1,
+      "available": 7,
+      "planned": 2,
       "status": "includes-planned-courses",
       "connection": {
-        "thinking": "Translate physical assumptions, quantities and governing laws into a model.",
-        "building": "Use agents to support numerical references, physics-informed models and experiment records.",
-        "evidence": "Check units, conditions, conservation, convergence and independent physical references."
+        "thinking": "Which conservation law and boundary conditions govern your system?",
+        "building": "Ask an agent to solve a simple case numerically before training a surrogate.",
+        "evidence": "Check the units and balances, then test a condition the model has never seen."
       },
       "choices": []
     },
     {
-      "id": "agentic-mathematical-reasoning",
-      "group": "math-ai",
-      "title": "Agentic Mathematical Reasoning",
-      "kind": "mindverse",
-      "subject": null,
+      "id": "physics-ai-thermal",
+      "group": "physics-ai",
+      "kind": "system",
+      "title": "Thermal Physics",
+      "subject": "thermal",
+      "foundation_subjects": [
+        "numerical-methods",
+        "physics-simulation",
+        "pinn"
+      ],
       "shared": [
         {
           "subject": "agentic-foundations",
@@ -764,57 +461,164 @@
       ],
       "foundation": [
         {
-          "subject": "mathematical-structure-tactics",
-          "title": "Introduction to Mathematical Structure and Tactics",
-          "level": "Introductory",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/math-ai/math-ai-foundation/mathematical-structure-and-tactics/index.html"
-        },
-        {
-          "subject": "linear-algebra",
-          "title": "Introduction to Linear Algebra",
+          "subject": "numerical-methods",
+          "title": "Introduction to Numerical Methods",
           "level": "Introductory",
           "status": "available",
-          "course_id": "linear-algebra-introductory",
-          "url": "courses/math-ai/math-ai-foundation/linear-algebra/index.html"
+          "course_id": "numerical-methods",
+          "url": "courses/physics-ai/physics-ai-foundation/numerical-methods/index.html"
         },
         {
-          "subject": "modern-algebra",
-          "title": "Introduction to Modern Algebra",
+          "subject": "physics-simulation",
+          "title": "Introduction to Scientific Simulation",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "physics-simulation",
+          "url": "courses/physics-ai/physics-ai-foundation/simulation/index.html"
+        },
+        {
+          "subject": "pinn",
+          "title": "Introduction to PINN",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "pinn",
+          "url": "courses/physics-ai/physics-ai-foundation/pinn/index.html"
+        }
+      ],
+      "system": [
+        {
+          "subject": "thermal",
+          "title": "Thermal Physics · Introductory",
           "level": "Introductory",
           "status": "planned",
           "course_id": null,
-          "url": "courses/math-ai/math-ai-foundation/modern-algebra/index.html"
+          "url": "courses/physics-ai/physics-ai-system/thermal-physics/introductory/index.html"
+        },
+        {
+          "subject": "thermal",
+          "title": "Thermal Physics · Intermediate",
+          "level": "Intermediate",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/physics-ai/physics-ai-system/thermal-physics/intermediate/index.html"
+        },
+        {
+          "subject": "thermal",
+          "title": "Thermal Physics · Advanced",
+          "level": "Advanced",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/physics-ai/physics-ai-system/thermal-physics/advanced/index.html"
         }
       ],
-      "system": [],
-      "foundation_subjects": [
-        "mathematical-structure-tactics",
-        "linear-algebra",
-        "modern-algebra"
-      ],
-      "build_goal": "Design a mathematical reasoning workspace that keeps the statement, assumptions, examples, proposed arguments and independent checks distinct.",
-      "evidence_gate": "Give an inspectable argument or finite calculation, a counterexample search and a clear list of verified and unresolved claims. Use a small matrix example to check your reasoning before generalizing it.",
-      "outcome": "A proposed Mindverse nano degree assembled from existing and in-progress courses; it adds no new modules or lessons.",
-      "choice_label": "",
-      "choice_kind": null,
-      "choices": [],
-      "course_count": 4,
-      "available": 1,
-      "planned": 3,
+      "build_goal": "Follow heat through a slab, from a steady temperature profile to a time-dependent model with changing boundary temperatures.",
+      "evidence_gate": "Compare with a steady analytical solution and account for stored energy and heat flow.",
+      "outcome": "Temperature profiles and a heat balance over time.",
+      "course_count": 7,
+      "available": 3,
+      "planned": 4,
       "status": "includes-planned-courses",
       "connection": {
-        "thinking": "State definitions, assumptions and the exact claim before attempting a proof or computation.",
-        "building": "Use agents to explore examples, suggest arguments and organize symbolic or numerical checks.",
-        "evidence": "Inspect every inference, seek counterexamples and independently verify the conclusion."
-      }
+        "thinking": "Which conservation law and boundary conditions govern your system?",
+        "building": "Ask an agent to solve a simple case numerically before training a surrogate.",
+        "evidence": "Check the units and balances, then test a condition the model has never seen."
+      },
+      "choices": []
+    },
+    {
+      "id": "physics-ai-electrodynamics",
+      "group": "physics-ai",
+      "kind": "system",
+      "title": "Electrodynamics",
+      "subject": "electrodynamics",
+      "foundation_subjects": [
+        "numerical-methods",
+        "physics-simulation",
+        "physicsnemo"
+      ],
+      "shared": [
+        {
+          "subject": "agentic-foundations",
+          "title": "Introduction to Agentic AI",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/agentic-ai/agentic-ai-foundation/agentic-ai/index.html",
+          "role": "Recommended shared preparation",
+          "requirement": "recommended"
+        }
+      ],
+      "foundation": [
+        {
+          "subject": "numerical-methods",
+          "title": "Introduction to Numerical Methods",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "numerical-methods",
+          "url": "courses/physics-ai/physics-ai-foundation/numerical-methods/index.html"
+        },
+        {
+          "subject": "physics-simulation",
+          "title": "Introduction to Scientific Simulation",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "physics-simulation",
+          "url": "courses/physics-ai/physics-ai-foundation/simulation/index.html"
+        },
+        {
+          "subject": "physicsnemo",
+          "title": "Introduction to PhysicsNeMo",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "physicsnemo",
+          "url": "courses/physics-ai/physics-ai-foundation/physicsnemo/index.html"
+        }
+      ],
+      "system": [
+        {
+          "subject": "electrodynamics",
+          "title": "Electrodynamics · Introductory",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/physics-ai/physics-ai-system/electrodynamics/introductory/index.html"
+        },
+        {
+          "subject": "electrodynamics",
+          "title": "Electrodynamics · Intermediate",
+          "level": "Intermediate",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/physics-ai/physics-ai-system/electrodynamics/intermediate/index.html"
+        },
+        {
+          "subject": "electrodynamics",
+          "title": "Electrodynamics · Advanced",
+          "level": "Advanced",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/physics-ai/physics-ai-system/electrodynamics/advanced/index.html"
+        }
+      ],
+      "build_goal": "Model an electric field near a material interface. Extend the model to a traveling wave and compare reflected and transmitted signals.",
+      "evidence_gate": "Check interface conditions and account for reflected and transmitted energy in a lossless case.",
+      "outcome": "A field map and a comparison of wave amplitudes on both sides of the interface.",
+      "course_count": 7,
+      "available": 3,
+      "planned": 4,
+      "status": "includes-planned-courses",
+      "connection": {
+        "thinking": "Which conservation law and boundary conditions govern your system?",
+        "building": "Ask an agent to solve a simple case numerically before training a surrogate.",
+        "evidence": "Check the units and balances, then test a condition the model has never seen."
+      },
+      "choices": []
     },
     {
       "id": "math-ai-foundation",
       "group": "math-ai",
-      "title": "Math AI Foundation",
       "kind": "foundation",
+      "title": "Math AI Foundation",
       "subject": null,
       "foundation_subjects": [
         "mathematical-structure-tactics",
@@ -869,88 +673,380 @@
         }
       ],
       "system": [],
-      "build_goal": "Build the subject understanding and modeling habits needed to direct agents within Math AI.",
-      "evidence_gate": "Inspect every inference, seek counterexamples and independently verify the conclusion.",
-      "outcome": "Proposed study outcome. Course development and the complete path remain in progress.",
+      "build_goal": "Learn to build a proof, study matrices and use algebra to describe symmetry. In topology, ask which properties survive a continuous deformation.",
+      "evidence_gate": "Test a proposed invariant on two examples and find a case where a missing assumption matters.",
+      "outcome": "A short proof with a counterexample to a stronger claim.",
       "course_count": 5,
       "available": 1,
       "planned": 4,
       "status": "includes-planned-courses",
       "connection": {
-        "thinking": "State definitions, assumptions and the exact claim before attempting a proof or computation.",
-        "building": "Use agents to explore examples, suggest arguments and organize symbolic or numerical checks.",
-        "evidence": "Inspect every inference, seek counterexamples and independently verify the conclusion."
+        "thinking": "What assumptions make a mathematical claim true?",
+        "building": "Ask an agent for small examples, a proof sketch and a possible counterexample.",
+        "evidence": "Verify each inference before using it to design a quantum algorithm."
+      },
+      "choices": []
+    },
+    {
+      "id": "agentic-mathematical-reasoning",
+      "group": "math-ai",
+      "kind": "mindverse",
+      "title": "Agentic Mathematical Reasoning",
+      "subject": null,
+      "foundation_subjects": [
+        "mathematical-structure-tactics",
+        "linear-algebra",
+        "modern-algebra"
+      ],
+      "shared": [
+        {
+          "subject": "agentic-foundations",
+          "title": "Introduction to Agentic AI",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/agentic-ai/agentic-ai-foundation/agentic-ai/index.html",
+          "role": "Recommended shared preparation",
+          "requirement": "recommended"
+        }
+      ],
+      "foundation": [
+        {
+          "subject": "mathematical-structure-tactics",
+          "title": "Introduction to Mathematical Structure and Tactics",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/math-ai/math-ai-foundation/mathematical-structure-and-tactics/index.html"
+        },
+        {
+          "subject": "linear-algebra",
+          "title": "Introduction to Linear Algebra",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "linear-algebra-introductory",
+          "url": "courses/math-ai/math-ai-foundation/linear-algebra/index.html"
+        },
+        {
+          "subject": "modern-algebra",
+          "title": "Introduction to Modern Algebra",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/math-ai/math-ai-foundation/modern-algebra/index.html"
+        }
+      ],
+      "system": [],
+      "build_goal": "Choose a small matrix or a cyclic group. Ask an agent to propose a quantum algorithm that exploits its structure and identify what the algorithm must return.",
+      "evidence_gate": "Work out a small instance by hand and check the proposed method against it.",
+      "outcome": "A quantum algorithm sketch with a verified test case and explicit input assumptions.",
+      "course_count": 4,
+      "available": 1,
+      "planned": 3,
+      "status": "includes-planned-courses",
+      "connection": {
+        "thinking": "What assumptions make a mathematical claim true?",
+        "building": "Ask an agent for small examples, a proof sketch and a possible counterexample.",
+        "evidence": "Verify each inference before using it to design a quantum algorithm."
+      },
+      "choices": [
+        {
+          "id": "math-ai-quantum-linear-algebra",
+          "title": "Quantum Linear Algebra & Spectral Methods",
+          "url": "#degree-math-ai-quantum-linear-algebra",
+          "status": "includes-planned-courses",
+          "kind": "path"
+        },
+        {
+          "id": "math-ai-group-theory-representation",
+          "title": "Group Theory and Representation",
+          "url": "#degree-math-ai-group-theory-representation",
+          "status": "includes-planned-courses",
+          "kind": "path"
+        }
+      ],
+      "choice_kind": "path",
+      "choice_label": "Choose a specialization"
+    },
+    {
+      "id": "math-ai-quantum-linear-algebra",
+      "group": "math-ai",
+      "kind": "system",
+      "title": "Quantum Linear Algebra & Spectral Methods",
+      "subject": "quantum-linear-algebra",
+      "foundation_subjects": [
+        "mathematical-structure-tactics",
+        "linear-algebra"
+      ],
+      "shared": [
+        {
+          "subject": "agentic-foundations",
+          "title": "Introduction to Agentic AI",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/agentic-ai/agentic-ai-foundation/agentic-ai/index.html",
+          "role": "Recommended shared preparation",
+          "requirement": "recommended"
+        }
+      ],
+      "foundation": [
+        {
+          "subject": "mathematical-structure-tactics",
+          "title": "Introduction to Mathematical Structure and Tactics",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/math-ai/math-ai-foundation/mathematical-structure-and-tactics/index.html"
+        },
+        {
+          "subject": "linear-algebra",
+          "title": "Introduction to Linear Algebra",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "linear-algebra-introductory",
+          "url": "courses/math-ai/math-ai-foundation/linear-algebra/index.html"
+        }
+      ],
+      "system": [
+        {
+          "subject": "quantum-linear-algebra",
+          "title": "Quantum Linear Algebra & Spectral Methods · Introductory",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/math-ai/math-ai-system/quantum-linear-algebra-spectral-methods/introductory/index.html"
+        },
+        {
+          "subject": "quantum-linear-algebra",
+          "title": "Quantum Linear Algebra & Spectral Methods · Intermediate",
+          "level": "Intermediate",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/math-ai/math-ai-system/quantum-linear-algebra-spectral-methods/intermediate/index.html"
+        },
+        {
+          "subject": "quantum-linear-algebra",
+          "title": "Quantum Linear Algebra & Spectral Methods · Advanced",
+          "level": "Advanced",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/math-ai/math-ai-system/quantum-linear-algebra-spectral-methods/advanced/index.html"
+        }
+      ],
+      "build_goal": "Design a quantum algorithm for a linear system. Use a spectral decomposition to study conditioning, then approximate the inverse with a block encoding and quantum singular value transformation.",
+      "evidence_gate": "Compare the normalized output with a direct solve as the smallest singular value changes.",
+      "outcome": "A small linear-system example with an approximation error plot.",
+      "course_count": 6,
+      "available": 1,
+      "planned": 5,
+      "status": "includes-planned-courses",
+      "connection": {
+        "thinking": "What assumptions make a mathematical claim true?",
+        "building": "Ask an agent for small examples, a proof sketch and a possible counterexample.",
+        "evidence": "Verify each inference before using it to design a quantum algorithm."
+      },
+      "choices": []
+    },
+    {
+      "id": "math-ai-group-theory-representation",
+      "group": "math-ai",
+      "kind": "system",
+      "title": "Group Theory and Representation",
+      "subject": "group-theory-representation",
+      "foundation_subjects": [
+        "mathematical-structure-tactics",
+        "linear-algebra",
+        "modern-algebra"
+      ],
+      "shared": [
+        {
+          "subject": "agentic-foundations",
+          "title": "Introduction to Agentic AI",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/agentic-ai/agentic-ai-foundation/agentic-ai/index.html",
+          "role": "Recommended shared preparation",
+          "requirement": "recommended"
+        }
+      ],
+      "foundation": [
+        {
+          "subject": "mathematical-structure-tactics",
+          "title": "Introduction to Mathematical Structure and Tactics",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/math-ai/math-ai-foundation/mathematical-structure-and-tactics/index.html"
+        },
+        {
+          "subject": "linear-algebra",
+          "title": "Introduction to Linear Algebra",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "linear-algebra-introductory",
+          "url": "courses/math-ai/math-ai-foundation/linear-algebra/index.html"
+        },
+        {
+          "subject": "modern-algebra",
+          "title": "Introduction to Modern Algebra",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/math-ai/math-ai-foundation/modern-algebra/index.html"
+        }
+      ],
+      "system": [
+        {
+          "subject": "group-theory-representation",
+          "title": "Group Theory and Representation · Introductory",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/math-ai/math-ai-system/group-theory-and-representation/introductory/index.html"
+        },
+        {
+          "subject": "group-theory-representation",
+          "title": "Group Theory and Representation · Intermediate",
+          "level": "Intermediate",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/math-ai/math-ai-system/group-theory-and-representation/intermediate/index.html"
+        },
+        {
+          "subject": "group-theory-representation",
+          "title": "Group Theory and Representation · Advanced",
+          "level": "Advanced",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/math-ai/math-ai-system/group-theory-and-representation/advanced/index.html"
+        }
+      ],
+      "build_goal": "Use group representations and characters to design a quantum algorithm for period finding. Explore how Fourier sampling reveals symmetry in a cyclic group.",
+      "evidence_gate": "Predict the allowed frequencies by hand and check them against simulated samples.",
+      "outcome": "A worked period-finding circuit with its predicted and measured distributions.",
+      "course_count": 7,
+      "available": 1,
+      "planned": 6,
+      "status": "includes-planned-courses",
+      "connection": {
+        "thinking": "What assumptions make a mathematical claim true?",
+        "building": "Ask an agent for small examples, a proof sketch and a possible counterexample.",
+        "evidence": "Verify each inference before using it to design a quantum algorithm."
+      },
+      "choices": []
+    },
+    {
+      "id": "quantum-ai-foundation",
+      "group": "quantum-ai",
+      "kind": "foundation",
+      "title": "Quantum AI Foundation",
+      "subject": null,
+      "foundation_subjects": [
+        "quantum-algorithms",
+        "quantum-optimization",
+        "quantum-simulation",
+        "second-quantization",
+        "quantum-ml",
+        "error-correction",
+        "generative-quantum"
+      ],
+      "shared": [
+        {
+          "subject": "agentic-foundations",
+          "title": "Introduction to Agentic AI",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/agentic-ai/agentic-ai-foundation/agentic-ai/index.html",
+          "role": "Recommended shared preparation",
+          "requirement": "recommended"
+        }
+      ],
+      "foundation": [
+        {
+          "subject": "quantum-algorithms",
+          "title": "Introduction to Quantum Algorithms",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "quantum-algorithms-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-algorithms/index.html"
+        },
+        {
+          "subject": "quantum-optimization",
+          "title": "Introduction to Quantum Optimization",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "quantum-optimization-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-optimization/index.html"
+        },
+        {
+          "subject": "quantum-simulation",
+          "title": "Introduction to Quantum Simulation",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "quantum-simulation-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-simulation/index.html"
+        },
+        {
+          "subject": "second-quantization",
+          "title": "Introduction to Second Quantization",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "second-quantization-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/second-quantization/index.html"
+        },
+        {
+          "subject": "quantum-ml",
+          "title": "Introduction to Quantum Machine Learning",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "quantum-ml-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-machine-learning/index.html"
+        },
+        {
+          "subject": "error-correction",
+          "title": "Introduction to Quantum Error Correction",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "error-correction-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-error-correction/index.html"
+        },
+        {
+          "subject": "generative-quantum",
+          "title": "Introduction to Generative Quantum",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "generative-quantum-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/generative-quantum/index.html"
+        }
+      ],
+      "system": [],
+      "build_goal": "Explore quantum algorithms, optimization and simulation. Use second quantization to describe particles, then compare quantum machine learning, error correction and generative methods on small circuits.",
+      "evidence_gate": "Check exact probabilities before introducing sampling noise or errors.",
+      "outcome": "A circuit notebook with an exact reference and sampled results.",
+      "course_count": 8,
+      "available": 7,
+      "planned": 1,
+      "status": "includes-planned-courses",
+      "connection": {
+        "thinking": "Which state, operator and observable describe the question?",
+        "building": "Have an agent translate the model into a circuit and a classical reference calculation.",
+        "evidence": "Track approximation error, sampling uncertainty and circuit cost separately."
       },
       "choices": []
     },
     {
       "id": "agentic-quantum-experiments",
       "group": "quantum-ai",
-      "title": "Agentic Quantum Experiments",
       "kind": "mindverse",
-      "subject": null,
-      "shared": [
-        {
-          "subject": "agentic-foundations",
-          "title": "Introduction to Agentic AI",
-          "level": "Introductory",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/agentic-ai/agentic-ai-foundation/agentic-ai/index.html",
-          "role": "Recommended shared preparation",
-          "requirement": "recommended"
-        }
-      ],
-      "foundation": [
-        {
-          "subject": "quantum-algorithms",
-          "title": "Introduction to Quantum Algorithms",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "quantum-algorithms-introductory",
-          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-algorithms/index.html"
-        },
-        {
-          "subject": "quantum-simulation",
-          "title": "Introduction to Quantum Simulation",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "quantum-simulation-introductory",
-          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-simulation/index.html"
-        }
-      ],
-      "system": [],
-      "foundation_subjects": [],
-      "build_goal": "Develop a finite quantum experiment from a stated physical or computational question, using agents to support circuit construction, simulation and experiment documentation.",
-      "evidence_gate": "Record conventions and input access, an independent exact/classical reference, approximation and sampling error, resource costs and one negative or failure result.",
-      "outcome": "A proposed Mindverse nano degree assembled from existing and in-progress courses; it adds no new modules or lessons.",
-      "choice_label": "",
-      "choice_kind": null,
-      "choices": [],
-      "course_count": 3,
-      "available": 2,
-      "planned": 1,
-      "status": "includes-planned-courses",
-      "connection": {
-        "thinking": "Specify the state, operator, information access and measured quantity.",
-        "building": "Use agents to help construct finite circuits, simulators and comparison experiments.",
-        "evidence": "Compare with exact or classical controls; record approximation, shots, uncertainty and total cost."
-      }
-    },
-    {
-      "id": "quantum-ai-foundation",
-      "group": "quantum-ai",
-      "title": "Quantum AI Foundation",
-      "kind": "foundation",
+      "title": "Agentic Quantum Experiments",
       "subject": null,
       "foundation_subjects": [
         "quantum-algorithms",
-        "quantum-optimization",
         "quantum-simulation",
-        "second-quantization",
-        "quantum-ml",
-        "error-correction",
-        "generative-quantum"
+        "second-quantization"
       ],
       "shared": [
         {
@@ -972,14 +1068,6 @@
           "status": "available",
           "course_id": "quantum-algorithms-introductory",
           "url": "courses/quantum-ai/quantum-ai-foundation/quantum-algorithms/index.html"
-        },
-        {
-          "subject": "quantum-optimization",
-          "title": "Introduction to Quantum Optimization",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "quantum-optimization-introductory",
-          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-optimization/index.html"
         },
         {
           "subject": "quantum-simulation",
@@ -996,61 +1084,58 @@
           "status": "available",
           "course_id": "second-quantization-introductory",
           "url": "courses/quantum-ai/quantum-ai-foundation/second-quantization/index.html"
-        },
-        {
-          "subject": "quantum-ml",
-          "title": "Introduction to Quantum Machine Learning",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "quantum-ml-introductory",
-          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-machine-learning/index.html"
-        },
-        {
-          "subject": "error-correction",
-          "title": "Introduction to Quantum Error Correction",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "error-correction-introductory",
-          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-error-correction/index.html"
-        },
-        {
-          "subject": "generative-quantum",
-          "title": "Introduction to Generative Quantum",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "generative-quantum-introductory",
-          "url": "courses/quantum-ai/quantum-ai-foundation/generative-quantum/index.html"
         }
       ],
       "system": [],
-      "build_goal": "Build the subject understanding and modeling habits needed to direct agents within Quantum AI.",
-      "evidence_gate": "Compare with exact or classical controls; record approximation, shots, uncertainty and total cost.",
-      "outcome": "Proposed study outcome. Course development and the complete path remain in progress.",
-      "course_count": 8,
-      "available": 7,
+      "build_goal": "Choose a small system and specify an observable. Ask an agent to construct its Hamiltonian and simulate a short experiment.",
+      "evidence_gate": "Compare with exact diagonalization and vary the time step or number of shots.",
+      "outcome": "A reproducible comparison of the exact and simulated observable.",
+      "course_count": 4,
+      "available": 3,
       "planned": 1,
       "status": "includes-planned-courses",
       "connection": {
-        "thinking": "Specify the state, operator, information access and measured quantity.",
-        "building": "Use agents to help construct finite circuits, simulators and comparison experiments.",
-        "evidence": "Compare with exact or classical controls; record approximation, shots, uncertainty and total cost."
+        "thinking": "Which state, operator and observable describe the question?",
+        "building": "Have an agent translate the model into a circuit and a classical reference calculation.",
+        "evidence": "Track approximation error, sampling uncertainty and circuit cost separately."
       },
-      "choices": []
+      "choices": [
+        {
+          "id": "quantum-ai-quantum-chemistry",
+          "title": "Quantum Chemistry",
+          "url": "#degree-quantum-ai-quantum-chemistry",
+          "status": "includes-planned-courses",
+          "kind": "path"
+        },
+        {
+          "id": "quantum-ai-quantum-matter",
+          "title": "Quantum Matter",
+          "url": "#degree-quantum-ai-quantum-matter",
+          "status": "includes-planned-courses",
+          "kind": "path"
+        },
+        {
+          "id": "quantum-ai-quantum-fields",
+          "title": "Quantum Fields",
+          "url": "#degree-quantum-ai-quantum-fields",
+          "status": "includes-planned-courses",
+          "kind": "path"
+        }
+      ],
+      "choice_kind": "path",
+      "choice_label": "Choose a specialization"
     },
     {
       "id": "quantum-ai-quantum-chemistry",
       "group": "quantum-ai",
-      "title": "Quantum AI for Quantum Chemistry",
       "kind": "system",
+      "title": "Quantum Chemistry",
       "subject": "quantum-chemistry",
       "foundation_subjects": [
         "quantum-algorithms",
         "quantum-optimization",
         "quantum-simulation",
-        "second-quantization",
-        "quantum-ml",
-        "error-correction",
-        "generative-quantum"
+        "second-quantization"
       ],
       "shared": [
         {
@@ -1096,30 +1181,6 @@
           "status": "available",
           "course_id": "second-quantization-introductory",
           "url": "courses/quantum-ai/quantum-ai-foundation/second-quantization/index.html"
-        },
-        {
-          "subject": "quantum-ml",
-          "title": "Introduction to Quantum Machine Learning",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "quantum-ml-introductory",
-          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-machine-learning/index.html"
-        },
-        {
-          "subject": "error-correction",
-          "title": "Introduction to Quantum Error Correction",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "error-correction-introductory",
-          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-error-correction/index.html"
-        },
-        {
-          "subject": "generative-quantum",
-          "title": "Introduction to Generative Quantum",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "generative-quantum-introductory",
-          "url": "courses/quantum-ai/quantum-ai-foundation/generative-quantum/index.html"
         }
       ],
       "system": [
@@ -1148,34 +1209,31 @@
           "url": "courses/quantum-ai/quantum-ai-system/quantum-chemistry/advanced/index.html"
         }
       ],
-      "build_goal": "Develop a bounded Quantum Chemistry study from a clear question to a model and an independently checked result.",
-      "evidence_gate": "Compare with exact or classical controls; record approximation, shots, uncertainty and total cost.",
-      "outcome": "Proposed study outcome. Course development and the complete path remain in progress.",
-      "course_count": 11,
-      "available": 10,
+      "build_goal": "Build a molecular Hamiltonian in second quantization, choose an active space and estimate the energy of a small molecule with a variational circuit.",
+      "evidence_gate": "Compare energies at several bond lengths with a classical solution in the same basis.",
+      "outcome": "A molecular energy curve with separate estimates of model and solver error.",
+      "course_count": 8,
+      "available": 7,
       "planned": 1,
       "status": "includes-planned-courses",
       "connection": {
-        "thinking": "Specify the state, operator, information access and measured quantity.",
-        "building": "Use agents to help construct finite circuits, simulators and comparison experiments.",
-        "evidence": "Compare with exact or classical controls; record approximation, shots, uncertainty and total cost."
+        "thinking": "Which state, operator and observable describe the question?",
+        "building": "Have an agent translate the model into a circuit and a classical reference calculation.",
+        "evidence": "Track approximation error, sampling uncertainty and circuit cost separately."
       },
       "choices": []
     },
     {
       "id": "quantum-ai-quantum-matter",
       "group": "quantum-ai",
-      "title": "Quantum AI for Quantum Matter",
       "kind": "system",
+      "title": "Quantum Matter",
       "subject": "quantum-matter",
       "foundation_subjects": [
         "quantum-algorithms",
-        "quantum-optimization",
         "quantum-simulation",
         "second-quantization",
-        "quantum-ml",
-        "error-correction",
-        "generative-quantum"
+        "quantum-ml"
       ],
       "shared": [
         {
@@ -1197,14 +1255,6 @@
           "status": "available",
           "course_id": "quantum-algorithms-introductory",
           "url": "courses/quantum-ai/quantum-ai-foundation/quantum-algorithms/index.html"
-        },
-        {
-          "subject": "quantum-optimization",
-          "title": "Introduction to Quantum Optimization",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "quantum-optimization-introductory",
-          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-optimization/index.html"
         },
         {
           "subject": "quantum-simulation",
@@ -1229,22 +1279,6 @@
           "status": "available",
           "course_id": "quantum-ml-introductory",
           "url": "courses/quantum-ai/quantum-ai-foundation/quantum-machine-learning/index.html"
-        },
-        {
-          "subject": "error-correction",
-          "title": "Introduction to Quantum Error Correction",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "error-correction-introductory",
-          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-error-correction/index.html"
-        },
-        {
-          "subject": "generative-quantum",
-          "title": "Introduction to Generative Quantum",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "generative-quantum-introductory",
-          "url": "courses/quantum-ai/quantum-ai-foundation/generative-quantum/index.html"
         }
       ],
       "system": [
@@ -1273,34 +1307,30 @@
           "url": "courses/quantum-ai/quantum-ai-system/quantum-matter/advanced/index.html"
         }
       ],
-      "build_goal": "Develop a bounded Quantum Matter study from a clear question to a model and an independently checked result.",
-      "evidence_gate": "Compare with exact or classical controls; record approximation, shots, uncertainty and total cost.",
-      "outcome": "Proposed study outcome. Course development and the complete path remain in progress.",
-      "course_count": 11,
-      "available": 10,
+      "build_goal": "Represent an interacting lattice model in second quantization. Compare exact solutions, tensor networks and learned quantum states on small lattices.",
+      "evidence_gate": "Check energies and correlations as you change the lattice size and approximation accuracy.",
+      "outcome": "A finite-size study identifying which results persist on larger lattices.",
+      "course_count": 8,
+      "available": 7,
       "planned": 1,
       "status": "includes-planned-courses",
       "connection": {
-        "thinking": "Specify the state, operator, information access and measured quantity.",
-        "building": "Use agents to help construct finite circuits, simulators and comparison experiments.",
-        "evidence": "Compare with exact or classical controls; record approximation, shots, uncertainty and total cost."
+        "thinking": "Which state, operator and observable describe the question?",
+        "building": "Have an agent translate the model into a circuit and a classical reference calculation.",
+        "evidence": "Track approximation error, sampling uncertainty and circuit cost separately."
       },
       "choices": []
     },
     {
       "id": "quantum-ai-quantum-fields",
       "group": "quantum-ai",
-      "title": "Quantum AI for Quantum Fields",
       "kind": "system",
+      "title": "Quantum Fields",
       "subject": "quantum-fields",
       "foundation_subjects": [
         "quantum-algorithms",
-        "quantum-optimization",
         "quantum-simulation",
-        "second-quantization",
-        "quantum-ml",
-        "error-correction",
-        "generative-quantum"
+        "second-quantization"
       ],
       "shared": [
         {
@@ -1324,14 +1354,6 @@
           "url": "courses/quantum-ai/quantum-ai-foundation/quantum-algorithms/index.html"
         },
         {
-          "subject": "quantum-optimization",
-          "title": "Introduction to Quantum Optimization",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "quantum-optimization-introductory",
-          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-optimization/index.html"
-        },
-        {
           "subject": "quantum-simulation",
           "title": "Introduction to Quantum Simulation",
           "level": "Introductory",
@@ -1346,30 +1368,6 @@
           "status": "available",
           "course_id": "second-quantization-introductory",
           "url": "courses/quantum-ai/quantum-ai-foundation/second-quantization/index.html"
-        },
-        {
-          "subject": "quantum-ml",
-          "title": "Introduction to Quantum Machine Learning",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "quantum-ml-introductory",
-          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-machine-learning/index.html"
-        },
-        {
-          "subject": "error-correction",
-          "title": "Introduction to Quantum Error Correction",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "error-correction-introductory",
-          "url": "courses/quantum-ai/quantum-ai-foundation/quantum-error-correction/index.html"
-        },
-        {
-          "subject": "generative-quantum",
-          "title": "Introduction to Generative Quantum",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "generative-quantum-introductory",
-          "url": "courses/quantum-ai/quantum-ai-foundation/generative-quantum/index.html"
         }
       ],
       "system": [
@@ -1398,88 +1396,32 @@
           "url": "courses/quantum-ai/quantum-ai-system/quantum-fields/advanced/index.html"
         }
       ],
-      "build_goal": "Develop a bounded Quantum Fields study from a clear question to a model and an independently checked result.",
-      "evidence_gate": "Compare with exact or classical controls; record approximation, shots, uncertainty and total cost.",
-      "outcome": "Proposed study outcome. Course development and the complete path remain in progress.",
-      "course_count": 11,
-      "available": 7,
+      "build_goal": "Discretize a field on a small lattice, introduce gauge constraints and compare a quantum simulation with a finite classical calculation.",
+      "evidence_gate": "Test a gauge-invariant observable and measure how the result changes with the truncation.",
+      "outcome": "A lattice experiment with symmetry checks and explicit numerical limits.",
+      "course_count": 7,
+      "available": 3,
       "planned": 4,
       "status": "includes-planned-courses",
       "connection": {
-        "thinking": "Specify the state, operator, information access and measured quantity.",
-        "building": "Use agents to help construct finite circuits, simulators and comparison experiments.",
-        "evidence": "Compare with exact or classical controls; record approximation, shots, uncertainty and total cost."
+        "thinking": "Which state, operator and observable describe the question?",
+        "building": "Have an agent translate the model into a circuit and a classical reference calculation.",
+        "evidence": "Track approximation error, sampling uncertainty and circuit cost separately."
       },
       "choices": []
     },
     {
-      "id": "agentic-bio-neuro-analysis",
-      "group": "bio-neuro-ai",
-      "title": "Agentic Bio & Neuro Analysis",
-      "kind": "mindverse",
-      "subject": null,
-      "shared": [
-        {
-          "subject": "agentic-foundations",
-          "title": "Introduction to Agentic AI",
-          "level": "Introductory",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/agentic-ai/agentic-ai-foundation/agentic-ai/index.html",
-          "role": "Recommended shared preparation",
-          "requirement": "recommended"
-        }
-      ],
-      "foundation": [],
-      "system": [],
-      "foundation_subjects": [],
-      "build_goal": "Develop one molecular-data or neural-signal analysis workflow with a clear measurement contract, agent-supported implementation and human interpretation.",
-      "evidence_gate": "Retain the data dictionary, train-only transforms, independent donor/subject/session split, classical control and uncertainty. A computational result alone is not biological or clinical validation.",
-      "outcome": "A proposed Mindverse nano degree assembled from existing and in-progress courses; it adds no new modules or lessons.",
-      "choice_label": "Choose one measurement-focused introductory course",
-      "choice_kind": "course",
-      "choices": [
-        {
-          "subject": "omics",
-          "title": "Introduction to Multi-Omics Analysis",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "omics-introductory",
-          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-system/multi-omics-integration/introductory/index.html",
-          "kind": "course"
-        },
-        {
-          "subject": "bci",
-          "title": "Introduction to Brain Computer Interface",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "bci-introductory",
-          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-system/brain-computer-interface/introductory/index.html",
-          "kind": "course"
-        }
-      ],
-      "course_count": 1,
-      "available": 0,
-      "planned": 1,
-      "status": "includes-planned-courses",
-      "connection": {
-        "thinking": "Start with the molecular or neural measurement and a question the study can address.",
-        "building": "Use agents to help organize preprocessing, models and reproducible analysis workflows.",
-        "evidence": "Retain assay/signal controls, independent donors or sessions, leakage checks and interpretation limits."
-      }
-    },
-    {
-      "id": "bio-neuro-ai-foundation",
-      "group": "bio-neuro-ai",
-      "title": "Bio & Neuro AI Foundation",
+      "id": "finance-foundation",
+      "group": "finance",
       "kind": "foundation",
+      "title": "Econophysics AI Foundation",
       "subject": null,
       "foundation_subjects": [
-        "biophasor",
-        "neurophasor",
-        "biolean",
-        "neurolean",
-        "regulatory-networks"
+        "econometrics",
+        "options",
+        "portfolio",
+        "quantum-finance-foundations",
+        "large-quantitative-model"
       ],
       "shared": [
         {
@@ -1495,341 +1437,71 @@
       ],
       "foundation": [
         {
-          "subject": "biophasor",
-          "title": "Introduction to BioPhasor",
+          "subject": "econometrics",
+          "title": "Introduction to Econometrics",
           "level": "Introductory",
           "status": "planned",
           "course_id": null,
-          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/biophasor/index.html"
+          "url": "courses/econophysics-ai/econophysics-ai-foundation/econometrics/index.html"
         },
         {
-          "subject": "neurophasor",
-          "title": "Introduction to NeuroPhasor",
-          "level": "Introductory",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/neurophasor/index.html"
-        },
-        {
-          "subject": "biolean",
-          "title": "Introduction to BioLean",
+          "subject": "options",
+          "title": "Introduction to Derivative Pricing",
           "level": "Introductory",
           "status": "available",
-          "course_id": "biolean-introductory",
-          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/biolean/index.html"
+          "course_id": "options-introductory",
+          "url": "courses/econophysics-ai/econophysics-ai-foundation/derivative-pricing/index.html"
         },
         {
-          "subject": "neurolean",
-          "title": "Introduction to NeuroLean",
+          "subject": "portfolio",
+          "title": "Introduction to Portfolio Optimization",
           "level": "Introductory",
           "status": "available",
-          "course_id": "neurolean-introductory",
-          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/neurolean/index.html"
+          "course_id": "portfolio-introductory",
+          "url": "courses/econophysics-ai/econophysics-ai-foundation/portfolio-optimization/index.html"
         },
         {
-          "subject": "regulatory-networks",
-          "title": "Introduction to Regulatory Networks",
+          "subject": "quantum-finance-foundations",
+          "title": "Introduction to Quantum Finance",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "quantum-finance-foundations-introductory",
+          "url": "courses/econophysics-ai/econophysics-ai-foundation/quantum-finance/index.html"
+        },
+        {
+          "subject": "large-quantitative-model",
+          "title": "Introduction to Large Quantitative Model",
           "level": "Introductory",
           "status": "planned",
           "course_id": null,
-          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/regulatory-networks/index.html"
+          "url": "courses/econophysics-ai/econophysics-ai-foundation/large-quantitative-model/index.html"
         }
       ],
       "system": [],
-      "build_goal": "Build the subject understanding and modeling habits needed to direct agents within Bio & Neuro AI.",
-      "evidence_gate": "Retain assay/signal controls, independent donors or sessions, leakage checks and interpretation limits.",
-      "outcome": "Proposed study outcome. Course development and the complete path remain in progress.",
+      "build_goal": "Study returns, price a derivative and compare portfolio allocations. Explore quantum finance and how a Large Quantitative Model (LQM) combines market data with simulations.",
+      "evidence_gate": "Compare risk estimates on a later time period using the same data and constraints.",
+      "outcome": "A time-stamped research notebook with a baseline forecast and risk estimates.",
       "course_count": 6,
-      "available": 2,
-      "planned": 4,
+      "available": 3,
+      "planned": 3,
       "status": "includes-planned-courses",
       "connection": {
-        "thinking": "Start with the molecular or neural measurement and a question the study can address.",
-        "building": "Use agents to help organize preprocessing, models and reproducible analysis workflows.",
-        "evidence": "Retain assay/signal controls, independent donors or sessions, leakage checks and interpretation limits."
-      },
-      "choices": []
-    },
-    {
-      "id": "bio-neuro-ai-omics",
-      "group": "bio-neuro-ai",
-      "title": "Bio & Neuro AI for Multi-Omics Integration",
-      "kind": "system",
-      "subject": "omics",
-      "foundation_subjects": [
-        "biophasor",
-        "neurophasor",
-        "biolean",
-        "neurolean",
-        "regulatory-networks"
-      ],
-      "shared": [
-        {
-          "subject": "agentic-foundations",
-          "title": "Introduction to Agentic AI",
-          "level": "Introductory",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/agentic-ai/agentic-ai-foundation/agentic-ai/index.html",
-          "role": "Recommended shared preparation",
-          "requirement": "recommended"
-        }
-      ],
-      "foundation": [
-        {
-          "subject": "biophasor",
-          "title": "Introduction to BioPhasor",
-          "level": "Introductory",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/biophasor/index.html"
-        },
-        {
-          "subject": "neurophasor",
-          "title": "Introduction to NeuroPhasor",
-          "level": "Introductory",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/neurophasor/index.html"
-        },
-        {
-          "subject": "biolean",
-          "title": "Introduction to BioLean",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "biolean-introductory",
-          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/biolean/index.html"
-        },
-        {
-          "subject": "neurolean",
-          "title": "Introduction to NeuroLean",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "neurolean-introductory",
-          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/neurolean/index.html"
-        },
-        {
-          "subject": "regulatory-networks",
-          "title": "Introduction to Regulatory Networks",
-          "level": "Introductory",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/regulatory-networks/index.html"
-        }
-      ],
-      "system": [
-        {
-          "subject": "omics",
-          "title": "Introduction to Multi-Omics Analysis",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "omics-introductory",
-          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-system/multi-omics-integration/introductory/index.html"
-        },
-        {
-          "subject": "omics",
-          "title": "Statistical and Machine Learning Methods for Multi-Omics Integration",
-          "level": "Intermediate",
-          "status": "available",
-          "course_id": "omics-intermediate",
-          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-system/multi-omics-integration/intermediate/index.html"
-        },
-        {
-          "subject": "omics",
-          "title": "Advanced Multi-Omics Models and Perturbation Prediction",
-          "level": "Advanced",
-          "status": "available",
-          "course_id": "omics-advanced",
-          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-system/multi-omics-integration/advanced/index.html"
-        }
-      ],
-      "build_goal": "Develop a bounded Multi-Omics Integration study from a clear question to a model and an independently checked result.",
-      "evidence_gate": "Retain assay/signal controls, independent donors or sessions, leakage checks and interpretation limits.",
-      "outcome": "Proposed study outcome. Course development and the complete path remain in progress.",
-      "course_count": 9,
-      "available": 5,
-      "planned": 4,
-      "status": "includes-planned-courses",
-      "connection": {
-        "thinking": "Start with the molecular or neural measurement and a question the study can address.",
-        "building": "Use agents to help organize preprocessing, models and reproducible analysis workflows.",
-        "evidence": "Retain assay/signal controls, independent donors or sessions, leakage checks and interpretation limits."
-      },
-      "choices": []
-    },
-    {
-      "id": "bio-neuro-ai-bci",
-      "group": "bio-neuro-ai",
-      "title": "Bio & Neuro AI for Brain Computer Interface",
-      "kind": "system",
-      "subject": "bci",
-      "foundation_subjects": [
-        "biophasor",
-        "neurophasor",
-        "biolean",
-        "neurolean",
-        "regulatory-networks"
-      ],
-      "shared": [
-        {
-          "subject": "agentic-foundations",
-          "title": "Introduction to Agentic AI",
-          "level": "Introductory",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/agentic-ai/agentic-ai-foundation/agentic-ai/index.html",
-          "role": "Recommended shared preparation",
-          "requirement": "recommended"
-        }
-      ],
-      "foundation": [
-        {
-          "subject": "biophasor",
-          "title": "Introduction to BioPhasor",
-          "level": "Introductory",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/biophasor/index.html"
-        },
-        {
-          "subject": "neurophasor",
-          "title": "Introduction to NeuroPhasor",
-          "level": "Introductory",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/neurophasor/index.html"
-        },
-        {
-          "subject": "biolean",
-          "title": "Introduction to BioLean",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "biolean-introductory",
-          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/biolean/index.html"
-        },
-        {
-          "subject": "neurolean",
-          "title": "Introduction to NeuroLean",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "neurolean-introductory",
-          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/neurolean/index.html"
-        },
-        {
-          "subject": "regulatory-networks",
-          "title": "Introduction to Regulatory Networks",
-          "level": "Introductory",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/regulatory-networks/index.html"
-        }
-      ],
-      "system": [
-        {
-          "subject": "bci",
-          "title": "Introduction to Brain Computer Interface",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "bci-introductory",
-          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-system/brain-computer-interface/introductory/index.html"
-        },
-        {
-          "subject": "bci",
-          "title": "Signal Processing, Statistical Learning and BCI Transfer",
-          "level": "Intermediate",
-          "status": "available",
-          "course_id": "bci-intermediate",
-          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-system/brain-computer-interface/intermediate/index.html"
-        },
-        {
-          "subject": "bci",
-          "title": "Advanced Neural Decoding and Adaptive BCI Systems",
-          "level": "Advanced",
-          "status": "available",
-          "course_id": "bci-advanced",
-          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-system/brain-computer-interface/advanced/index.html"
-        }
-      ],
-      "build_goal": "Develop a bounded Brain Computer Interface study from a clear question to a model and an independently checked result.",
-      "evidence_gate": "Retain assay/signal controls, independent donors or sessions, leakage checks and interpretation limits.",
-      "outcome": "Proposed study outcome. Course development and the complete path remain in progress.",
-      "course_count": 9,
-      "available": 5,
-      "planned": 4,
-      "status": "includes-planned-courses",
-      "connection": {
-        "thinking": "Start with the molecular or neural measurement and a question the study can address.",
-        "building": "Use agents to help organize preprocessing, models and reproducible analysis workflows.",
-        "evidence": "Retain assay/signal controls, independent donors or sessions, leakage checks and interpretation limits."
+        "thinking": "What information was available when a simulated decision was made?",
+        "building": "Ask agents to replay market scenarios and record assumptions about risk and costs.",
+        "evidence": "Reserve later data for evaluation and compare with a simple baseline."
       },
       "choices": []
     },
     {
       "id": "agentic-quantitative-research",
       "group": "finance",
-      "title": "Agentic Quantitative Research",
       "kind": "mindverse",
-      "subject": null,
-      "shared": [
-        {
-          "subject": "agentic-foundations",
-          "title": "Introduction to Agentic AI",
-          "level": "Introductory",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/agentic-ai/agentic-ai-foundation/agentic-ai/index.html",
-          "role": "Recommended shared preparation",
-          "requirement": "recommended"
-        }
-      ],
-      "foundation": [
-        {
-          "subject": "portfolio",
-          "title": "Introduction to Portfolio Optimization",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "portfolio-introductory",
-          "url": "courses/econophysics-ai/econophysics-ai-foundation/portfolio-optimization/index.html"
-        }
-      ],
-      "system": [
-        {
-          "subject": "market",
-          "title": "Introduction to Market Surrogates",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "market-introductory",
-          "url": "courses/econophysics-ai/econophysics-ai-system/market-surrogates/introductory/index.html"
-        }
-      ],
-      "foundation_subjects": [],
-      "build_goal": "Develop a quantitative research workspace connecting a market question, allocation/risk assumptions, agent-supported experiments and an inspectable decision record.",
-      "evidence_gate": "Reconcile accounting, point-in-time information, chronological evaluation, costs and independent controls. Keep research findings separate from live trading or profitability claims.",
-      "outcome": "A proposed Mindverse nano degree assembled from existing and in-progress courses; it adds no new modules or lessons.",
-      "choice_label": "",
-      "choice_kind": null,
-      "choices": [],
-      "course_count": 3,
-      "available": 2,
-      "planned": 1,
-      "status": "includes-planned-courses",
-      "connection": {
-        "thinking": "Define the decision, accounting conventions, risk assumptions and available information.",
-        "building": "Use agents to support pricing, allocation, forecasts and bounded scenario experiments.",
-        "evidence": "Use chronological controls, realistic costs, uncertainty and independent baselines."
-      }
-    },
-    {
-      "id": "finance-foundation",
-      "group": "finance",
-      "title": "Econophysics AI Foundation",
-      "kind": "foundation",
+      "title": "Agentic Quantitative Research",
       "subject": null,
       "foundation_subjects": [
         "econometrics",
-        "options",
         "portfolio",
-        "quantum-finance-foundations"
+        "large-quantitative-model"
       ],
       "shared": [
         {
@@ -1853,14 +1525,6 @@
           "url": "courses/econophysics-ai/econophysics-ai-foundation/econometrics/index.html"
         },
         {
-          "subject": "options",
-          "title": "Introduction to Derivative Pricing",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "options-introductory",
-          "url": "courses/econophysics-ai/econophysics-ai-foundation/derivative-pricing/index.html"
-        },
-        {
           "subject": "portfolio",
           "title": "Introduction to Portfolio Optimization",
           "level": "Introductory",
@@ -1869,40 +1533,56 @@
           "url": "courses/econophysics-ai/econophysics-ai-foundation/portfolio-optimization/index.html"
         },
         {
-          "subject": "quantum-finance-foundations",
-          "title": "Introduction to Quantum Finance",
+          "subject": "large-quantitative-model",
+          "title": "Introduction to Large Quantitative Model",
           "level": "Introductory",
-          "status": "available",
-          "course_id": "quantum-finance-foundations-introductory",
-          "url": "courses/econophysics-ai/econophysics-ai-foundation/quantum-finance/index.html"
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/econophysics-ai/econophysics-ai-foundation/large-quantitative-model/index.html"
         }
       ],
       "system": [],
-      "build_goal": "Build the subject understanding and modeling habits needed to direct agents within Econophysics AI.",
-      "evidence_gate": "Use chronological controls, realistic costs, uncertainty and independent baselines.",
-      "outcome": "Proposed study outcome. Course development and the complete path remain in progress.",
-      "course_count": 5,
-      "available": 3,
-      "planned": 2,
+      "build_goal": "Choose a historical market event. Have agents reconstruct what was known at the time and test how a sector model or simulated trading strategy responds.",
+      "evidence_gate": "Check release dates, compare with an unchanged baseline and repeat the analysis after costs.",
+      "outcome": "A scenario report documenting assumptions, data timing and sensitivity to costs.",
+      "course_count": 4,
+      "available": 1,
+      "planned": 3,
       "status": "includes-planned-courses",
       "connection": {
-        "thinking": "Define the decision, accounting conventions, risk assumptions and available information.",
-        "building": "Use agents to support pricing, allocation, forecasts and bounded scenario experiments.",
-        "evidence": "Use chronological controls, realistic costs, uncertainty and independent baselines."
+        "thinking": "What information was available when a simulated decision was made?",
+        "building": "Ask agents to replay market scenarios and record assumptions about risk and costs.",
+        "evidence": "Reserve later data for evaluation and compare with a simple baseline."
       },
-      "choices": []
+      "choices": [
+        {
+          "id": "finance-market",
+          "title": "Whole Market Simulation",
+          "url": "#degree-finance-market",
+          "status": "includes-planned-courses",
+          "kind": "path"
+        },
+        {
+          "id": "finance-futures",
+          "title": "Agentic Trading",
+          "url": "#degree-finance-futures",
+          "status": "includes-planned-courses",
+          "kind": "path"
+        }
+      ],
+      "choice_kind": "path",
+      "choice_label": "Choose a specialization"
     },
     {
       "id": "finance-market",
       "group": "finance",
-      "title": "Econophysics AI for Market Surrogates",
       "kind": "system",
+      "title": "Whole Market Simulation",
       "subject": "market",
       "foundation_subjects": [
         "econometrics",
-        "options",
         "portfolio",
-        "quantum-finance-foundations"
+        "large-quantitative-model"
       ],
       "shared": [
         {
@@ -1926,14 +1606,6 @@
           "url": "courses/econophysics-ai/econophysics-ai-foundation/econometrics/index.html"
         },
         {
-          "subject": "options",
-          "title": "Introduction to Derivative Pricing",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "options-introductory",
-          "url": "courses/econophysics-ai/econophysics-ai-foundation/derivative-pricing/index.html"
-        },
-        {
           "subject": "portfolio",
           "title": "Introduction to Portfolio Optimization",
           "level": "Introductory",
@@ -1942,18 +1614,18 @@
           "url": "courses/econophysics-ai/econophysics-ai-foundation/portfolio-optimization/index.html"
         },
         {
-          "subject": "quantum-finance-foundations",
-          "title": "Introduction to Quantum Finance",
+          "subject": "large-quantitative-model",
+          "title": "Introduction to Large Quantitative Model",
           "level": "Introductory",
-          "status": "available",
-          "course_id": "quantum-finance-foundations-introductory",
-          "url": "courses/econophysics-ai/econophysics-ai-foundation/quantum-finance/index.html"
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/econophysics-ai/econophysics-ai-foundation/large-quantitative-model/index.html"
         }
       ],
       "system": [
         {
           "subject": "market",
-          "title": "Introduction to Market Surrogates",
+          "title": "Introduction to Whole Market Simulation",
           "level": "Introductory",
           "status": "available",
           "course_id": "market-introductory",
@@ -1976,31 +1648,31 @@
           "url": "courses/econophysics-ai/econophysics-ai-system/market-surrogates/advanced/index.html"
         }
       ],
-      "build_goal": "Develop a bounded Market Surrogates study from a clear question to a model and an independently checked result.",
-      "evidence_gate": "Use chronological controls, realistic costs, uncertainty and independent baselines.",
-      "outcome": "Proposed study outcome. Course development and the complete path remain in progress.",
-      "course_count": 8,
-      "available": 6,
-      "planned": 2,
+      "build_goal": "Model a sector and its links to the wider market. Simulate how agents respond to a macroeconomic release or policy change and compare alternative scenarios.",
+      "evidence_gate": "Replay a held-out event and compare sector movements with a model that omits agent interactions.",
+      "outcome": "A scenario comparison showing how assumptions about agent behavior affect the results.",
+      "course_count": 7,
+      "available": 4,
+      "planned": 3,
       "status": "includes-planned-courses",
       "connection": {
-        "thinking": "Define the decision, accounting conventions, risk assumptions and available information.",
-        "building": "Use agents to support pricing, allocation, forecasts and bounded scenario experiments.",
-        "evidence": "Use chronological controls, realistic costs, uncertainty and independent baselines."
+        "thinking": "What information was available when a simulated decision was made?",
+        "building": "Ask agents to replay market scenarios and record assumptions about risk and costs.",
+        "evidence": "Reserve later data for evaluation and compare with a simple baseline."
       },
       "choices": []
     },
     {
       "id": "finance-futures",
       "group": "finance",
-      "title": "Econophysics AI for Futures & Systematic Trading",
       "kind": "system",
+      "title": "Agentic Trading",
       "subject": "futures",
       "foundation_subjects": [
         "econometrics",
         "options",
         "portfolio",
-        "quantum-finance-foundations"
+        "large-quantitative-model"
       ],
       "shared": [
         {
@@ -2040,18 +1712,18 @@
           "url": "courses/econophysics-ai/econophysics-ai-foundation/portfolio-optimization/index.html"
         },
         {
-          "subject": "quantum-finance-foundations",
-          "title": "Introduction to Quantum Finance",
+          "subject": "large-quantitative-model",
+          "title": "Introduction to Large Quantitative Model",
           "level": "Introductory",
-          "status": "available",
-          "course_id": "quantum-finance-foundations-introductory",
-          "url": "courses/econophysics-ai/econophysics-ai-foundation/quantum-finance/index.html"
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/econophysics-ai/econophysics-ai-foundation/large-quantitative-model/index.html"
         }
       ],
       "system": [
         {
           "subject": "futures",
-          "title": "Introduction to Futures and Systematic Trading",
+          "title": "Introduction to Agentic Trading",
           "level": "Introductory",
           "status": "available",
           "course_id": "futures-introductory",
@@ -2074,19 +1746,587 @@
           "url": "courses/econophysics-ai/econophysics-ai-system/futures-systematic-trading/advanced/index.html"
         }
       ],
-      "build_goal": "Develop a bounded Futures & Systematic Trading study from a clear question to a model and an independently checked result.",
-      "evidence_gate": "Use chronological controls, realistic costs, uncertainty and independent baselines.",
-      "outcome": "Proposed study outcome. Course development and the complete path remain in progress.",
+      "build_goal": "Build a multi-agent backtest for futures. Compare reinforcement learning and swarm intelligence with a fixed trading rule across changing market conditions.",
+      "evidence_gate": "Evaluate on later periods with contract rolls, transaction costs, slippage and drawdowns included.",
+      "outcome": "A backtest report showing how costs and changing conditions affect simulated results.",
       "course_count": 8,
-      "available": 6,
-      "planned": 2,
+      "available": 5,
+      "planned": 3,
       "status": "includes-planned-courses",
       "connection": {
-        "thinking": "Define the decision, accounting conventions, risk assumptions and available information.",
-        "building": "Use agents to support pricing, allocation, forecasts and bounded scenario experiments.",
-        "evidence": "Use chronological controls, realistic costs, uncertainty and independent baselines."
+        "thinking": "What information was available when a simulated decision was made?",
+        "building": "Ask agents to replay market scenarios and record assumptions about risk and costs.",
+        "evidence": "Reserve later data for evaluation and compare with a simple baseline."
       },
       "choices": []
+    },
+    {
+      "id": "bio-neuro-ai-foundation",
+      "group": "bio-neuro-ai",
+      "kind": "foundation",
+      "title": "Bio & Neuro AI Foundation",
+      "subject": null,
+      "foundation_subjects": [
+        "biophasor",
+        "neurophasor",
+        "biolean",
+        "neurolean",
+        "regulatory-networks",
+        "neurophysics-and-connectome"
+      ],
+      "shared": [
+        {
+          "subject": "agentic-foundations",
+          "title": "Introduction to Agentic AI",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/agentic-ai/agentic-ai-foundation/agentic-ai/index.html",
+          "role": "Recommended shared preparation",
+          "requirement": "recommended"
+        }
+      ],
+      "foundation": [
+        {
+          "subject": "biophasor",
+          "title": "Introduction to BioPhasor",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/biophasor/index.html"
+        },
+        {
+          "subject": "neurophasor",
+          "title": "Introduction to NeuroPhasor",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/neurophasor/index.html"
+        },
+        {
+          "subject": "biolean",
+          "title": "Introduction to BioLean",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "biolean-introductory",
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/biolean/index.html"
+        },
+        {
+          "subject": "neurolean",
+          "title": "Introduction to NeuroLean",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "neurolean-introductory",
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/neurolean/index.html"
+        },
+        {
+          "subject": "regulatory-networks",
+          "title": "Introduction to Regulatory Networks and Pathways",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/regulatory-networks/index.html"
+        },
+        {
+          "subject": "neurophysics-and-connectome",
+          "title": "Introduction to Neurophysics and Connectome",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/neurophysics-and-connectome/index.html"
+        }
+      ],
+      "system": [],
+      "build_goal": "Use BioPhasor and NeuroPhasor to compare rhythms, then BioLean and NeuroLean to check precise claims. Connect molecular signals to regulatory pathways and neural activity to the connectome.",
+      "evidence_gate": "Test a known timing shift and identify the assumptions behind a formal check.",
+      "outcome": "An annotated timing plot and a statement of what the check establishes.",
+      "course_count": 7,
+      "available": 2,
+      "planned": 5,
+      "status": "includes-planned-courses",
+      "connection": {
+        "thinking": "Which molecular measurement or neural signal can answer your question?",
+        "building": "Ask an agent to document processing steps and build a simple comparison model.",
+        "evidence": "Test on independent donors or recording sessions and report uncertainty."
+      },
+      "choices": []
+    },
+    {
+      "id": "agentic-bio-neuro-analysis",
+      "group": "bio-neuro-ai",
+      "kind": "mindverse",
+      "title": "Agentic Bio & Neuro Analysis",
+      "subject": null,
+      "foundation_subjects": [
+        "biophasor",
+        "neurophasor"
+      ],
+      "shared": [
+        {
+          "subject": "agentic-foundations",
+          "title": "Introduction to Agentic AI",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/agentic-ai/agentic-ai-foundation/agentic-ai/index.html",
+          "role": "Recommended shared preparation",
+          "requirement": "recommended"
+        }
+      ],
+      "foundation": [
+        {
+          "subject": "biophasor",
+          "title": "Introduction to BioPhasor",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/biophasor/index.html"
+        },
+        {
+          "subject": "neurophasor",
+          "title": "Introduction to NeuroPhasor",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/neurophasor/index.html"
+        }
+      ],
+      "system": [],
+      "build_goal": "Compare the timing of a molecular rhythm and a neural signal. Ask an agent to estimate a phase shift in each dataset, then choose one signal for a deeper study.",
+      "evidence_gate": "Introduce a known delay into each signal and check whether the estimates recover it.",
+      "outcome": "Two phase plots with the estimated delays and their uncertainty.",
+      "course_count": 3,
+      "available": 0,
+      "planned": 3,
+      "status": "includes-planned-courses",
+      "connection": {
+        "thinking": "Which molecular measurement or neural signal can answer your question?",
+        "building": "Ask an agent to document processing steps and build a simple comparison model.",
+        "evidence": "Test on independent donors or recording sessions and report uncertainty."
+      },
+      "choices": [
+        {
+          "id": "bio-neuro-ai-omics",
+          "title": "Large Omics Model",
+          "url": "#degree-bio-neuro-ai-omics",
+          "status": "includes-planned-courses",
+          "kind": "path"
+        },
+        {
+          "id": "bio-neuro-ai-bci",
+          "title": "Large Brain Model",
+          "url": "#degree-bio-neuro-ai-bci",
+          "status": "includes-planned-courses",
+          "kind": "path"
+        }
+      ],
+      "choice_kind": "path",
+      "choice_label": "Choose a specialization"
+    },
+    {
+      "id": "bio-neuro-ai-omics",
+      "group": "bio-neuro-ai",
+      "kind": "system",
+      "title": "Large Omics Model",
+      "subject": "omics",
+      "foundation_subjects": [
+        "biophasor",
+        "biolean",
+        "regulatory-networks"
+      ],
+      "shared": [
+        {
+          "subject": "agentic-foundations",
+          "title": "Introduction to Agentic AI",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/agentic-ai/agentic-ai-foundation/agentic-ai/index.html",
+          "role": "Recommended shared preparation",
+          "requirement": "recommended"
+        }
+      ],
+      "foundation": [
+        {
+          "subject": "biophasor",
+          "title": "Introduction to BioPhasor",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/biophasor/index.html"
+        },
+        {
+          "subject": "biolean",
+          "title": "Introduction to BioLean",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "biolean-introductory",
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/biolean/index.html"
+        },
+        {
+          "subject": "regulatory-networks",
+          "title": "Introduction to Regulatory Networks and Pathways",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/regulatory-networks/index.html"
+        }
+      ],
+      "system": [
+        {
+          "subject": "omics",
+          "title": "Introduction to the Large Omics Model",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "omics-introductory",
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-system/multi-omics-integration/introductory/index.html"
+        },
+        {
+          "subject": "omics",
+          "title": "Statistical and Machine Learning Methods for Integrating Multi-Omics Data",
+          "level": "Intermediate",
+          "status": "available",
+          "course_id": "omics-intermediate",
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-system/multi-omics-integration/intermediate/index.html"
+        },
+        {
+          "subject": "omics",
+          "title": "Advanced Multi-Omics Models and Perturbation Prediction",
+          "level": "Advanced",
+          "status": "available",
+          "course_id": "omics-advanced",
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-system/multi-omics-integration/advanced/index.html"
+        }
+      ],
+      "build_goal": "Explore how CellGemma and AlphaGenome Atlas predictions could inform a Large Omics Model. Use BioLean to check model properties and BioPhasor to compare rhythms across datasets.",
+      "evidence_gate": "Compare the integrated model with a single data source on held-out donors.",
+      "outcome": "A multi-omics comparison showing where additional data improve the predictions.",
+      "course_count": 7,
+      "available": 4,
+      "planned": 3,
+      "status": "includes-planned-courses",
+      "connection": {
+        "thinking": "Which molecular measurement or neural signal can answer your question?",
+        "building": "Ask an agent to document processing steps and build a simple comparison model.",
+        "evidence": "Test on independent donors or recording sessions and report uncertainty."
+      },
+      "choices": []
+    },
+    {
+      "id": "bio-neuro-ai-bci",
+      "group": "bio-neuro-ai",
+      "kind": "system",
+      "title": "Large Brain Model",
+      "subject": "bci",
+      "foundation_subjects": [
+        "neurophasor",
+        "neurolean",
+        "neurophysics-and-connectome"
+      ],
+      "shared": [
+        {
+          "subject": "agentic-foundations",
+          "title": "Introduction to Agentic AI",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/agentic-ai/agentic-ai-foundation/agentic-ai/index.html",
+          "role": "Recommended shared preparation",
+          "requirement": "recommended"
+        }
+      ],
+      "foundation": [
+        {
+          "subject": "neurophasor",
+          "title": "Introduction to NeuroPhasor",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/neurophasor/index.html"
+        },
+        {
+          "subject": "neurolean",
+          "title": "Introduction to NeuroLean",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "neurolean-introductory",
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/neurolean/index.html"
+        },
+        {
+          "subject": "neurophysics-and-connectome",
+          "title": "Introduction to Neurophysics and Connectome",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/neurophysics-and-connectome/index.html"
+        }
+      ],
+      "system": [
+        {
+          "subject": "bci",
+          "title": "Introduction to the Large Brain Model",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "bci-introductory",
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-system/brain-computer-interface/introductory/index.html"
+        },
+        {
+          "subject": "bci",
+          "title": "Signal Processing, Statistical Learning and BCI Transfer",
+          "level": "Intermediate",
+          "status": "available",
+          "course_id": "bci-intermediate",
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-system/brain-computer-interface/intermediate/index.html"
+        },
+        {
+          "subject": "bci",
+          "title": "Advanced Neural Decoding and Adaptive BCI Systems",
+          "level": "Advanced",
+          "status": "available",
+          "course_id": "bci-advanced",
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-system/brain-computer-interface/advanced/index.html"
+        }
+      ],
+      "build_goal": "Explore how the Universal Brain Model, NeuroLean and NeuroPhasor can connect neural timing and brain connectivity to decoding in a brain–computer interface (BCI).",
+      "evidence_gate": "Compare the decoder with a simple signal baseline on unseen recording sessions.",
+      "outcome": "A decoding study that distinguishes session-specific patterns from transferable signals.",
+      "course_count": 7,
+      "available": 4,
+      "planned": 3,
+      "status": "includes-planned-courses",
+      "connection": {
+        "thinking": "Which molecular measurement or neural signal can answer your question?",
+        "building": "Ask an agent to document processing steps and build a simple comparison model.",
+        "evidence": "Test on independent donors or recording sessions and report uncertainty."
+      },
+      "choices": []
+    },
+    {
+      "id": "agentic-ai-foundation",
+      "group": "agentic-ai",
+      "kind": "foundation",
+      "title": "Agentic AI Foundation",
+      "subject": null,
+      "foundation_subjects": [
+        "agentic-transformers",
+        "agentic-llm",
+        "agentic-foundations"
+      ],
+      "shared": [],
+      "foundation": [
+        {
+          "subject": "agentic-transformers",
+          "title": "Introduction to Transformers",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/agentic-ai/agentic-ai-foundation/transformers/index.html"
+        },
+        {
+          "subject": "agentic-llm",
+          "title": "Introduction to LLMs",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/agentic-ai/agentic-ai-foundation/llm/index.html"
+        },
+        {
+          "subject": "agentic-foundations",
+          "title": "Introduction to Agentic AI",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/agentic-ai/agentic-ai-foundation/agentic-ai/index.html"
+        }
+      ],
+      "system": [],
+      "build_goal": "Follow a prompt from transformer attention to a large language model (LLM), then build an agent that selects a tool, checks its output and asks for review when needed.",
+      "evidence_gate": "Test the same task with a valid input, a missing source and an unexpected tool response.",
+      "outcome": "A small agent workflow with explicit stopping rules and a review log.",
+      "course_count": 3,
+      "available": 0,
+      "planned": 3,
+      "status": "includes-planned-courses",
+      "connection": {
+        "thinking": "Which decisions need your judgment and which tasks can an agent perform?",
+        "building": "Connect a language model to a tool, define its inputs and record each action.",
+        "evidence": "Inspect sources, replay a successful run and test how the agent handles failure."
+      },
+      "choices": []
+    },
+    {
+      "id": "personal-mindverse-foundations",
+      "group": "agentic-ai",
+      "kind": "mindverse",
+      "title": "Personal Mindverse Foundations",
+      "subject": null,
+      "foundation_subjects": [
+        "agentic-transformers",
+        "agentic-llm",
+        "agentic-foundations"
+      ],
+      "shared": [],
+      "foundation": [
+        {
+          "subject": "agentic-transformers",
+          "title": "Introduction to Transformers",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/agentic-ai/agentic-ai-foundation/transformers/index.html"
+        },
+        {
+          "subject": "agentic-llm",
+          "title": "Introduction to LLMs",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/agentic-ai/agentic-ai-foundation/llm/index.html"
+        },
+        {
+          "subject": "agentic-foundations",
+          "title": "Introduction to Agentic AI",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/agentic-ai/agentic-ai-foundation/agentic-ai/index.html"
+        }
+      ],
+      "system": [],
+      "build_goal": "Choose a scientific question and design your first Mindverse workflow. Assign an agent one task, select a tool and define the evidence you need before accepting its work.",
+      "evidence_gate": "Trace one answer to its source and reproduce the result without the agent’s help.",
+      "outcome": "A reusable research plan that you can take into a subject Foundation path.",
+      "course_count": 3,
+      "available": 0,
+      "planned": 3,
+      "status": "includes-planned-courses",
+      "connection": {
+        "thinking": "Which decisions need your judgment and which tasks can an agent perform?",
+        "building": "Connect a language model to a tool, define its inputs and record each action.",
+        "evidence": "Inspect sources, replay a successful run and test how the agent handles failure."
+      },
+      "choices": [
+        {
+          "id": "physics-ai-foundation",
+          "title": "Physics AI Foundation",
+          "url": "#degree-physics-ai-foundation",
+          "status": "includes-planned-courses",
+          "kind": "path"
+        },
+        {
+          "id": "math-ai-foundation",
+          "title": "Math AI Foundation",
+          "url": "#degree-math-ai-foundation",
+          "status": "includes-planned-courses",
+          "kind": "path"
+        },
+        {
+          "id": "quantum-ai-foundation",
+          "title": "Quantum AI Foundation",
+          "url": "#degree-quantum-ai-foundation",
+          "status": "includes-planned-courses",
+          "kind": "path"
+        },
+        {
+          "id": "finance-foundation",
+          "title": "Econophysics AI Foundation",
+          "url": "#degree-finance-foundation",
+          "status": "includes-planned-courses",
+          "kind": "path"
+        },
+        {
+          "id": "bio-neuro-ai-foundation",
+          "title": "Bio & Neuro AI Foundation",
+          "url": "#degree-bio-neuro-ai-foundation",
+          "status": "includes-planned-courses",
+          "kind": "path"
+        }
+      ],
+      "choice_kind": "path",
+      "choice_label": "Continue with a subject Foundation"
+    },
+    {
+      "id": "agentic-ai-agentome-system",
+      "group": "agentic-ai",
+      "kind": "system",
+      "title": "Agentome System",
+      "subject": "agentome-system",
+      "foundation_subjects": [
+        "agentic-transformers",
+        "agentic-llm",
+        "agentic-foundations"
+      ],
+      "shared": [],
+      "foundation": [
+        {
+          "subject": "agentic-transformers",
+          "title": "Introduction to Transformers",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/agentic-ai/agentic-ai-foundation/transformers/index.html"
+        },
+        {
+          "subject": "agentic-llm",
+          "title": "Introduction to LLMs",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/agentic-ai/agentic-ai-foundation/llm/index.html"
+        },
+        {
+          "subject": "agentic-foundations",
+          "title": "Introduction to Agentic AI",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/agentic-ai/agentic-ai-foundation/agentic-ai/index.html"
+        }
+      ],
+      "system": [
+        {
+          "subject": "agentome-system",
+          "title": "Agentome System · Advanced",
+          "level": "Advanced",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/agentic-ai/agentic-ai-system/agentome-system/advanced/index.html"
+        }
+      ],
+      "build_goal": "Design an agentic research stack with an SDK and reusable pipelines. Connect specialized agents to a Large Physics Model (LPM) or Large Quantitative Model (LQM) and record each model call.",
+      "evidence_gate": "Replay a run from its inputs, verify the output against a reference and test how the pipeline handles a failed call.",
+      "outcome": "An Agentome System prototype with documented interfaces and a reproducible test run.",
+      "course_count": 4,
+      "available": 0,
+      "planned": 4,
+      "status": "includes-planned-courses",
+      "connection": {
+        "thinking": "Which decisions need your judgment and which tasks can an agent perform?",
+        "building": "Connect a language model to a tool, define its inputs and record each action.",
+        "evidence": "Inspect sources, replay a successful run and test how the agent handles failure."
+      },
+      "choices": [
+        {
+          "subject": "large-physics-model",
+          "title": "Introduction to Large Physics Model",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/physics-ai/physics-ai-foundation/large-physics-model/index.html",
+          "kind": "course"
+        },
+        {
+          "subject": "large-quantitative-model",
+          "title": "Introduction to Large Quantitative Model",
+          "level": "Introductory",
+          "status": "planned",
+          "course_id": null,
+          "url": "courses/econophysics-ai/econophysics-ai-foundation/large-quantitative-model/index.html",
+          "kind": "course"
+        }
+      ],
+      "choice_kind": "course",
+      "choice_label": "Explore a domain model"
     }
   ]
 }

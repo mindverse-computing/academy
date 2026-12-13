@@ -11,23 +11,18 @@ Introductory to this subject, with the stated background; advanced topics are co
 
 MODULE 1: Molecular quantum models
 Introduce the approximations defining a finite electronic-structure problem.
-Course lessons are in progress.
 
 MODULE 2: Mean-field electronic structure
 Outline the first classical reference for molecular calculations.
-Course lessons are in progress.
 
 MODULE 3: Correlation and finite references
 Introduce correlated descriptions and independent benchmarks.
-Course lessons are in progress.
 
 MODULE 4: Fermions and quantum encodings
 Outline conversion from electronic operators to qubit representations.
-Course lessons are in progress.
 
 MODULE 5: Variational quantum chemistry
 Introduce small quantum-circuit calculations with independent checks.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Self-consistent field methods and electronic-structure user guide

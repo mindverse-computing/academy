@@ -11,23 +11,18 @@ Research-method level: compare specialized formulations and their limitations; t
 
 MODULE 1: Research questions and difficult regimes
 Define an observable-centered investigation of many-body physics.
-Course lessons are in progress.
 
 MODULE 2: Symmetry, topology and scaling
 Outline constraints and extrapolations requiring careful interpretation.
-Course lessons are in progress.
 
 MODULE 3: Advanced learned states and transfer
 Study representations that generalize beyond one finite calculation.
-Course lessons are in progress.
 
 MODULE 4: Driven, open and materials systems
 Distinguish advanced physical roles within computational matter research.
-Course lessons are in progress.
 
 MODULE 5: Scientific comparison and reproducibility
 Plan a defensible advanced numerical study.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Solid State Physics

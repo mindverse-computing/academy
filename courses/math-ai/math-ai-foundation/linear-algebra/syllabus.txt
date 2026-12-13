@@ -11,23 +11,18 @@ Work with finite-dimensional real vector spaces. Connect concrete matrix calcula
 
 MODULE 1: Vectors, span and coordinates
 Build a plane from two directions and find out what changes when the directions coincide.
-Course lessons are in progress.
 
 MODULE 2: Solving linear systems
 Classify a system by its pivots and check the answer in the original equations.
-Course lessons are in progress.
 
 MODULE 3: Linear maps, kernels and ranges
 Use a projection to see which information survives a transformation and which information disappears.
-Course lessons are in progress.
 
 MODULE 4: Orthogonality and least squares
 Fit an inconsistent system by projecting the target onto the column space.
-Course lessons are in progress.
 
 MODULE 5: Eigenvectors and repeated transformations
 Use directions preserved by a matrix to understand repeated updates.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Linear Algebra (18.06)

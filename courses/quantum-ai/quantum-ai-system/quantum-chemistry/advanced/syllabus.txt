@@ -11,23 +11,18 @@ Research-method level: compare specialized formulations and their limitations; t
 
 MODULE 1: Scientific scope and reference hierarchy
 Define a research question with compatible molecular observables and references.
-Course lessons are in progress.
 
 MODULE 2: Neural electronic states
 Outline learned wavefunction representations and variational estimation.
-Course lessons are in progress.
 
 MODULE 3: Surrogates and generative proposals
 Distinguish learned molecular tools with different scientific roles.
-Course lessons are in progress.
 
 MODULE 4: Phase estimation and fault-tolerant chemistry
 Outline algorithmic requirements beyond small variational molecular calculations.
-Course lessons are in progress.
 
 MODULE 5: Research evaluation and reproducibility
 Plan an independently interpretable advanced molecular study.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Self-consistent field methods and electronic-structure user guide

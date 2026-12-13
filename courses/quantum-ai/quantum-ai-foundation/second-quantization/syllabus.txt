@@ -11,23 +11,18 @@ Start with a few orbitals and check the algebra by hand. Finish by constructing 
 
 MODULE 1: From particles to occupation numbers
 Describe a many-particle state by counting particles in each mode.
-Course lessons are in progress.
 
 MODULE 2: Creation and annihilation
 Use ladder operators to add, remove and count particles.
-Course lessons are in progress.
 
 MODULE 3: Fermionic signs and operator order
 Track how exchanging fermionic operators changes a matrix element.
-Course lessons are in progress.
 
 MODULE 4: Molecular Hamiltonians
 Connect molecular integrals to changes in the occupation of spin orbitals.
-Course lessons are in progress.
 
 MODULE 5: From molecular orbitals to quantum matter
 Use the same operator rules to construct and test a two-site Hubbard model.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Second Quantization

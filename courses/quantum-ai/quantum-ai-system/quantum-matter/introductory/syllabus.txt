@@ -11,23 +11,18 @@ Introductory to this subject, with the stated background; advanced topics are co
 
 MODULE 1: Finite many-body descriptions
 Introduce states, operators and physical conventions for model systems.
-Course lessons are in progress.
 
 MODULE 2: Spin models and symmetries
 Outline accessible examples of interacting quantum matter.
-Course lessons are in progress.
 
 MODULE 3: Correlations and entanglement
 Introduce observables revealing many-body structure.
-Course lessons are in progress.
 
 MODULE 4: Fermions and lattice particles
 Introduce occupation-based models and exchange statistics.
-Course lessons are in progress.
 
 MODULE 5: Band topology and interpretation
 Introduce a finite lattice example of topological reasoning.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Solid State Physics

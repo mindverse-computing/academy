@@ -11,23 +11,18 @@ Research-method level: compare specialized formulations and their limitations; t
 
 MODULE 1: Decision processes and classical policy references
 Formulate trading or execution decisions before introducing reinforcement-learning algorithms.
-Course lessons are in progress.
 
 MODULE 2: Policy learning and offline limits
 Outline methodological choices in sequential optimization.
-Course lessons are in progress.
 
 MODULE 3: Execution and financial constraints
 Connect policy outputs to realistic trading assumptions.
-Course lessons are in progress.
 
 MODULE 4: Multi-contract risk and adaptation
 Outline coherent modeling across instruments and changing conditions.
-Course lessons are in progress.
 
 MODULE 5: Independent evaluation and interpretation
 Plan reproducible advanced policy research.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Introduction to Futures

@@ -156,7 +156,7 @@
     submit.disabled = !ready;
     if (!ready)
       status.textContent =
-        'The inquiry service is unavailable. You can still explore all syllabi and the sample lesson.';
+        'The inquiry service is unavailable. You can still browse course overviews and available outlines.';
     let pending = false,
       preserved = '';
     form.addEventListener('input', () => {

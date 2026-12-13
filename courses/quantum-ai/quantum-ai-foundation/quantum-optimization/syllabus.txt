@@ -11,43 +11,33 @@ An introductory modelling-to-solver sequence. Small enumerated problems support 
 
 MODULE 1: Decision problems, solution quality and classical references
 Start from an original decision problem and define exactly what a useful answer must satisfy. Establish feasible sets, objective conventions and small exact references before introducing a quantum solver. Use weighted cuts and resource allocation as recurring examples.
-Course lessons are in progress.
 
 MODULE 2: Binary quadratic models and QUBO formulations
 Construct quadratic models from original objectives with an explicit coefficient convention. Keep constants and encoded variables visible, then validate each formulation by exhaustive small cases. Compare binary, one-hot and integer representations through their meaning and cost.
-Course lessons are in progress.
 
 MODULE 3: Ising Hamiltonians, penalties and constraints
 Translate a verified binary model to diagonal Pauli operators, keeping variable conventions and constant offsets explicit. Develop equality and inequality penalties, coefficient scaling and independent feasibility checks. Explain why the lowest encoded energy need not solve the original problem when the encoding is wrong.
-Course lessons are in progress.
 
 MODULE 4: Parameterized circuits and the hybrid optimization loop
 Build a measured energy objective and connect it to a classical optimizer. Develop circuit parameters, Pauli measurement and a small gradient calculation before specializing to QAOA. Distinguish optimizing an expectation from obtaining a useful decoded sample.
-Course lessons are in progress.
 
 MODULE 5: QAOA for weighted graph problems
 Derive QAOA from a diagonal cost and a mixing Hamiltonian, starting with one edge. Connect angles to gate conventions, then study weighted Max-Cut at increasing depth. Interpret measured cut distributions and parameter-search cost without assuming deeper circuits improve practical results.
-Course lessons are in progress.
 
 MODULE 6: Feasible-subspace methods and constrained QAOA
 Use a fixed-cardinality problem to motivate mixers that preserve constraints. Construct a feasible initial state, verify an XY mixer and inspect connectivity of the feasible subspace. Compare the approach with penalties using the original task and full preparation and gate costs.
-Course lessons are in progress.
 
 MODULE 7: Training strategies and noisy objective landscapes
 Study the practical optimization loop rather than assuming an ideal minimizer. Relate initialization, gradients, shot budgets and circuit depth to measured progress. Introduce warm starts and transfer as conditional strategies and evaluate them against repeated classical and variational references.
-Course lessons are in progress.
 
 MODULE 8: Adiabatic optimization and gate-based annealing
 Connect optimization to following a changing ground state, using an avoided crossing as the finite model. Develop schedules, gaps and digitization carefully. Distinguish closed-system gate simulations, classical simulated annealing and open physical annealers as different computational mechanisms.
-Course lessons are in progress.
 
 MODULE 9: Compilation, sampling and fair solver evaluation
 Translate an abstract optimization circuit into an implementation with declared resources. Examine routing, noise, sampling and decoding at fixed solution-quality targets. Compare logical and physical costs while retaining strong classical baselines and honest uncertainty.
-Course lessons are in progress.
 
 MODULE 10: A complete constrained optimization study
 Carry a small constrained selection or scheduling problem from original specification to a defensible result. Compare formulations and solvers with independent feasibility checks and a fixed protocol. Use the final study to connect the course while identifying advanced methods that need additional prerequisites.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 A Quantum Approximate Optimization Algorithm

@@ -11,23 +11,18 @@ Method-comparison level: connect physical or statistical assumptions to represen
 
 MODULE 1: Exact methods and state representations
 Establish finite numerical references and compressed many-body states.
-Course lessons are in progress.
 
 MODULE 2: Ground states with tensor networks
 Outline variational tensor-network calculations and their diagnostics.
-Course lessons are in progress.
 
 MODULE 3: Dynamics and open systems
 Introduce controlled numerical evolution in closed and open models.
-Course lessons are in progress.
 
 MODULE 4: Neural states and sampling
 Outline learned variational many-body representations.
-Course lessons are in progress.
 
 MODULE 5: Solver and surrogate comparisons
 Plan a controlled numerical and learned-model comparison.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Solid State Physics

@@ -11,43 +11,33 @@ An introductory statistical and computational sequence. Core predictors, gradien
 
 MODULE 1: Learning tasks, datasets and classical baselines
 Frame quantum machine learning as statistical prediction from specified information. Establish targets, data splits, preprocessing and classical references before designing a circuit. Distinguish classical inputs, prepared quantum states and measured experimental data as different access models.
-Course lessons are in progress.
 
 MODULE 2: Quantum feature maps and information-preserving encodings
 Construct encodings according to the information required by a task. Develop basis, angle and amplitude maps, then study phase information, repeated encoding and preparation costs. Compare similarities and distinguish representational capacity from evidence of better generalization.
-Course lessons are in progress.
 
 MODULE 3: Variational predictors and measured outputs
 Derive quantum predictors from state preparation, parameterized transformations and measurement. Build a one-qubit model before introducing multi-qubit classification, regression and a small hybrid network. Keep the output range, probability normalization and quantum–classical interface explicit.
-Course lessons are in progress.
 
 MODULE 4: Circuit derivatives and hybrid backpropagation
 Derive circuit gradients and connect them to classical loss derivatives. Develop parameter-shift conditions, shared parameters and finite-shot uncertainty using a transparent computation graph. Use finite differences and exact diagnostics for checking rather than as evidence that every quantum derivative is free.
-Course lessons are in progress.
 
 MODULE 5: Training, trainability and generalization
 Study whether a quantum predictor can be fitted and whether the fitted rule transfers to new examples. Separate initialization, optimization, shot resolution and model capacity. Introduce barren plateaus with their assumptions and use validation and repeated runs to avoid misleading claims.
-Course lessons are in progress.
 
 MODULE 6: Quantum kernels and measured similarities
 Derive a quantum fidelity kernel and the circuits used to estimate it. Establish symmetry and positive-semidefinite structure for exact kernels, then examine finite-shot acquisition and concentration. Keep data encoding and kernel construction separate from the classical prediction algorithm.
-Course lessons are in progress.
 
 MODULE 7: Kernel prediction, regularization and evaluation
 Use acquired similarities in classical learning algorithms and compare them with classical kernels. Develop regularized fitting, classification and regression with an explicit training and test boundary. Attribute costs to kernel acquisition and classical fitting separately and interpret prediction evidence at matched budgets.
-Course lessons are in progress.
 
 MODULE 8: Introductory quantum generative learning
 Introduce a circuit Born machine as a learned sampler for a small discrete distribution. Connect samples, losses and gradients while respecting which probabilities are physically accessible. Focus on one complete mechanism and leave broader generative quantum architectures to the dedicated subject.
-Course lessons are in progress.
 
 MODULE 9: Learning from quantum states and measurements
 Consider learning tasks where information arrives as prepared states or quantum experimental records. Build a simple learned measurement and an observable-based learner, then introduce a QCNN as a structured orientation. Account for state copies, preparation labels and generalization across new physical settings.
-Course lessons are in progress.
 
 MODULE 10: A complete and reproducible quantum learning study
 Integrate representation, fitting and evaluation in a fixed study with classical references. Compare a variational predictor and measured kernel on the same understood task, then interpret resources and uncertainty. Separate simulator, noisy-simulation and hardware evidence and preserve the original test boundary.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Supervised learning with quantum enhanced feature spaces

@@ -11,23 +11,18 @@ Introductory to this subject, with the stated background; advanced topics are co
 
 MODULE 1: Generative tasks and quantum objects
 Introduce the different meanings of generation in quantum computing.
-Course lessons are in progress.
 
 MODULE 2: Representations and circuit semantics
 Outline how quantum objects are encoded for a generative model.
-Course lessons are in progress.
 
 MODULE 3: Born machines and distribution learning
 Introduce quantum sampling models before comparing classical circuit-generation methods.
-Course lessons are in progress.
 
 MODULE 4: Conditional circuit proposals and verification
 Outline classical generative models for quantum objects as a separate research task.
-Course lessons are in progress.
 
 MODULE 5: Evaluation and scientific interpretation
 Plan a bounded generative-quantum comparison.
-Course lessons are in progress.
 
 CURRICULUM REFERENCES
 Introduction to Deep Learning: course syllabus
