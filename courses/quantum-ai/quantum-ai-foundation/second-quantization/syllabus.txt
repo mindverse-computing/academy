@@ -1,0 +1,44 @@
+Introduction to Second Quantization
+Introductory
+COURSE MODULE PLAN
+Course lessons are in progress.
+
+RECOMMENDED BACKGROUND
+Basic quantum mechanics, including state vectors, operators, spin and matrix multiplication.
+
+LEVEL SCOPE
+Start with a few orbitals and check the algebra by hand. Finish by constructing a molecular Hamiltonian and a two-site Hubbard model.
+
+MODULE 1: From particles to occupation numbers
+Describe a many-particle state by counting particles in each mode.
+Course lessons are in progress.
+
+MODULE 2: Creation and annihilation
+Use ladder operators to add, remove and count particles.
+Course lessons are in progress.
+
+MODULE 3: Fermionic signs and operator order
+Track how exchanging fermionic operators changes a matrix element.
+Course lessons are in progress.
+
+MODULE 4: Molecular Hamiltonians
+Connect molecular integrals to changes in the occupation of spin orbitals.
+Course lessons are in progress.
+
+MODULE 5: From molecular orbitals to quantum matter
+Use the same operator rules to construct and test a two-site Hubbard model.
+Course lessons are in progress.
+
+CURRICULUM REFERENCES
+Second Quantization
+DePrince Lab, Florida State University
+https://www.chem.fsu.edu/~deprince/tutorials/jupyter_notebooks/second_quantization/second_quantization.html
+
+Creation and Annihilation Operators: Second Quantization
+James P. Sethna, Cornell University
+https://sethna.lassp.cornell.edu/Teaching/QuantumI/Lectures12/10_CreationAndAnnihilation.pdf
+
+Introduction to OpenFermion
+Google Quantum AI
+https://quantumai.google/openfermion/tutorials/intro_to_openfermion
+

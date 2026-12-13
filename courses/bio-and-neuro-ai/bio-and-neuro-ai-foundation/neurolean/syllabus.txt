@@ -1,0 +1,44 @@
+Introduction to NeuroLean
+Introductory
+COURSE MODULE PLAN
+Course lessons are in progress.
+
+RECOMMENDED BACKGROUND
+Basic algebra, simple Python and familiarity with the idea of a neural spike. No previous Lean experience is required.
+
+LEVEL SCOPE
+Begin with NeuroLean’s discrete voltage model. Compare exact traces, finite proofs and numerical membrane models, then identify which questions would require neural recordings.
+
+MODULE 1: A neuron with an explicit clock
+Describe the state of a model neuron and decide what can change during one tick.
+Course lessons are in progress.
+
+MODULE 2: From input to spike
+Follow the discrete update from simultaneous deliveries to a threshold decision.
+Course lessons are in progress.
+
+MODULE 3: A timing experiment in Python
+Compare the baseline, timely and late inhibition traces from the NeuroLean example.
+Course lessons are in progress.
+
+MODULE 4: Checking a finite claim in Lean
+State a claim about a given model, input schedule and time horizon and inspect how it is checked.
+Course lessons are in progress.
+
+MODULE 5: Comparing neural models and evidence
+Explain how the choice of a neural model changes the checks needed to support a result.
+Course lessons are in progress.
+
+CURRICULUM REFERENCES
+Neuronal Dynamics · Integrate-and-fire models
+W. Gerstner, W. M. Kistler, R. Naud and L. Paninski, EPFL
+https://neuronaldynamics.epfl.ch/online/Ch1.S3.html
+
+Theorem Proving in Lean 4
+Lean project
+https://lean-lang.org/theorem_proving_in_lean4/
+
+Mathematics in Lean · Basics
+Lean community
+https://leanprover-community.github.io/mathematics_in_lean/C02_Basics.html
+

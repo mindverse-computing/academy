@@ -174,11 +174,11 @@ details>summary,.integrated-module>summary,.integrated-module>summary>span{color
 /* Preserve complete subject-specific circuit, time-slice and lattice compositions. */
 img[src*="algorithms-v2.png"],img[src*="simulation-v2.png"],img[src*="quantum-fields-v2.png"]{object-fit:contain!important;background:#070719}
 
-/* Vibrant planned-foundation artwork fills the existing compact thumbnail frames. */
-img[src*="numerical-methods-v2.png"],img[src*="physics-optimization-v2.png"],img[src*="physics-simulation-v2.png"],img[src*="biophasor-v2.png"],img[src*="neurophasor-v2.png"],img[src*="regulatory-networks-v2.png"]{object-fit:cover!important;object-position:center}
 
-/* Course cards use one simple, fully visible icon; subject artwork stays unchanged. */
-.integrated-course>.course-artwork{object-fit:contain!important;background:#0e1726;border-radius:5px}
+/* Keep the entire symbol visible in rectangular card frames. */
+.integrated-course>.course-artwork,
+img.subject-artwork[src*="/subjects/icons/"],
+img.subject-artwork[src*="/course-icon.svg"]{object-fit:contain!important;background:#0e1726!important;border-radius:5px}
 
 /* All four Physics AI foundation topics share one compact, two-column grid. */
 .foundation-grid{margin:24px 0 32px;align-items:stretch}
@@ -237,7 +237,6 @@ img[src*="numerical-methods-v2.png"],img[src*="physics-optimization-v2.png"],img
 .subject-grid .subject-tile[data-theme="math"]{border-top:2px solid #ed96b4}
 .subject-grid .subject-tile.planned-foundation[data-theme="math"]{border-color:#e4c7d5;border-top-color:#ed96b4;background:#fcf4f8}
 .subject-grid .planned-foundation[data-theme="math"] .planned-label{border-color:#e3bed0;background:#f9e7ef;color:#954768}
-.subject-grid .subject-tile[data-theme="math"]>img{object-fit:contain;background:#070916}
 .subject-path[data-theme="math"]{border-top-color:#e4c7d5}
 .nano-category[data-theme="math"]{--path-accent:#ed96b4}
 

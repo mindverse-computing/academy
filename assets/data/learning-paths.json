@@ -772,6 +772,14 @@
           "url": "courses/math-ai/math-ai-foundation/mathematical-structure-and-tactics/index.html"
         },
         {
+          "subject": "linear-algebra",
+          "title": "Introduction to Linear Algebra",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "linear-algebra-introductory",
+          "url": "courses/math-ai/math-ai-foundation/linear-algebra/index.html"
+        },
+        {
           "subject": "modern-algebra",
           "title": "Introduction to Modern Algebra",
           "level": "Introductory",
@@ -783,16 +791,17 @@
       "system": [],
       "foundation_subjects": [
         "mathematical-structure-tactics",
+        "linear-algebra",
         "modern-algebra"
       ],
       "build_goal": "Design a mathematical reasoning workspace that keeps the statement, assumptions, examples, proposed arguments and independent checks distinct.",
-      "evidence_gate": "Give an inspectable argument or finite calculation, a counterexample search and a clear list of verified and unresolved claims. All core courses in this route are in progress.",
+      "evidence_gate": "Give an inspectable argument or finite calculation, a counterexample search and a clear list of verified and unresolved claims. Use a small matrix example to check your reasoning before generalizing it.",
       "outcome": "A proposed Mindverse nano degree assembled from existing and in-progress courses; it adds no new modules or lessons.",
       "choice_label": "",
       "choice_kind": null,
       "choices": [],
-      "course_count": 3,
-      "available": 0,
+      "course_count": 4,
+      "available": 1,
       "planned": 3,
       "status": "includes-planned-courses",
       "connection": {
@@ -809,6 +818,7 @@
       "subject": null,
       "foundation_subjects": [
         "mathematical-structure-tactics",
+        "linear-algebra",
         "modern-algebra",
         "topology"
       ],
@@ -834,6 +844,14 @@
           "url": "courses/math-ai/math-ai-foundation/mathematical-structure-and-tactics/index.html"
         },
         {
+          "subject": "linear-algebra",
+          "title": "Introduction to Linear Algebra",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "linear-algebra-introductory",
+          "url": "courses/math-ai/math-ai-foundation/linear-algebra/index.html"
+        },
+        {
           "subject": "modern-algebra",
           "title": "Introduction to Modern Algebra",
           "level": "Introductory",
@@ -854,8 +872,8 @@
       "build_goal": "Build the subject understanding and modeling habits needed to direct agents within Math AI.",
       "evidence_gate": "Inspect every inference, seek counterexamples and independently verify the conclusion.",
       "outcome": "Proposed study outcome. Course development and the complete path remain in progress.",
-      "course_count": 4,
-      "available": 0,
+      "course_count": 5,
+      "available": 1,
       "planned": 4,
       "status": "includes-planned-courses",
       "connection": {
@@ -929,6 +947,7 @@
         "quantum-algorithms",
         "quantum-optimization",
         "quantum-simulation",
+        "second-quantization",
         "quantum-ml",
         "error-correction",
         "generative-quantum"
@@ -969,6 +988,14 @@
           "status": "available",
           "course_id": "quantum-simulation-introductory",
           "url": "courses/quantum-ai/quantum-ai-foundation/quantum-simulation/index.html"
+        },
+        {
+          "subject": "second-quantization",
+          "title": "Introduction to Second Quantization",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "second-quantization-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/second-quantization/index.html"
         },
         {
           "subject": "quantum-ml",
@@ -999,8 +1026,8 @@
       "build_goal": "Build the subject understanding and modeling habits needed to direct agents within Quantum AI.",
       "evidence_gate": "Compare with exact or classical controls; record approximation, shots, uncertainty and total cost.",
       "outcome": "Proposed study outcome. Course development and the complete path remain in progress.",
-      "course_count": 7,
-      "available": 6,
+      "course_count": 8,
+      "available": 7,
       "planned": 1,
       "status": "includes-planned-courses",
       "connection": {
@@ -1020,6 +1047,7 @@
         "quantum-algorithms",
         "quantum-optimization",
         "quantum-simulation",
+        "second-quantization",
         "quantum-ml",
         "error-correction",
         "generative-quantum"
@@ -1060,6 +1088,14 @@
           "status": "available",
           "course_id": "quantum-simulation-introductory",
           "url": "courses/quantum-ai/quantum-ai-foundation/quantum-simulation/index.html"
+        },
+        {
+          "subject": "second-quantization",
+          "title": "Introduction to Second Quantization",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "second-quantization-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/second-quantization/index.html"
         },
         {
           "subject": "quantum-ml",
@@ -1115,8 +1151,8 @@
       "build_goal": "Develop a bounded Quantum Chemistry study from a clear question to a model and an independently checked result.",
       "evidence_gate": "Compare with exact or classical controls; record approximation, shots, uncertainty and total cost.",
       "outcome": "Proposed study outcome. Course development and the complete path remain in progress.",
-      "course_count": 10,
-      "available": 9,
+      "course_count": 11,
+      "available": 10,
       "planned": 1,
       "status": "includes-planned-courses",
       "connection": {
@@ -1136,6 +1172,7 @@
         "quantum-algorithms",
         "quantum-optimization",
         "quantum-simulation",
+        "second-quantization",
         "quantum-ml",
         "error-correction",
         "generative-quantum"
@@ -1176,6 +1213,14 @@
           "status": "available",
           "course_id": "quantum-simulation-introductory",
           "url": "courses/quantum-ai/quantum-ai-foundation/quantum-simulation/index.html"
+        },
+        {
+          "subject": "second-quantization",
+          "title": "Introduction to Second Quantization",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "second-quantization-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/second-quantization/index.html"
         },
         {
           "subject": "quantum-ml",
@@ -1231,8 +1276,8 @@
       "build_goal": "Develop a bounded Quantum Matter study from a clear question to a model and an independently checked result.",
       "evidence_gate": "Compare with exact or classical controls; record approximation, shots, uncertainty and total cost.",
       "outcome": "Proposed study outcome. Course development and the complete path remain in progress.",
-      "course_count": 10,
-      "available": 9,
+      "course_count": 11,
+      "available": 10,
       "planned": 1,
       "status": "includes-planned-courses",
       "connection": {
@@ -1252,6 +1297,7 @@
         "quantum-algorithms",
         "quantum-optimization",
         "quantum-simulation",
+        "second-quantization",
         "quantum-ml",
         "error-correction",
         "generative-quantum"
@@ -1292,6 +1338,14 @@
           "status": "available",
           "course_id": "quantum-simulation-introductory",
           "url": "courses/quantum-ai/quantum-ai-foundation/quantum-simulation/index.html"
+        },
+        {
+          "subject": "second-quantization",
+          "title": "Introduction to Second Quantization",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "second-quantization-introductory",
+          "url": "courses/quantum-ai/quantum-ai-foundation/second-quantization/index.html"
         },
         {
           "subject": "quantum-ml",
@@ -1347,8 +1401,8 @@
       "build_goal": "Develop a bounded Quantum Fields study from a clear question to a model and an independently checked result.",
       "evidence_gate": "Compare with exact or classical controls; record approximation, shots, uncertainty and total cost.",
       "outcome": "Proposed study outcome. Course development and the complete path remain in progress.",
-      "course_count": 10,
-      "available": 6,
+      "course_count": 11,
+      "available": 7,
       "planned": 4,
       "status": "includes-planned-courses",
       "connection": {
@@ -1423,6 +1477,8 @@
       "foundation_subjects": [
         "biophasor",
         "neurophasor",
+        "biolean",
+        "neurolean",
         "regulatory-networks"
       ],
       "shared": [
@@ -1455,6 +1511,22 @@
           "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/neurophasor/index.html"
         },
         {
+          "subject": "biolean",
+          "title": "Introduction to BioLean",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "biolean-introductory",
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/biolean/index.html"
+        },
+        {
+          "subject": "neurolean",
+          "title": "Introduction to NeuroLean",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "neurolean-introductory",
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/neurolean/index.html"
+        },
+        {
           "subject": "regulatory-networks",
           "title": "Introduction to Regulatory Networks",
           "level": "Introductory",
@@ -1467,8 +1539,8 @@
       "build_goal": "Build the subject understanding and modeling habits needed to direct agents within Bio & Neuro AI.",
       "evidence_gate": "Retain assay/signal controls, independent donors or sessions, leakage checks and interpretation limits.",
       "outcome": "Proposed study outcome. Course development and the complete path remain in progress.",
-      "course_count": 4,
-      "available": 0,
+      "course_count": 6,
+      "available": 2,
       "planned": 4,
       "status": "includes-planned-courses",
       "connection": {
@@ -1487,6 +1559,8 @@
       "foundation_subjects": [
         "biophasor",
         "neurophasor",
+        "biolean",
+        "neurolean",
         "regulatory-networks"
       ],
       "shared": [
@@ -1517,6 +1591,22 @@
           "status": "planned",
           "course_id": null,
           "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/neurophasor/index.html"
+        },
+        {
+          "subject": "biolean",
+          "title": "Introduction to BioLean",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "biolean-introductory",
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/biolean/index.html"
+        },
+        {
+          "subject": "neurolean",
+          "title": "Introduction to NeuroLean",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "neurolean-introductory",
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/neurolean/index.html"
         },
         {
           "subject": "regulatory-networks",
@@ -1556,8 +1646,8 @@
       "build_goal": "Develop a bounded Multi-Omics Integration study from a clear question to a model and an independently checked result.",
       "evidence_gate": "Retain assay/signal controls, independent donors or sessions, leakage checks and interpretation limits.",
       "outcome": "Proposed study outcome. Course development and the complete path remain in progress.",
-      "course_count": 7,
-      "available": 3,
+      "course_count": 9,
+      "available": 5,
       "planned": 4,
       "status": "includes-planned-courses",
       "connection": {
@@ -1576,6 +1666,8 @@
       "foundation_subjects": [
         "biophasor",
         "neurophasor",
+        "biolean",
+        "neurolean",
         "regulatory-networks"
       ],
       "shared": [
@@ -1606,6 +1698,22 @@
           "status": "planned",
           "course_id": null,
           "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/neurophasor/index.html"
+        },
+        {
+          "subject": "biolean",
+          "title": "Introduction to BioLean",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "biolean-introductory",
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/biolean/index.html"
+        },
+        {
+          "subject": "neurolean",
+          "title": "Introduction to NeuroLean",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "neurolean-introductory",
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/neurolean/index.html"
         },
         {
           "subject": "regulatory-networks",
@@ -1645,8 +1753,8 @@
       "build_goal": "Develop a bounded Brain Computer Interface study from a clear question to a model and an independently checked result.",
       "evidence_gate": "Retain assay/signal controls, independent donors or sessions, leakage checks and interpretation limits.",
       "outcome": "Proposed study outcome. Course development and the complete path remain in progress.",
-      "course_count": 7,
-      "available": 3,
+      "course_count": 9,
+      "available": 5,
       "planned": 4,
       "status": "includes-planned-courses",
       "connection": {
@@ -1720,7 +1828,8 @@
       "foundation_subjects": [
         "econometrics",
         "options",
-        "portfolio"
+        "portfolio",
+        "quantum-finance-foundations"
       ],
       "shared": [
         {
@@ -1758,14 +1867,22 @@
           "status": "available",
           "course_id": "portfolio-introductory",
           "url": "courses/econophysics-ai/econophysics-ai-foundation/portfolio-optimization/index.html"
+        },
+        {
+          "subject": "quantum-finance-foundations",
+          "title": "Introduction to Quantum Finance",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "quantum-finance-foundations-introductory",
+          "url": "courses/econophysics-ai/econophysics-ai-foundation/quantum-finance/index.html"
         }
       ],
       "system": [],
       "build_goal": "Build the subject understanding and modeling habits needed to direct agents within Econophysics AI.",
       "evidence_gate": "Use chronological controls, realistic costs, uncertainty and independent baselines.",
       "outcome": "Proposed study outcome. Course development and the complete path remain in progress.",
-      "course_count": 4,
-      "available": 2,
+      "course_count": 5,
+      "available": 3,
       "planned": 2,
       "status": "includes-planned-courses",
       "connection": {
@@ -1784,7 +1901,8 @@
       "foundation_subjects": [
         "econometrics",
         "options",
-        "portfolio"
+        "portfolio",
+        "quantum-finance-foundations"
       ],
       "shared": [
         {
@@ -1822,6 +1940,14 @@
           "status": "available",
           "course_id": "portfolio-introductory",
           "url": "courses/econophysics-ai/econophysics-ai-foundation/portfolio-optimization/index.html"
+        },
+        {
+          "subject": "quantum-finance-foundations",
+          "title": "Introduction to Quantum Finance",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "quantum-finance-foundations-introductory",
+          "url": "courses/econophysics-ai/econophysics-ai-foundation/quantum-finance/index.html"
         }
       ],
       "system": [
@@ -1853,8 +1979,8 @@
       "build_goal": "Develop a bounded Market Surrogates study from a clear question to a model and an independently checked result.",
       "evidence_gate": "Use chronological controls, realistic costs, uncertainty and independent baselines.",
       "outcome": "Proposed study outcome. Course development and the complete path remain in progress.",
-      "course_count": 7,
-      "available": 5,
+      "course_count": 8,
+      "available": 6,
       "planned": 2,
       "status": "includes-planned-courses",
       "connection": {
@@ -1873,7 +1999,8 @@
       "foundation_subjects": [
         "econometrics",
         "options",
-        "portfolio"
+        "portfolio",
+        "quantum-finance-foundations"
       ],
       "shared": [
         {
@@ -1911,6 +2038,14 @@
           "status": "available",
           "course_id": "portfolio-introductory",
           "url": "courses/econophysics-ai/econophysics-ai-foundation/portfolio-optimization/index.html"
+        },
+        {
+          "subject": "quantum-finance-foundations",
+          "title": "Introduction to Quantum Finance",
+          "level": "Introductory",
+          "status": "available",
+          "course_id": "quantum-finance-foundations-introductory",
+          "url": "courses/econophysics-ai/econophysics-ai-foundation/quantum-finance/index.html"
         }
       ],
       "system": [
@@ -1942,8 +2077,8 @@
       "build_goal": "Develop a bounded Futures & Systematic Trading study from a clear question to a model and an independently checked result.",
       "evidence_gate": "Use chronological controls, realistic costs, uncertainty and independent baselines.",
       "outcome": "Proposed study outcome. Course development and the complete path remain in progress.",
-      "course_count": 7,
-      "available": 5,
+      "course_count": 8,
+      "available": 6,
       "planned": 2,
       "status": "includes-planned-courses",
       "connection": {

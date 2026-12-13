@@ -1,0 +1,48 @@
+Introduction to Quantum Finance
+Introductory
+COURSE MODULE PLAN
+Course lessons are in progress.
+
+RECOMMENDED BACKGROUND
+Basic probability, expected values, elementary algebra and familiarity with vectors. The course introduces the quantum circuit notation it uses.
+
+LEVEL SCOPE
+Use small synthetic examples to compare exact calculations, sampling and simulated circuits. Report assumptions and resource costs before drawing conclusions about performance.
+
+MODULE 1: A price you can check by hand
+Build a one-period model and calculate a European call price before constructing a circuit.
+Course lessons are in progress.
+
+MODULE 2: Encoding a payoff in a circuit
+Connect a financial expectation to the probability of measuring a qubit in state one.
+Course lessons are in progress.
+
+MODULE 3: Sampling and amplitude estimation
+Compare three ways to estimate the same expected payoff.
+Course lessons are in progress.
+
+MODULE 4: Loss probabilities and risk
+Estimate the probability that a loss exceeds a chosen threshold under a specified scenario distribution.
+Course lessons are in progress.
+
+MODULE 5: A small portfolio choice
+Compare a binary selection model with an exact list of feasible portfolios.
+Course lessons are in progress.
+
+CURRICULUM REFERENCES
+Option Pricing using Quantum Computers
+N. Stamatopoulos et al.
+https://arxiv.org/abs/1905.02666
+
+Quantum Risk Analysis
+S. Woerner and D. J. Egger
+https://arxiv.org/abs/1806.06893
+
+Finance Theory I: course resources
+MIT OpenCourseWare
+https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/download/
+
+Portfolio Optimization: Theory and Application
+Daniel P. Palomar; Cambridge University Press (2025)
+https://portfoliooptimizationbook.com/
+

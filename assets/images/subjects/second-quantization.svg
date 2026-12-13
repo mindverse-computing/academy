@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="title desc">
+  <title id="title">Second quantization</title>
+  <desc id="desc">A transition between two orbital levels above a lattice of connected sites.</desc>
+  <defs>
+    <radialGradient id="space" cx=".52" cy=".46" r=".71">
+      <stop stop-color="#3c2c6c"/><stop offset=".72" stop-color="#191938"/><stop offset="1" stop-color="#0c1427"/>
+    </radialGradient>
+    <linearGradient id="level" x2="1" y2="0">
+      <stop stop-color="#9886ef" stop-opacity="0"/><stop offset=".24" stop-color="#cab1ff"/>
+      <stop offset=".74" stop-color="#e4baff"/><stop offset="1" stop-color="#9989ff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="particle" cx=".36" cy=".25" r=".79">
+      <stop stop-color="white"/><stop offset=".4" stop-color="#eccaff"/><stop offset="1" stop-color="#9b60ef"/>
+    </radialGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#e7b5ff" stop-opacity=".8"/><stop offset="1" stop-color="#b869ff" stop-opacity="0"/>
+    </radialGradient>
+    <g id="orbital">
+      <ellipse rx="86" ry="29" fill="#bc8bff" fill-opacity=".07" stroke="#bc9cfb" stroke-width="2"/>
+      <ellipse rx="64" ry="21" fill="none" stroke="#e6d2ff" stroke-opacity=".45" stroke-width="2"/>
+    </g>
+    <g id="dot"><circle r="63" fill="url(#halo)"/><circle r="18" fill="url(#particle)" stroke="#fbeaff" stroke-width="2"/></g>
+    <pattern id="lattice" width="132" height="68" patternUnits="userSpaceOnUse">
+      <path d="M0 34 66 0l66 34-66 34Z" fill="none" stroke="#947cdf" stroke-width="2"/>
+      <circle cy="34" r="6" fill="#c6b5ff"/><circle cx="132" cy="34" r="6" fill="#c6b5ff"/>
+      <circle cx="66" r="6" fill="#c6b5ff"/><circle cx="66" cy="68" r="6" fill="#c6b5ff"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="440" fill="url(#space)"/>
+  <path d="M0 340 320 260 640 340V440H0Z" fill="url(#lattice)" opacity=".52"/>
+  <g fill="none" stroke="url(#level)" stroke-width="5">
+    <path d="M55 245H585"/><path d="M55 102H585"/>
+  </g>
+  <use href="#orbital" x="215" y="245"/><use href="#orbital" x="425" y="102"/>
+  <use href="#dot" x="215" y="245"/>
+  <circle cx="425" cy="102" r="17" fill="#382566" stroke="#eed8ff" stroke-width="4" stroke-dasharray="6 4"/>
+  <path d="M252 225C286 158 343 205 394 125l-30 8m30-8 3 31" fill="none" stroke="#fff5ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+  <circle cx="198" cy="340" r="9" fill="#dcc4ff"/><circle cx="330" cy="340" r="9" fill="#dcc4ff"/>
+  <circle cx="462" cy="340" r="9" fill="#dcc4ff"/>
+</svg>

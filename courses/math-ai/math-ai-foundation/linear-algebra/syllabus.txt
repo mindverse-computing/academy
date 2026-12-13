@@ -1,0 +1,40 @@
+Introduction to Linear Algebra
+Introductory
+COURSE MODULE PLAN
+Course lessons are in progress.
+
+RECOMMENDED BACKGROUND
+Comfort with elementary algebra, coordinate geometry and simultaneous linear equations. Python is optional.
+
+LEVEL SCOPE
+Work with finite-dimensional real vector spaces. Connect concrete matrix calculations to the ideas of a linear map, its kernel and its range before moving on to Modern Algebra.
+
+MODULE 1: Vectors, span and coordinates
+Build a plane from two directions and find out what changes when the directions coincide.
+Course lessons are in progress.
+
+MODULE 2: Solving linear systems
+Classify a system by its pivots and check the answer in the original equations.
+Course lessons are in progress.
+
+MODULE 3: Linear maps, kernels and ranges
+Use a projection to see which information survives a transformation and which information disappears.
+Course lessons are in progress.
+
+MODULE 4: Orthogonality and least squares
+Fit an inconsistent system by projecting the target onto the column space.
+Course lessons are in progress.
+
+MODULE 5: Eigenvectors and repeated transformations
+Use directions preserved by a matrix to understand repeated updates.
+Course lessons are in progress.
+
+CURRICULUM REFERENCES
+Linear Algebra (18.06)
+Gilbert Strang, MIT OpenCourseWare
+https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/
+
+Mathematics in Lean · Linear algebra
+Lean community
+https://leanprover-community.github.io/mathematics_in_lean/C10_Linear_Algebra.html
+

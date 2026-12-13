@@ -17,9 +17,18 @@
       const v=Object.fromEntries(Object.entries(controls).map(([k,e])=>[k,e.value]));let count=0;
       cards.forEach(e=>{e.hidden=!(wordsMatch(e.dataset.search,v.search)&&(!v.group||e.dataset.group===v.group)&&(!v.subject||e.dataset.subject===v.subject)&&(!v.level||e.dataset.level===v.level)&&(!v.stage||e.dataset.stage===v.stage));if(!e.hidden)count++;});
       const planned=[...catalog.querySelectorAll('.planned-foundation,.planned-system')];
-      planned.forEach(e=>{const group=e.closest('[data-integrated-group]');const category=group.querySelector('h2').textContent;const groupId=e.dataset.group||(category==='Bio & Neuro AI'?'bio-neuro-ai':category==='Physics AI'?'physics-ai':category==='Math AI'?'math-ai':category==='Quantum AI'?'quantum-ai':'finance');e.hidden=!(wordsMatch(e.textContent,v.search)&&(!v.group||v.group===groupId)&&(!v.subject||e.dataset.subject===v.subject)&&!v.level&&(!v.stage||v.stage===(e.dataset.stage||'foundation')));});
+      planned.forEach(e=>{
+        const {group,subject,stage}=e.dataset;
+        const levelMatches=!v.level||(stage==='foundation'&&v.level==='Introductory');
+        e.hidden=!(levelMatches&&wordsMatch(e.textContent,v.search)&&(!v.group||v.group===group)
+          &&(!v.subject||v.subject===subject)&&(!v.stage||v.stage===stage));
+      });
       catalog.querySelectorAll('[data-integrated-group],[data-stage-group]').forEach(g=>g.hidden=![...g.querySelectorAll('[data-integrated-course],.planned-foundation,.planned-system')].some(c=>!c.hidden));
-      $('#integrated-count').textContent=count+' '+(count===1?'course':'courses')+(count===cards.length?'':' match your filters');$('#integrated-empty').hidden=count!==0||planned.some(e=>!e.hidden);
+      const matches=count+planned.filter(e=>!e.hidden).length;
+      $('#integrated-count').textContent=Object.values(v).some(Boolean)
+        ? matches+(matches===1?' match':' matches')
+        : count+(count===1?' course':' courses');
+      $('#integrated-empty').hidden=matches>0;
       if(persist)saveQuery(v);
     }
     Object.entries(controls).forEach(([k,e])=>e.addEventListener(k==='search'?'input':'change',()=>{

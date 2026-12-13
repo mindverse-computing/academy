@@ -10,7 +10,7 @@
       "title": "Agentic AI",
       "status": "planned",
       "color": "#94a8ff",
-      "summary": "A planned introduction to the models and workflows behind AI agents. Learn how to turn a scientific question into a clear task, direct agents to help build a system, and assess the result through independent checks. These foundations will support work across the other Academy categories."
+      "summary": "An introduction to the models and workflows behind AI agents. Learn how to turn a scientific question into a clear task, direct agents to help build a system, and assess the result through independent checks. These foundations will support work across the other Academy categories."
     },
     {
       "id": "physics-ai",
@@ -21,7 +21,7 @@
     {
       "id": "math-ai",
       "title": "Math AI",
-      "summary": "A planned pathway for thinking precisely about mathematical structures, assumptions and proofs. The aim is to use agents to explore examples, develop models and support computation, while grounding conclusions in explicit reasoning, counterexamples and independently checked results.",
+      "summary": "A pathway for thinking precisely about mathematical structures, assumptions and proofs. The aim is to use agents to explore examples, develop models and support computation, while grounding conclusions in explicit reasoning, counterexamples and independently checked results.",
       "color": "#ed96b4"
     },
     {
@@ -51,9 +51,9 @@
       "stage": "foundation",
       "status": "planned",
       "availability": "planned",
-      "summary": "In progress: tokens, embeddings, attention and transformer architecture, with finite examples and explicit limits on what a model output establishes.",
-      "image": "assets/images/subjects/agentic-transformers.svg",
-      "image_alt": "Conceptual diagram for Introduction to Transformers",
+      "summary": "Tokens, embeddings, attention and transformer architecture, with finite examples and explicit limits on what a model output establishes.",
+      "image": "assets/images/subjects/icons/agentic-transformers.svg",
+      "image_alt": "Attention between tokens",
       "artwork_theme": "agentic",
       "courses": []
     },
@@ -64,9 +64,9 @@
       "stage": "foundation",
       "status": "planned",
       "availability": "planned",
-      "summary": "In progress: language modeling, generation, context, prompting and retrieval, with attention to source grounding, uncertainty and evaluation.",
-      "image": "assets/images/subjects/agentic-llm.svg",
-      "image_alt": "Conceptual diagram for Introduction to LLMs",
+      "summary": "Language modeling, generation, context, prompting and retrieval, with attention to source grounding, uncertainty and evaluation.",
+      "image": "assets/images/subjects/icons/agentic-llm.svg",
+      "image_alt": "Language tokens in a conversation",
       "artwork_theme": "agentic",
       "courses": []
     },
@@ -77,9 +77,9 @@
       "stage": "foundation",
       "status": "planned",
       "availability": "planned",
-      "summary": "In progress: goals, task decomposition, tools, memory and feedback, with human direction, bounded actions and independent checks on agent work.",
-      "image": "assets/images/subjects/agentic-foundations.svg",
-      "image_alt": "Conceptual diagram for Introduction to Agentic AI",
+      "summary": "Goals, task decomposition, tools, memory and feedback, with human direction, bounded actions and independent checks on agent work.",
+      "image": "assets/images/subjects/icons/agentic-foundations.svg",
+      "image_alt": "An agent coordinating three tasks",
       "artwork_theme": "agentic",
       "courses": []
     },
@@ -90,9 +90,9 @@
       "stage": "specialization",
       "status": "planned",
       "availability": "planned",
-      "summary": "In progress: advanced system study: connect language models, retrieval, tools and agent workflows into a bounded application with reproducible evaluation and explicit failure handling.",
-      "image": "assets/images/subjects/agentic-large-language-models.svg",
-      "image_alt": "Conceptual diagram for Large Language Models",
+      "summary": "Advanced system study: connect language models, retrieval, tools and agent workflows into a bounded application with reproducible evaluation and explicit failure handling.",
+      "image": "assets/images/subjects/icons/agentic-large-language-models.svg",
+      "image_alt": "Stacked language model layers",
       "artwork_theme": "agentic",
       "courses": [],
       "planned_levels": [
@@ -106,9 +106,9 @@
       "stage": "specialization",
       "status": "planned",
       "availability": "planned",
-      "summary": "In progress: advanced system study: connect physical models, solvers, learned components and observations, using agents to support workflows while retaining units, conservation, reference checks and system-specific scope.",
-      "image": "assets/images/subjects/agentic-large-physics-models.svg",
-      "image_alt": "Conceptual diagram for Large Physics Models",
+      "summary": "Advanced system study: connect physical models, solvers, learned components and observations, using agents to support workflows while retaining units, conservation, reference checks and system-specific scope.",
+      "image": "assets/images/subjects/icons/agentic-large-physics-models.svg",
+      "image_alt": "Physical field across a connected mesh",
       "artwork_theme": "agentic",
       "courses": [],
       "planned_levels": [
@@ -122,9 +122,9 @@
       "stage": "specialization",
       "status": "planned",
       "availability": "planned",
-      "summary": "In progress: advanced system study: connect quantitative data, statistical models and decision workflows, using agents to support experiments with explicit information timing, accounting, uncertainty and independent baselines.",
-      "image": "assets/images/subjects/agentic-large-quantitative-models.svg",
-      "image_alt": "Conceptual diagram for Large Quantitative Models",
+      "summary": "Advanced system study: connect quantitative data, statistical models and decision workflows, using agents to support experiments with explicit information timing, accounting, uncertainty and independent baselines.",
+      "image": "assets/images/subjects/icons/agentic-large-quantitative-models.svg",
+      "image_alt": "Quantitative forecast with an uncertainty band",
       "artwork_theme": "agentic",
       "courses": [],
       "planned_levels": [
@@ -138,8 +138,8 @@
       "stage": "foundation",
       "status": "curriculum",
       "summary": "Build reliable scientific calculations from floating-point arithmetic and equation solving through numerical linear algebra, approximation, calculus and introductory differential-equation discretization.",
-      "image": "assets/images/subjects/numerical-methods-v2.png",
-      "image_alt": "Vibrant cyan finite-element mesh with local refinement around an opening in a curved plate",
+      "image": "courses/physics-ai/physics-ai-foundation/numerical-methods/course-icon.svg",
+      "image_alt": "Sampled curve and numerical mesh",
       "artwork_theme": "physics",
       "courses": [
         "numerical-methods"
@@ -152,8 +152,8 @@
       "stage": "foundation",
       "status": "curriculum",
       "summary": "Formulate, solve and audit classical optimization problems through geometry, derivatives, smooth methods, constraints, regularization and reproducible decision evidence.",
-      "image": "assets/images/subjects/physics-optimization-v2.png",
-      "image_alt": "Vibrant cyan objective landscape with an optimization trajectory converging to a minimum",
+      "image": "courses/physics-ai/physics-ai-foundation/optimization/course-icon.svg",
+      "image_alt": "Descent toward a minimum",
       "artwork_theme": "physics",
       "courses": [
         "physics-optimization"
@@ -166,8 +166,8 @@
       "stage": "foundation",
       "status": "curriculum",
       "summary": "Build and assess classical scientific simulations through physical balances, deterministic and stochastic dynamics, computational experiments, equilibrium sampling, particles and uncertainty evidence.",
-      "image": "assets/images/subjects/physics-simulation-v2.png",
-      "image_alt": "Vibrant cyan physical wave fields in successive time-slice planes",
+      "image": "courses/physics-ai/physics-ai-foundation/simulation/course-icon.svg",
+      "image_alt": "A traveling wave over time",
       "artwork_theme": "physics",
       "courses": [
         "physics-simulation"
@@ -208,8 +208,8 @@
       "stage": "specialization",
       "status": "curriculum",
       "summary": "Balances, flow references, PINNs, operators and bounded large fluid models.",
-      "image": "assets/images/subjects/fluid.jpg",
-      "image_alt": "Representative cyan fluid streamlines around a modeled body",
+      "image": "courses/physics-ai/physics-ai-system/fluids/introductory/course-icon.svg",
+      "image_alt": "Fluid streamlines",
       "artwork_theme": "physics",
       "courses": [
         "fluid-introductory",
@@ -224,8 +224,8 @@
       "stage": "specialization",
       "status": "curriculum",
       "summary": "Plasma scales, transport, physics-informed modeling and system-specific LPM designs.",
-      "image": "assets/images/subjects/plasma.jpg",
-      "image_alt": "Conceptual cyan toroidal plasma and magnetic field lines",
+      "image": "courses/physics-ai/physics-ai-system/plasma/introductory/course-icon.svg",
+      "image_alt": "Confined plasma orbit",
       "artwork_theme": "physics",
       "courses": [
         "plasma-introductory",
@@ -239,9 +239,9 @@
       "group": "physics-ai",
       "stage": "specialization",
       "status": "planned",
-      "summary": "In progress: subject covering energy balances, heat transport and thermal modeling.",
-      "image": "assets/images/subjects/thermal.jpg",
-      "image_alt": "Representative thermal flow through a metal heat sink",
+      "summary": "Subject covering energy balances, heat transport and thermal modeling.",
+      "image": "assets/images/subjects/icons/thermal.svg",
+      "image_alt": "Heat rising from a surface",
       "artwork_theme": "physics",
       "courses": []
     },
@@ -251,9 +251,9 @@
       "group": "physics-ai",
       "stage": "specialization",
       "status": "planned",
-      "summary": "In progress: subject covering fields, sources, material interfaces and electromagnetic modeling.",
-      "image": "assets/images/subjects/electrodynamics.jpg",
-      "image_alt": "Conceptual cyan electromagnetic field above a phased array",
+      "summary": "Subject covering fields, sources, material interfaces and electromagnetic modeling.",
+      "image": "assets/images/subjects/icons/electrodynamics.svg",
+      "image_alt": "Electric field between opposite charges",
       "artwork_theme": "physics",
       "courses": []
     },
@@ -263,11 +263,25 @@
       "group": "math-ai",
       "stage": "foundation",
       "status": "planned",
-      "summary": "A planned collection for mathematical structures, proof strategies, formal reasoning and reusable problem-solving methods.",
-      "image": "assets/images/subjects/subject-mathematical-structure-tactics-v2.png",
-      "image_alt": "Luminous rose mathematical constructions connected by branching reasoning paths",
+      "summary": "A collection for mathematical structures, proof strategies, formal reasoning and reusable problem-solving methods.",
+      "image": "assets/images/subjects/icons/mathematical-structure-tactics.svg",
+      "image_alt": "Two premises leading to a conclusion",
       "artwork_theme": "math",
       "courses": []
+    },
+    {
+      "id": "linear-algebra",
+      "title": "Linear Algebra",
+      "group": "math-ai",
+      "stage": "foundation",
+      "status": "curriculum",
+      "summary": "Study vectors, matrices, projections and eigenvalues.",
+      "image": "courses/math-ai/math-ai-foundation/linear-algebra/course-icon.svg",
+      "image_alt": "Vector addition on a parallelogram",
+      "artwork_theme": "math",
+      "courses": [
+        "linear-algebra-introductory"
+      ]
     },
     {
       "id": "modern-algebra",
@@ -275,9 +289,9 @@
       "group": "math-ai",
       "stage": "foundation",
       "status": "planned",
-      "summary": "A planned collection for groups, rings, fields, modules and algebraic constructions.",
-      "image": "assets/images/subjects/subject-modern-algebra-v2.png",
-      "image_alt": "Glowing rose modular lattice of translucent cubes and closed operation paths",
+      "summary": "A collection for groups, rings, fields, modules and algebraic constructions.",
+      "image": "assets/images/subjects/icons/modern-algebra.svg",
+      "image_alt": "Cyclic group operations",
       "artwork_theme": "math",
       "courses": []
     },
@@ -287,9 +301,9 @@
       "group": "math-ai",
       "stage": "foundation",
       "status": "planned",
-      "summary": "A planned collection for topological spaces, continuity, compactness, connectedness and quotient constructions.",
-      "image": "assets/images/subjects/subject-topology-v2.png",
-      "image_alt": "Smooth luminous magenta torus with a continuous surface mesh and closed curve",
+      "summary": "A collection for topological spaces, continuity, compactness, connectedness and quotient constructions.",
+      "image": "assets/images/subjects/icons/topology.svg",
+      "image_alt": "Torus with two closed curves",
       "artwork_theme": "math",
       "courses": []
     },
@@ -299,9 +313,9 @@
       "group": "math-ai",
       "stage": "specialization",
       "status": "planned",
-      "summary": "A planned collection for linear operators, spectral decompositions, block encodings and quantum singular value transformation in algorithm development.",
-      "image": "assets/images/subjects/subject-quantum-linear-algebra-v2.png",
-      "image_alt": "Rose linear operator plane with luminous eigenvector rays and spectral arcs",
+      "summary": "A collection for linear operators, spectral decompositions, block encodings and quantum singular value transformation in algorithm development.",
+      "image": "assets/images/subjects/icons/quantum-linear-algebra.svg",
+      "image_alt": "Spectral decomposition into modes",
       "artwork_theme": "math",
       "courses": []
     },
@@ -311,9 +325,9 @@
       "group": "math-ai",
       "stage": "specialization",
       "status": "planned",
-      "summary": "A planned collection for symmetry groups, representations, characters and Fourier analysis on finite groups.",
-      "image": "assets/images/subjects/subject-group-theory-representation-v2.png",
-      "image_alt": "Luminous rose octahedron with rotational symmetry orbits",
+      "summary": "A collection for symmetry groups, representations, characters and Fourier analysis on finite groups.",
+      "image": "assets/images/subjects/icons/group-theory-representation.svg",
+      "image_alt": "Reflection symmetry across an axis",
       "artwork_theme": "math",
       "courses": []
     },
@@ -323,9 +337,9 @@
       "group": "math-ai",
       "stage": "specialization",
       "status": "planned",
-      "summary": "A planned collection for complexes, homology, cohomology and topological invariants.",
-      "image": "assets/images/subjects/subject-algebraic-topology-v2.png",
-      "image_alt": "Magenta triangulated torus with vertices and distinct closed cycles",
+      "summary": "A collection for complexes, homology, cohomology and topological invariants.",
+      "image": "assets/images/subjects/icons/algebraic-topology.svg",
+      "image_alt": "A triangular hole in a simplicial complex",
       "artwork_theme": "math",
       "courses": []
     },
@@ -369,6 +383,20 @@
       "artwork_theme": "quantum",
       "courses": [
         "quantum-simulation-introductory"
+      ]
+    },
+    {
+      "id": "second-quantization",
+      "title": "Second Quantization",
+      "group": "quantum-ai",
+      "stage": "foundation",
+      "status": "curriculum",
+      "summary": "Learn the operators of quantum chemistry and quantum matter.",
+      "image": "assets/images/subjects/second-quantization.svg",
+      "image_alt": "An electron moves between two orbital levels above a lattice of connected sites.",
+      "artwork_theme": "quantum",
+      "courses": [
+        "second-quantization-introductory"
       ]
     },
     {
@@ -420,8 +448,8 @@
       "stage": "specialization",
       "status": "curriculum",
       "summary": "Molecular Hamiltonians, electronic structure, variational methods and energy references.",
-      "image": "assets/images/subjects/chemistry.jpg",
-      "image_alt": "Representative molecular orbitals for electronic structure",
+      "image": "courses/quantum-ai/quantum-ai-system/quantum-chemistry/introductory/course-icon.svg",
+      "image_alt": "Diatomic electronic structure",
       "artwork_theme": "quantum",
       "courses": [
         "quantum-chemistry-introductory",
@@ -436,8 +464,8 @@
       "stage": "specialization",
       "status": "curriculum",
       "summary": "Spin models, many-body representations, independent solvers and finite-size limits.",
-      "image": "assets/images/subjects/matter.jpg",
-      "image_alt": "Representative violet orbital lattice and layered material",
+      "image": "courses/quantum-ai/quantum-ai-system/quantum-matter/introductory/course-icon.svg",
+      "image_alt": "Interacting finite spin model",
       "artwork_theme": "quantum",
       "courses": [
         "quantum-matter-introductory",
@@ -453,8 +481,8 @@
       "status": "curriculum",
       "availability": "planned",
       "summary": "Computational field theory, lattice gauge theory and lattice QCD, from finite references to quantum simulation and symmetry-aware learned methods.",
-      "image": "assets/images/subjects/quantum-fields-mindverse.jpg",
-      "image_alt": "Magenta and pale-blue field wave packets overlap above a faint spacetime grid",
+      "image": "courses/quantum-ai/quantum-ai-system/quantum-fields/introductory/course-icon.svg",
+      "image_alt": "Closed gauge plaquette",
       "artwork_theme": "quantum",
       "courses": [
         "quantum-fields-introductory",
@@ -468,9 +496,9 @@
       "group": "bio-neuro-ai",
       "stage": "foundation",
       "status": "planned",
-      "summary": "A planned foundation for phase-based representations of biological dynamics.",
-      "image": "assets/images/subjects/biophasor-v2.png",
-      "image_alt": "Luminous teal cell-like model with molecular nodes, circular phase arcs and connecting ribbons",
+      "summary": "A foundation for phase-based representations of biological dynamics.",
+      "image": "assets/images/subjects/icons/biophasor.svg",
+      "image_alt": "Phase vector within a cell",
       "artwork_theme": "bio",
       "courses": []
     },
@@ -480,11 +508,39 @@
       "group": "bio-neuro-ai",
       "stage": "foundation",
       "status": "planned",
-      "summary": "A planned foundation for phase-based representations of neural signals and dynamics.",
-      "image": "assets/images/subjects/neurophasor-v2.png",
-      "image_alt": "Luminous teal branching neuron with circular phase wavefronts around signal nodes",
+      "summary": "A foundation for phase-based representations of neural signals and dynamics.",
+      "image": "assets/images/subjects/icons/neurophasor.svg",
+      "image_alt": "Neural oscillation and phase offset",
       "artwork_theme": "bio",
       "courses": []
+    },
+    {
+      "id": "biolean",
+      "title": "BioLean",
+      "group": "bio-neuro-ai",
+      "stage": "foundation",
+      "status": "curriculum",
+      "summary": "Model molecular events and check resource use in Lean.",
+      "image": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/biolean/course-icon.svg",
+      "image_alt": "A branching proof inside a cell",
+      "artwork_theme": "bio",
+      "courses": [
+        "biolean-introductory"
+      ]
+    },
+    {
+      "id": "neurolean",
+      "title": "NeuroLean",
+      "group": "bio-neuro-ai",
+      "stage": "foundation",
+      "status": "curriculum",
+      "summary": "Trace neural spikes and verify timing rules in Lean.",
+      "image": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/neurolean/course-icon.svg",
+      "image_alt": "A neural signal branching into proof steps",
+      "artwork_theme": "bio",
+      "courses": [
+        "neurolean-introductory"
+      ]
     },
     {
       "id": "regulatory-networks",
@@ -492,9 +548,9 @@
       "group": "bio-neuro-ai",
       "stage": "foundation",
       "status": "planned",
-      "summary": "A planned foundation for gene regulatory networks, interactions and dynamical models.",
-      "image": "assets/images/subjects/regulatory-networks-v2.png",
-      "image_alt": "Luminous teal regulatory network connecting DNA fragments and protein-like molecular nodes",
+      "summary": "A foundation for gene regulatory networks, interactions and dynamical models.",
+      "image": "assets/images/subjects/icons/regulatory-networks.svg",
+      "image_alt": "Activation and repression in a regulatory network",
       "artwork_theme": "bio",
       "courses": []
     },
@@ -505,8 +561,8 @@
       "stage": "specialization",
       "status": "curriculum",
       "summary": "Assay-aware classical analysis, multi-omics integration and scoped classical–quantum comparison ideas.",
-      "image": "assets/images/subjects/omics.jpg",
-      "image_alt": "Conceptual teal cellular and molecular structures",
+      "image": "courses/bio-and-neuro-ai/bio-and-neuro-ai-system/multi-omics-integration/introductory/course-icon.svg",
+      "image_alt": "Molecular sequence measurements",
       "artwork_theme": "bio",
       "courses": [
         "omics-introductory",
@@ -521,8 +577,8 @@
       "stage": "specialization",
       "status": "curriculum",
       "summary": "Neural signals, classical decoding and bounded classical–quantum comparisons, with subject/session-aware evidence.",
-      "image": "assets/images/subjects/bci.jpg",
-      "image_alt": "Conceptual teal neural connectivity and recording traces",
+      "image": "courses/bio-and-neuro-ai/bio-and-neuro-ai-system/brain-computer-interface/introductory/course-icon.svg",
+      "image_alt": "Recorded neural signal",
       "artwork_theme": "bio",
       "courses": [
         "bci-introductory",
@@ -536,9 +592,9 @@
       "group": "finance",
       "stage": "foundation",
       "status": "planned",
-      "summary": "In progress: introductory study of regression, time series, identification and statistical inference for economic data.",
-      "image": "assets/images/subjects/econometrics-v2.png",
-      "image_alt": "Luminous amber regression surface with observed points and residual lines",
+      "summary": "Introductory study of regression, time series, identification and statistical inference for economic data.",
+      "image": "assets/images/subjects/icons/econometrics.svg",
+      "image_alt": "Fitted line through measured observations",
       "artwork_theme": "finance",
       "courses": []
     },
@@ -549,8 +605,8 @@
       "stage": "foundation",
       "status": "curriculum",
       "summary": "Stochastic pricing, numerical references, hedging and learned option models.",
-      "image": "assets/images/subjects/options.jpg",
-      "image_alt": "Conceptual amber option valuation and surrogate surfaces",
+      "image": "courses/econophysics-ai/econophysics-ai-foundation/derivative-pricing/course-icon.svg",
+      "image_alt": "Vanilla option payoff",
       "artwork_theme": "finance",
       "courses": [
         "options-introductory"
@@ -563,11 +619,25 @@
       "stage": "foundation",
       "status": "curriculum",
       "summary": "Allocation, constraints, estimation risk, stress scenarios and sequential evaluation.",
-      "image": "assets/images/subjects/portfolio.jpg",
-      "image_alt": "Representative amber risk-return allocation illustration",
+      "image": "courses/econophysics-ai/econophysics-ai-foundation/portfolio-optimization/course-icon.svg",
+      "image_alt": "Constrained portfolio weights",
       "artwork_theme": "finance",
       "courses": [
         "portfolio-introductory"
+      ]
+    },
+    {
+      "id": "quantum-finance-foundations",
+      "title": "Quantum Finance Foundations",
+      "group": "finance",
+      "stage": "foundation",
+      "status": "curriculum",
+      "summary": "Test quantum models for pricing, risk and portfolio choice.",
+      "image": "courses/econophysics-ai/econophysics-ai-foundation/quantum-finance/course-icon.svg",
+      "image_alt": "Option payoff over a probability distribution",
+      "artwork_theme": "finance",
+      "courses": [
+        "quantum-finance-foundations-introductory"
       ]
     },
     {
@@ -577,8 +647,8 @@
       "stage": "specialization",
       "status": "curriculum",
       "summary": "Market and sector models, agent interactions, macro releases and scenario evaluation.",
-      "image": "assets/images/subjects/market.jpg",
-      "image_alt": "Representative amber market-state landscape",
+      "image": "courses/econophysics-ai/econophysics-ai-system/market-surrogates/introductory/course-icon.svg",
+      "image_alt": "Market exchange mechanism",
       "artwork_theme": "finance",
       "courses": [
         "market-introductory",
@@ -593,8 +663,8 @@
       "stage": "specialization",
       "status": "curriculum",
       "summary": "Gold, silver and oil contract mechanics, causal backtests, ML and constrained RL.",
-      "image": "assets/images/subjects/futures.jpg",
-      "image_alt": "Representative strategy evaluation and time-ordered trading research",
+      "image": "courses/econophysics-ai/econophysics-ai-system/futures-systematic-trading/introductory/course-icon.svg",
+      "image_alt": "Dated futures contract",
       "artwork_theme": "finance",
       "courses": [
         "futures-introductory",
@@ -608,9 +678,9 @@
       "group": "finance",
       "stage": "specialization",
       "status": "planned",
-      "summary": "In progress: study of quantum and hybrid approaches to financial modeling, with classical benchmarks and resource accounting.",
-      "image": "assets/images/subjects/quantum-finance-v2.png",
-      "image_alt": "Luminous amber quantum circuit flowing into a probability ribbon and financial surface",
+      "summary": "Study of quantum and hybrid approaches to financial modeling, with classical benchmarks and resource accounting.",
+      "image": "assets/images/subjects/icons/quantum-finance.svg",
+      "image_alt": "A quantum circuit coupled to a price series",
       "artwork_theme": "finance",
       "courses": []
     }
@@ -1444,6 +1514,70 @@
       ]
     },
     {
+      "id": "linear-algebra-introductory",
+      "subject": "linear-algebra",
+      "group": "math-ai",
+      "stage": "foundation",
+      "title": "Introduction to Linear Algebra",
+      "description": "What can a matrix tell you about a system of equations? Start with a pair of vectors, draw the transformation and predict which inputs produce the same output. Use an AI agent to test examples, then justify your conclusions with a proof or a residual calculation.",
+      "level": "Introductory",
+      "url": "courses/math-ai/math-ai-foundation/linear-algebra/index.html",
+      "recommended_background": "Comfort with elementary algebra, coordinate geometry and simultaneous linear equations. Python is optional.",
+      "level_scope": "Work with finite-dimensional real vector spaces. Connect concrete matrix calculations to the ideas of a linear map, its kernel and its range before moving on to Modern Algebra.",
+      "coverage_note": "The course plan includes module and lesson outlines. Detailed lessons are in development.",
+      "reviewed": "2026-12-13",
+      "status": "in_progress",
+      "lesson_status": "Course lessons are in progress",
+      "modules": [
+        {
+          "id": "linear-algebra-introductory-m01",
+          "title": "Vectors, span and coordinates",
+          "outline": "Build a plane from two directions and find out what changes when the directions coincide.",
+          "planned_lesson_count": 4
+        },
+        {
+          "id": "linear-algebra-introductory-m02",
+          "title": "Solving linear systems",
+          "outline": "Classify a system by its pivots and check the answer in the original equations.",
+          "planned_lesson_count": 4
+        },
+        {
+          "id": "linear-algebra-introductory-m03",
+          "title": "Linear maps, kernels and ranges",
+          "outline": "Use a projection to see which information survives a transformation and which information disappears.",
+          "planned_lesson_count": 4
+        },
+        {
+          "id": "linear-algebra-introductory-m04",
+          "title": "Orthogonality and least squares",
+          "outline": "Fit an inconsistent system by projecting the target onto the column space.",
+          "planned_lesson_count": 4
+        },
+        {
+          "id": "linear-algebra-introductory-m05",
+          "title": "Eigenvectors and repeated transformations",
+          "outline": "Use directions preserved by a matrix to understand repeated updates.",
+          "planned_lesson_count": 4
+        }
+      ],
+      "references": [
+        {
+          "id": "mit-linear-algebra",
+          "title": "Linear Algebra (18.06)",
+          "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+          "provider": "Gilbert Strang, MIT OpenCourseWare",
+          "status": "web_reviewed"
+        },
+        {
+          "id": "lean-linear-algebra",
+          "title": "Mathematics in Lean · Linear algebra",
+          "url": "https://leanprover-community.github.io/mathematics_in_lean/C10_Linear_Algebra.html",
+          "provider": "Lean community",
+          "status": "web_reviewed"
+        }
+      ]
+    },
+    {
       "id": "quantum-algorithms-introductory",
       "subject": "quantum-algorithms",
       "group": "quantum-ai",
@@ -1819,6 +1953,77 @@
           "title": "Evaluating analytic gradients on quantum hardware",
           "url": "https://arxiv.org/abs/1811.11184",
           "provider": "Schuld, Bergholm, Gogolin, Izaac and Killoran",
+          "status": "web_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "second-quantization-introductory",
+      "subject": "second-quantization",
+      "group": "quantum-ai",
+      "stage": "foundation",
+      "title": "Introduction to Second Quantization",
+      "description": "How can the same operators describe a chemical bond and an electron hopping between sites? Build occupation states and apply creation and annihilation operators. Work with an AI agent to check fermionic signs and compare small Hamiltonians for Quantum Chemistry and Quantum Matter.",
+      "level": "Introductory",
+      "url": "courses/quantum-ai/quantum-ai-foundation/second-quantization/index.html",
+      "recommended_background": "Basic quantum mechanics, including state vectors, operators, spin and matrix multiplication.",
+      "level_scope": "Start with a few orbitals and check the algebra by hand. Finish by constructing a molecular Hamiltonian and a two-site Hubbard model.",
+      "coverage_note": "The course plan includes module and lesson outlines. Detailed lessons are in development.",
+      "reviewed": "2026-12-13",
+      "status": "in_progress",
+      "lesson_status": "Course lessons are in progress",
+      "modules": [
+        {
+          "id": "second-quantization-introductory-m01",
+          "title": "From particles to occupation numbers",
+          "outline": "Describe a many-particle state by counting particles in each mode.",
+          "planned_lesson_count": 4
+        },
+        {
+          "id": "second-quantization-introductory-m02",
+          "title": "Creation and annihilation",
+          "outline": "Use ladder operators to add, remove and count particles.",
+          "planned_lesson_count": 4
+        },
+        {
+          "id": "second-quantization-introductory-m03",
+          "title": "Fermionic signs and operator order",
+          "outline": "Track how exchanging fermionic operators changes a matrix element.",
+          "planned_lesson_count": 4
+        },
+        {
+          "id": "second-quantization-introductory-m04",
+          "title": "Molecular Hamiltonians",
+          "outline": "Connect molecular integrals to changes in the occupation of spin orbitals.",
+          "planned_lesson_count": 4
+        },
+        {
+          "id": "second-quantization-introductory-m05",
+          "title": "From molecular orbitals to quantum matter",
+          "outline": "Use the same operator rules to construct and test a two-site Hubbard model.",
+          "planned_lesson_count": 4
+        }
+      ],
+      "references": [
+        {
+          "id": "second-quantization-fsu",
+          "title": "Second Quantization",
+          "url": "https://www.chem.fsu.edu/~deprince/tutorials/jupyter_notebooks/second_quantization/second_quantization.html",
+          "provider": "DePrince Lab, Florida State University",
+          "status": "web_reviewed"
+        },
+        {
+          "id": "creation-annihilation",
+          "title": "Creation and Annihilation Operators: Second Quantization",
+          "url": "https://sethna.lassp.cornell.edu/Teaching/QuantumI/Lectures12/10_CreationAndAnnihilation.pdf",
+          "provider": "James P. Sethna, Cornell University",
+          "status": "web_reviewed"
+        },
+        {
+          "id": "openfermion-intro",
+          "title": "Introduction to OpenFermion",
+          "url": "https://quantumai.google/openfermion/tutorials/intro_to_openfermion",
+          "provider": "Google Quantum AI",
           "status": "web_reviewed"
         }
       ]
@@ -2584,6 +2789,148 @@
       "references": []
     },
     {
+      "id": "biolean-introductory",
+      "subject": "biolean",
+      "group": "bio-neuro-ai",
+      "stage": "foundation",
+      "title": "Introduction to BioLean",
+      "description": "Can a model reach its target when a required resource is already in use? Follow a molecular event from a statement of assumptions to a Python trace and a Lean proof. Ask an AI agent to propose a counterexample, then check exactly which claim survives.",
+      "level": "Introductory",
+      "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/biolean/index.html",
+      "recommended_background": "Basic molecular biology, simple arithmetic and familiarity with Python variables and lists. Lean is introduced through small examples.",
+      "level_scope": "Use the BioLean book and library to study finite models with explicit resources. A proof describes consequences of the model assumptions. Biological interpretation requires separate evidence.",
+      "coverage_note": "The course plan includes module and lesson outlines. Detailed lessons are in development.",
+      "reviewed": "2026-12-13",
+      "status": "in_progress",
+      "lesson_status": "Course lessons are in progress",
+      "modules": [
+        {
+          "id": "biolean-introductory-m01",
+          "title": "From a biological question to a model",
+          "outline": "Translate a question about a molecular event into a claim about a finite inventory.",
+          "planned_lesson_count": 4
+        },
+        {
+          "id": "biolean-introductory-m02",
+          "title": "Consumed, produced and borrowed resources",
+          "outline": "Check whether an event has the resources it needs and account for what remains afterward.",
+          "planned_lesson_count": 4
+        },
+        {
+          "id": "biolean-introductory-m03",
+          "title": "Context, guards and traces",
+          "outline": "Read a sequence of events and explain why a step was accepted or rejected.",
+          "planned_lesson_count": 4
+        },
+        {
+          "id": "biolean-introductory-m04",
+          "title": "Proving a conserved pool in Lean",
+          "outline": "State a conservation claim precisely and follow its proof from one event to a finite path.",
+          "planned_lesson_count": 4
+        },
+        {
+          "id": "biolean-introductory-m05",
+          "title": "What a trace establishes",
+          "outline": "Distinguish a possible outcome from one that must occur and one that is excluded.",
+          "planned_lesson_count": 4
+        }
+      ],
+      "references": [
+        {
+          "id": "lean-theorem-proving",
+          "title": "Theorem Proving in Lean 4",
+          "url": "https://lean-lang.org/theorem_proving_in_lean4/",
+          "provider": "Lean project",
+          "status": "web_reviewed"
+        },
+        {
+          "id": "lean-logic",
+          "title": "Mathematics in Lean · Logic",
+          "url": "https://leanprover-community.github.io/mathematics_in_lean/C03_Logic.html",
+          "provider": "Lean community",
+          "status": "web_reviewed"
+        },
+        {
+          "id": "lean-induction",
+          "title": "Theorem Proving in Lean 4 · Induction and recursion",
+          "url": "https://lean-lang.org/theorem_proving_in_lean4/induction_and_recursion.html",
+          "provider": "Lean project",
+          "status": "web_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "neurolean-introductory",
+      "subject": "neurolean",
+      "group": "bio-neuro-ai",
+      "stage": "foundation",
+      "title": "Introduction to NeuroLean",
+      "description": "Can a delayed inhibitory signal prevent a spike? Predict the result, replay a small neural circuit in Python and check a precise timing claim in Lean. Use an AI agent to vary the delay while keeping the rest of the model fixed.",
+      "level": "Introductory",
+      "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/neurolean/index.html",
+      "recommended_background": "Basic algebra, simple Python and familiarity with the idea of a neural spike. No previous Lean experience is required.",
+      "level_scope": "Begin with NeuroLean’s discrete voltage model. Compare exact traces, finite proofs and numerical membrane models, then identify which questions would require neural recordings.",
+      "coverage_note": "The course plan includes module and lesson outlines. Detailed lessons are in development.",
+      "reviewed": "2026-12-13",
+      "status": "in_progress",
+      "lesson_status": "Course lessons are in progress",
+      "modules": [
+        {
+          "id": "neurolean-introductory-m01",
+          "title": "A neuron with an explicit clock",
+          "outline": "Describe the state of a model neuron and decide what can change during one tick.",
+          "planned_lesson_count": 4
+        },
+        {
+          "id": "neurolean-introductory-m02",
+          "title": "From input to spike",
+          "outline": "Follow the discrete update from simultaneous deliveries to a threshold decision.",
+          "planned_lesson_count": 4
+        },
+        {
+          "id": "neurolean-introductory-m03",
+          "title": "A timing experiment in Python",
+          "outline": "Compare the baseline, timely and late inhibition traces from the NeuroLean example.",
+          "planned_lesson_count": 4
+        },
+        {
+          "id": "neurolean-introductory-m04",
+          "title": "Checking a finite claim in Lean",
+          "outline": "State a claim about a given model, input schedule and time horizon and inspect how it is checked.",
+          "planned_lesson_count": 4
+        },
+        {
+          "id": "neurolean-introductory-m05",
+          "title": "Comparing neural models and evidence",
+          "outline": "Explain how the choice of a neural model changes the checks needed to support a result.",
+          "planned_lesson_count": 4
+        }
+      ],
+      "references": [
+        {
+          "id": "neuronal-dynamics",
+          "title": "Neuronal Dynamics · Integrate-and-fire models",
+          "url": "https://neuronaldynamics.epfl.ch/online/Ch1.S3.html",
+          "provider": "W. Gerstner, W. M. Kistler, R. Naud and L. Paninski, EPFL",
+          "status": "web_reviewed"
+        },
+        {
+          "id": "lean-theorem-proving",
+          "title": "Theorem Proving in Lean 4",
+          "url": "https://lean-lang.org/theorem_proving_in_lean4/",
+          "provider": "Lean project",
+          "status": "web_reviewed"
+        },
+        {
+          "id": "lean-basics",
+          "title": "Mathematics in Lean · Basics",
+          "url": "https://leanprover-community.github.io/mathematics_in_lean/C02_Basics.html",
+          "provider": "Lean community",
+          "status": "web_reviewed"
+        }
+      ]
+    },
+    {
       "id": "omics-introductory",
       "subject": "omics",
       "group": "bio-neuro-ai",
@@ -3149,6 +3496,84 @@
         }
       ],
       "references": [
+        {
+          "id": "finance",
+          "title": "Finance Theory I: course resources",
+          "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/download/",
+          "provider": "MIT OpenCourseWare",
+          "status": "web_reviewed"
+        },
+        {
+          "id": "portfolio",
+          "title": "Portfolio Optimization: Theory and Application",
+          "url": "https://portfoliooptimizationbook.com/",
+          "provider": "Daniel P. Palomar; Cambridge University Press (2025)",
+          "status": "web_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "quantum-finance-foundations-introductory",
+      "subject": "quantum-finance-foundations",
+      "group": "finance",
+      "stage": "foundation",
+      "title": "Introduction to Quantum Finance",
+      "description": "What does a quantum circuit measure when it prices an option? Start with a two-outcome example, encode the payoff and check the result against a classical calculation. Work with an AI agent to test a loss estimate and a small portfolio choice, tracking error and computational cost.",
+      "level": "Introductory",
+      "url": "courses/econophysics-ai/econophysics-ai-foundation/quantum-finance/index.html",
+      "recommended_background": "Basic probability, expected values, elementary algebra and familiarity with vectors. The course introduces the quantum circuit notation it uses.",
+      "level_scope": "Use small synthetic examples to compare exact calculations, sampling and simulated circuits. Report assumptions and resource costs before drawing conclusions about performance.",
+      "coverage_note": "The course plan includes module and lesson outlines. Detailed lessons are in development.",
+      "reviewed": "2026-12-13",
+      "status": "in_progress",
+      "lesson_status": "Course lessons are in progress",
+      "modules": [
+        {
+          "id": "quantum-finance-foundations-introductory-m01",
+          "title": "A price you can check by hand",
+          "outline": "Build a one-period model and calculate a European call price before constructing a circuit.",
+          "planned_lesson_count": 4
+        },
+        {
+          "id": "quantum-finance-foundations-introductory-m02",
+          "title": "Encoding a payoff in a circuit",
+          "outline": "Connect a financial expectation to the probability of measuring a qubit in state one.",
+          "planned_lesson_count": 4
+        },
+        {
+          "id": "quantum-finance-foundations-introductory-m03",
+          "title": "Sampling and amplitude estimation",
+          "outline": "Compare three ways to estimate the same expected payoff.",
+          "planned_lesson_count": 4
+        },
+        {
+          "id": "quantum-finance-foundations-introductory-m04",
+          "title": "Loss probabilities and risk",
+          "outline": "Estimate the probability that a loss exceeds a chosen threshold under a specified scenario distribution.",
+          "planned_lesson_count": 4
+        },
+        {
+          "id": "quantum-finance-foundations-introductory-m05",
+          "title": "A small portfolio choice",
+          "outline": "Compare a binary selection model with an exact list of feasible portfolios.",
+          "planned_lesson_count": 4
+        }
+      ],
+      "references": [
+        {
+          "id": "quantum-option-pricing",
+          "title": "Option Pricing using Quantum Computers",
+          "url": "https://arxiv.org/abs/1905.02666",
+          "provider": "N. Stamatopoulos et al.",
+          "status": "web_reviewed"
+        },
+        {
+          "id": "quantum-risk-analysis",
+          "title": "Quantum Risk Analysis",
+          "url": "https://arxiv.org/abs/1806.06893",
+          "provider": "S. Woerner and D. J. Egger",
+          "status": "web_reviewed"
+        },
         {
           "id": "finance",
           "title": "Finance Theory I: course resources",
