@@ -504,60 +504,8 @@
       ]
     },
     {
-      "id": "biophasor",
-      "title": "BioPhasor",
-      "group": "bio-neuro-ai",
-      "stage": "foundation",
-      "status": "planned",
-      "summary": "Represent biological rhythms with phasors. Compare the phase and amplitude of two cycles to see how their timing differs.",
-      "image": "assets/images/subjects/icons/biophasor.svg",
-      "image_alt": "Phase vector within a cell",
-      "artwork_theme": "bio",
-      "courses": []
-    },
-    {
-      "id": "neurophasor",
-      "title": "NeuroPhasor",
-      "group": "bio-neuro-ai",
-      "stage": "foundation",
-      "status": "planned",
-      "summary": "Represent oscillating neural signals with phasors. Compare their phases to distinguish a consistent delay from changing timing.",
-      "image": "assets/images/subjects/icons/neurophasor.svg",
-      "image_alt": "Neural oscillation and phase offset",
-      "artwork_theme": "bio",
-      "courses": []
-    },
-    {
-      "id": "biolean",
-      "title": "BioLean",
-      "group": "bio-neuro-ai",
-      "stage": "foundation",
-      "status": "curriculum",
-      "summary": "Model how a molecular reaction consumes, produces or borrows resources. Use Lean to prove that a chosen quantity is conserved.",
-      "image": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/biolean/course-icon.svg",
-      "image_alt": "A branching proof inside a cell",
-      "artwork_theme": "bio",
-      "courses": [
-        "biolean-introductory"
-      ]
-    },
-    {
-      "id": "neurolean",
-      "title": "NeuroLean",
-      "group": "bio-neuro-ai",
-      "stage": "foundation",
-      "status": "curriculum",
-      "summary": "Trace a neuron from input to spike. Run a timing experiment in Python and use Lean to check a precise claim about the spike time.",
-      "image": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/neurolean/course-icon.svg",
-      "image_alt": "A neural signal branching into proof steps",
-      "artwork_theme": "bio",
-      "courses": [
-        "neurolean-introductory"
-      ]
-    },
-    {
       "id": "regulatory-networks",
-      "title": "Regulatory Networks and Pathways",
+      "title": "Regulatory Networks and Molecular Pathways",
       "group": "bio-neuro-ai",
       "stage": "foundation",
       "status": "planned",
@@ -585,7 +533,7 @@
       "group": "bio-neuro-ai",
       "stage": "specialization",
       "status": "curriculum",
-      "summary": "Explore how to combine predictions from CellGemma and AlphaGenome Atlas in multi-omics studies. Use BioLean to verify model properties and BioPhasor to compare biological rhythms across datasets.",
+      "summary": "Explore how to combine predictions from CellGemma and AlphaGenome Atlas in multi-omics studies. Trace predicted changes through regulatory networks to their target genes.",
       "image": "courses/bio-and-neuro-ai/bio-and-neuro-ai-system/multi-omics-integration/introductory/course-icon.svg",
       "image_alt": "Molecular sequence measurements",
       "artwork_theme": "bio",
@@ -601,7 +549,7 @@
       "group": "bio-neuro-ai",
       "stage": "specialization",
       "status": "curriculum",
-      "summary": "Explore how to combine the Universal Brain Model with NeuroLean and NeuroPhasor to study the neuroscience behind brain–computer interfaces (BCIs), from neural rhythms to signal decoding.",
+      "summary": "Explore how to use the Universal Brain Model to study the neuroscience behind brain–computer interfaces (BCIs), from neural rhythms to signal decoding.",
       "image": "courses/bio-and-neuro-ai/bio-and-neuro-ai-system/brain-computer-interface/introductory/course-icon.svg",
       "image_alt": "Recorded neural signal",
       "artwork_theme": "bio",
@@ -679,60 +627,60 @@
       "url": "courses/physics-ai/physics-ai-foundation/numerical-methods/index.html",
       "recommended_background": "Basic Python functions, loops and NumPy-style arrays; single-variable calculus, elementary multivariable derivatives and introductory linear algebra. Elementary ODE familiarity is helpful. Relevant PDE, weak-form and complex-number concepts are introduced locally.",
       "level_scope": "An extended introductory numerical-computing foundation for Physics AI. Core methods use small transparent examples and CPU Python. Finite elements, spectral PDE methods and GMRES receive bounded introductions; advanced convergence theory, complex geometries and distributed implementations are deferred.",
-      "coverage_note": "Least squares and Newton equations are treated as numerical subproblems. General optimization theory and simulation model adequacy have their own courses.",
-      "reviewed": "2026-12-09",
+      "coverage_note": "Work from a tolerance and a reference to a verified calculation. Short extensions cover Monte Carlo integration in 7.6 and inverse heat recovery and adjoints in 10.5. Optimization builds on the algebra and derivative checks.",
+      "reviewed": "2026-12-12",
       "status": "in_progress",
       "lesson_status": "Course lessons are in progress",
       "modules": [
         {
           "id": "numerical-methods-01-reliable-computation",
-          "title": "Reliable numerical computation",
-          "outline": "Establish a numerical answer as a quantity with units, an accuracy requirement, a computation and evidence. Distinguish problem sensitivity, algorithmic stability and observed convergence before selecting solvers."
+          "title": "Reliable computation and error budgets",
+          "outline": "Compare kinetic energy across four moving bodies and inspect the stored bits behind a lost digit. Perturb a bearing, test a damped spring and design a Python experiment that separates rounding from sensitivity."
         },
         {
           "id": "numerical-methods-02-scalar-equations",
-          "title": "Scalar equations and fixed-point iteration",
-          "outline": "Develop scalar equation solving from existence and bracketing through local fast methods. Make initial guesses, assumptions, safeguarded steps and stopping rules visible."
+          "title": "Scalar equations and reliable root finding",
+          "outline": "Find an orbital position from a clock reading by shrinking a bracket, iterating a map and following a tangent. Safeguard a fast proposal, then verify the settling speed of a glass bead."
         },
         {
           "id": "numerical-methods-03-direct-linear-algebra",
-          "title": "Linear systems and direct factorizations",
-          "outline": "Build reliable square-system solutions from matrix structure and elimination. Retain factor reuse, scaling and error diagnostics, and explain why solving a system differs from explicitly forming an inverse."
+          "title": "Linear systems and reusable factorizations",
+          "outline": "Turn a resistor network into ordered equations and trace how pivots affect elimination. Reuse triangular factors, test grounding and refinement, then follow a voltage down a ladder."
         },
         {
           "id": "numerical-methods-04-least-squares-spectra",
-          "title": "Least squares, singular values and eigenvalues",
-          "outline": "Use orthogonal geometry to fit data and analyze matrix structure, then develop small symmetric eigenproblems. Keep fitting residuals, numerical rank and eigenpair accuracy distinct."
+          "title": "Least squares, singular values and normal modes",
+          "outline": "Calibrate a Hall sensor, count independent cooling patterns and try to reverse heat diffusion. Follow the modes of vibrating beads and check an eigenpair against both its residual and its spectral neighbors."
         },
         {
           "id": "numerical-methods-05-structured-solvers",
-          "title": "Sparse solvers and nonlinear systems",
-          "outline": "Exploit matrix structure through sparse storage and iterative algorithms, then use linear solves inside a small Newton method for coupled equations. Match stopping criteria and preconditioners to the actual problem."
+          "title": "Sparse systems and iterative solvers",
+          "outline": "Read a membrane stencil, smooth short waves and compare energy with residual during conjugate gradients. Add wind to test GMRES, try a two-grid correction and solve a coupled spring equilibrium with Newton’s method."
         },
         {
           "id": "numerical-methods-06-approximation",
-          "title": "Interpolation, approximation and Fourier representations",
-          "outline": "Choose representations according to smoothness, sample placement and the requested output. Move from interpolation to piecewise and orthogonal expansions, keeping off-grid accuracy and sampling limitations visible."
+          "title": "Interpolation and spectral approximation",
+          "outline": "Recover a resonance from samples, move the interpolation nodes and test a transmittance curve against physical bounds. Rebuild the peak from Chebyshev terms and discover when different waves give identical sensor readings."
         },
         {
           "id": "numerical-methods-07-numerical-calculus",
           "title": "Numerical differentiation and integration",
-          "outline": "Derive numerical calculus rules from local approximation, then assess step size, smoothness and adaptivity. Separate discretization estimates from rounding, data noise and unresolved integrand structure."
+          "outline": "Infer force from a moving mass and balance truncation against sensor noise. Accumulate a heat flux, locate a missed flash and extend the integration checks to a molecular average with Monte Carlo sampling."
         },
         {
           "id": "numerical-methods-08-time-integration",
-          "title": "Initial-value problems and time integration",
-          "outline": "Develop numerical time stepping from a specified initial-value problem, then connect stability, error control, events and physical structure. Introduce stiffness and geometric integration through small interpretable systems."
+          "title": "Time integration, stability and events",
+          "outline": "Track a decay chain, compare methods at equal work and locate a pendulum crossing between accepted steps. Test a fast thermal mode and follow an oscillator patch to distinguish area, energy and phase."
         },
         {
           "id": "numerical-methods-09-spatial-discretization",
-          "title": "Boundary-value problems and spatial discretization",
-          "outline": "Develop a first one-dimensional spatial problem through finite differences, conservative fluxes, linear finite elements and a bounded spectral orientation. Keep boundary conditions and verification attached to each discretization."
+          "title": "Boundary conditions and spatial discretization",
+          "outline": "Heat a rod, change its end condition and follow a common flux through copper and steel. Assemble a string from finite elements, inspect periodic charge and challenge a plate solver with a manufactured solution."
         },
         {
           "id": "numerical-methods-10-evolution-verification",
-          "title": "Evolution PDEs and a complete verified calculation",
-          "outline": "Combine spatial operators and time steppers in introductory diffusion and linear transport problems. Finish with a complete numerical verification study in which spatial, temporal and algebraic errors are assessed separately."
+          "title": "Diffusion, transport and verified numerical studies",
+          "outline": "Cool a strip, carry a pulse around a ring and separate damping from phase drift. Examine inverse heat recovery and adjoint sensitivity as extensions, then transfer the verification workflow from a manufactured field to a cable with uncertain spring properties."
         }
       ],
       "references": [
@@ -1446,60 +1394,60 @@
       "url": "courses/physics-ai/physics-ai-foundation/optimization/index.html",
       "recommended_background": "Multivariable calculus, introductory linear algebra and Python/NumPy. Numerical Methods Modules 1–5 and 7, or equivalent; full PDE study is not required.",
       "level_scope": "Extended introductory classical optimization. Proof ideas and small transparent algorithms accompany library comparisons; advanced conic, integer and PDE-constrained theory remain later study.",
-      "coverage_note": "Separate feasibility, stationarity, local optimality and global certificates. Quantum Optimization is a distinct course.",
-      "reviewed": "2026-12-09",
+      "coverage_note": "Distinguish feasibility, stationarity, local optimality and global certificates. Compare restart evidence with a discrete bound in 9.5, then use an adjoint in 10.3 to price changes to a heater layout.",
+      "reviewed": "2026-12-12",
       "status": "in_progress",
       "lesson_status": "Course lessons are in progress",
       "modules": [
         {
           "id": "physics-optimization-01-formulation",
-          "title": "Optimization problems, variables and constraints",
-          "outline": "Formulate a decision with a domain, objective, constraints and evidence."
+          "title": "Modeling decisions, constraints and trade-offs",
+          "outline": "Size a heat exchanger, price an extra unit of capacity and test whether a cheaper option can be ruled out. Explore competing goals with a spring and magnet, budget measurements for a vibration search and compare catalogue sizes with a continuous design."
         },
         {
           "id": "physics-optimization-02-optimality",
-          "title": "Derivatives, convexity and optimality",
-          "outline": "Build geometric and analytic conditions before interpreting solver termination."
+          "title": "Gradients, curvature and optimality",
+          "outline": "Move a mass against springs and compare its energy with tangent and quadratic predictions. Use a rope system to test convexity, locate an unstable equilibrium and check a shaker’s derivatives before optimizing."
         },
         {
           "id": "physics-optimization-03-gradient",
-          "title": "Gradient methods, scaling and line search",
-          "outline": "Derive descent and choose steps through interpretable model checks."
+          "title": "Gradient descent, line search and scaling",
+          "outline": "Trace the two error modes of a spring system and see why exact line searches can zigzag. Test Armijo decrease and Wolfe curvature on a chain of masses, then compare scaling and momentum at a common accuracy target."
         },
         {
           "id": "physics-optimization-04-curvature",
           "title": "Newton, quasi-Newton and trust-region methods",
-          "outline": "Use local curvature without assuming every Hessian produces a safe step."
+          "outline": "Follow a Newton step through a change of units and repair a direction that points uphill. Build a BFGS update, inspect the memory required by an elastic cord and compare local methods on a nonconvex energy surface."
         },
         {
           "id": "physics-optimization-05-fitting",
-          "title": "Least squares, inverse problems and parameter fitting",
-          "outline": "Attach parameter estimates to a specified residual model and identifiability evidence."
+          "title": "Least squares, calibration and inverse problems",
+          "outline": "Use noisy decay counts to construct weighted residuals and inspect a Gauss–Newton correction. Calibrate a saturating sensor, test outlier influence and use an optional beam reconstruction to identify what a measurement cannot reveal."
         },
         {
           "id": "physics-optimization-06-programming",
-          "title": "Linear and quadratic programming",
-          "outline": "Use geometry and primal-dual residuals on small convex programs."
+          "title": "Linear and quadratic programs with certificates",
+          "outline": "Follow a laser allocation around a polygon, use a heat price to bound power consumption and check solver marginals. Share charge across capacitors, identify which stops carry load in a spring chain and trace a barrier path to a vertex."
         },
         {
           "id": "physics-optimization-07-constraints",
           "title": "Nonlinear constraints and KKT conditions",
-          "outline": "Keep feasibility, constraint qualifications and local optimality distinct."
+          "outline": "Track stability on a spinning hoop, measure a contact force and examine why a cusp can defeat the first-order conditions. Compare penalties with multiplier corrections, take a sequential quadratic programming step and audit a feasible capacitor bank."
         },
         {
           "id": "physics-optimization-08-nonsmooth",
-          "title": "Nonsmooth regularization and proximal methods",
-          "outline": "Treat kinks through subgradients, proximal maps and explicit composite objectives."
+          "title": "Proximal methods and sparse recovery",
+          "outline": "Use supporting slopes, soft thresholding and a split temperature difference to see how coefficients become exactly zero. Recover vibrating string modes, project coil currents and compare coordinate updates with an optional study of validation and hypergradients."
         },
         {
           "id": "physics-optimization-09-search",
-          "title": "Stochastic and derivative-free search",
-          "outline": "Use randomness and scarce evaluations with explicit budgets and limited claims."
+          "title": "Stochastic gradients and derivative-free search",
+          "outline": "Measure batch noise on a vibrating strip, follow a running average and inspect Adam after a gradient reversal. Reflect a simplex on a magnetic landscape, compare restarts with discrete bounds and evaluate a thermal buffer under fresh heat pulses."
         },
         {
           "id": "physics-optimization-10-study",
-          "title": "A complete verified optimization study",
-          "outline": "Finish a constrained model with derivative checks, certificates and sensitivity."
+          "title": "A verified design study and its limits",
+          "outline": "Build an analytical reference and a primal–dual audit for a constrained resource allocation, then test sensitivity to demand. Transfer those checks to a heated plate, with optional extensions to feedback control, adjoint gradients and hardware trade-offs."
         }
       ],
       "references": [
@@ -1560,65 +1508,65 @@
       "group": "physics-ai",
       "stage": "foundation",
       "title": "Introduction to Scientific Simulation",
-      "description": "Turn a physical question into a model, an observable and a computational experiment. Direct agents in developing deterministic or stochastic simulations, then examine balances, convergence, sampling uncertainty and independent reference behavior before interpreting the simulated system.",
+      "description": "When can you trust a simulation? Model a cooling plate, track moving particles and sample a fluid. Test your predictions against independent evidence, audit a pressure study and build a reproducible thermal report.",
       "level": "Introductory",
       "url": "courses/physics-ai/physics-ai-foundation/simulation/index.html",
-      "recommended_background": "Numerical Methods core, especially time integration and one-dimensional spatial discretization, or equivalent; calculus, vectors and elementary mechanics. Probability is refreshed locally before Monte Carlo and stochastic dynamics. Optimization fitting concepts are helpful for Module 9.",
-      "level_scope": "Extended introductory classical scientific simulation. Bounded one-dimensional fields and small particle/equilibrium models develop mechanisms and evidence; advanced stochastic analysis, production CFD and large-scale molecular simulation remain later study.",
-      "coverage_note": "Owns model assumptions, observables, experiment design and interpretation. Numerical Methods supplies algorithm analysis, Optimization supplies decision algorithms, and Quantum Simulation is a separate course.",
-      "reviewed": "2026-12-09",
+      "recommended_background": "Calculus, vectors, elementary mechanics and the core of Numerical Methods, especially time integration and one-dimensional spatial discretization. Module 5 refreshes probability. Experience fitting models in Optimization helps in Module 9.",
+      "level_scope": "An introduction to classical scientific simulation with small, inspectable models. Three optional investigations extend equilibrium sampling to quantum paths, lattice fields and gauge invariance. No background in quantum mechanics is required for the core lessons.",
+      "coverage_note": "All 24 chapters of the Simulation picture-book contribute to the course. The lessons focus on model choices, observable quantities, controlled experiments and the limits of the evidence. Chapters 15–17 are optional investigations in Module 6.",
+      "reviewed": "2026-12-13",
       "status": "in_progress",
       "lesson_status": "Course lessons are in progress",
       "modules": [
         {
           "id": "physics-simulation-01-models",
-          "title": "Scientific models, units and simulation contracts",
-          "outline": "Build a complete first physical model from a question, a balance and a declared observable."
+          "title": "From a physical question to a testable model",
+          "outline": "Predict when a hot plate reaches a target temperature. Compare an energy balance, moving atoms and random departures, then ask whether a surface sensor represents the whole tile. End with a cooling calculation checked in two independent ways."
         },
         {
           "id": "physics-simulation-02-evidence",
-          "title": "Computational experiments, verification and validation",
-          "outline": "Design checks and comparisons that separate numerical correctness from model adequacy."
+          "title": "Verification, controlled experiments and validation",
+          "outline": "Test a connectivity rule at its limits, plant two timing errors in a heat solver and estimate accuracy from three grids. Investigate a faulty sampler, control a flocking experiment and compare a model of liquid argon with an independent reference."
         },
         {
           "id": "physics-simulation-03-dynamics",
-          "title": "Deterministic dynamical-system simulations",
-          "outline": "Connect state-space dynamics to energy, forcing, events, approximation and predictability."
+          "title": "Dynamics, events and the limits of prediction",
+          "outline": "Track energy in an oscillator and in a nonlinear chain. Locate impacts, time a pendulum and distinguish transient sensitivity from chaos. Compare equal computational work before choosing how long to observe a driven response."
         },
         {
           "id": "physics-simulation-04-fields",
-          "title": "Fields, transport and spatially resolved models",
-          "outline": "Interpret continuum balances, boundary exchange and grid observables in bounded one-dimensional studies."
+          "title": "Fields, lattice transport and pattern formation",
+          "outline": "Watch domains form and particles move in closed and open channels. Recover a flow observable from grid values, locate unstable wavelengths and test a lattice fluid against a decaying shear wave. Finish with an independent finite-volume check."
         },
         {
           "id": "physics-simulation-05-monte-carlo",
-          "title": "Randomness, Monte Carlo and statistical estimators",
-          "outline": "Make random experiments reproducible and attach uncertainty to declared estimators."
+          "title": "Random sampling and Monte Carlo evidence",
+          "outline": "Build a photon clock from uniform draws, estimate a double-well integral and check interval coverage. Compare paired samples, tilted proposals and randomized Sobol points at equal cost. Decide which repetitions justify an uncertainty estimate."
         },
         {
           "id": "physics-simulation-06-sampling",
-          "title": "Markov-chain sampling and equilibrium evidence",
-          "outline": "Build equilibrium sampling from exact small references, transition rules and correlation-aware diagnostics."
+          "title": "Markov chains, spins and equilibrium",
+          "outline": "Count Ising states, trace equilibrium flows and measure the winding of planar spins. Test uncertainty with correlated blocks, watch a cluster flip and recover the partition function by integrating mean energy."
         },
         {
           "id": "physics-simulation-07-particles",
-          "title": "Particle systems and molecular dynamics",
-          "outline": "Derive interactions and trajectories while separating conservation, ensembles and finite-size assumptions."
+          "title": "Particle dynamics, ensembles and transport",
+          "outline": "Translate a molecular pair law into laboratory units, integrate a vibrating dimer and find neighbors across periodic boundaries. Compare direct and grouped forces, test five heat baths and connect diffusion to velocity memory."
         },
         {
           "id": "physics-simulation-08-stochastic-dynamics",
-          "title": "Brownian and stochastic dynamics",
-          "outline": "Use explicit stochastic models, matching references and coupled paths to distinguish bias from sampling error."
+          "title": "Random walks, Langevin dynamics and jump events",
+          "outline": "Start with measured spread across many walkers. Put a bead in a trap, compare exact and approximate time steps, and decide whether a saved trajectory can reveal every event. Carry the exact transition into state estimation in Module 9."
         },
         {
           "id": "physics-simulation-09-uncertainty",
-          "title": "Sensitivity, calibration and uncertainty",
-          "outline": "Connect model parameters to observations without conflating fitted accuracy, identifiability and predictive uncertainty."
+          "title": "Calibration, data assimilation and predictive uncertainty",
+          "outline": "Fit a cooling cup, track a velocity through noisy readings and separate parameter uncertainty from model discrepancy. Challenge a surrogate with held-out runs, then decide which checks belong in the final study."
         },
         {
           "id": "physics-simulation-10-study",
-          "title": "A complete reproducible simulation study",
-          "outline": "Assemble a coupled thermal experiment with independent verification, calibration boundaries and uncertainty evidence."
+          "title": "A reproducible fluid study and a thermal verification project",
+          "outline": "Audit six Lennard–Jones pressures against a declared accuracy target and a reference equation of state. Test shared errors, restart integrity and uncertainty budgets. Apply the same discipline independently in a two-compartment thermal project, from energy balance to a reproducible report."
         }
       ],
       "references": [
@@ -2126,37 +2074,62 @@
       "description": "How can the same operators describe a chemical bond and an electron hopping between sites? Build occupation states and apply creation and annihilation operators. Work with an AI agent to check fermionic signs and compare small Hamiltonians for Quantum Chemistry and Quantum Matter.",
       "level": "Introductory",
       "url": "courses/quantum-ai/quantum-ai-foundation/second-quantization/index.html",
-      "recommended_background": "Basic quantum mechanics, including state vectors, operators, spin and matrix multiplication.",
-      "level_scope": "Start with a few orbitals and check the algebra by hand. Finish by constructing a molecular Hamiltonian and a two-site Hubbard model.",
-      "coverage_note": "Course outline and module summaries only.",
+      "recommended_background": "Bring a little linear algebra, complex amplitudes and basic Python. Try multiplying a two-by-two matrix by a vector and squaring the magnitudes of its entries. The first three modules introduce the occupation notation and operator rules.",
+      "level_scope": "Start with one electron in two wells. Build small molecular and lattice models, then test their qubit representations against exact calculations. The final project separates model truncation, circuit error and sampling uncertainty. All experiments run locally without a quantum processor.",
+      "coverage_note": "Selected sections from all 24 chapters of the Second Quantization picture-book. The library includes chapter PDFs, notebooks and saved results.",
       "reviewed": "2026-12-13",
       "status": "in_progress",
       "lesson_status": "Course lessons are in progress",
       "modules": [
         {
           "id": "second-quantization-introductory-m01",
-          "title": "From particles to occupation numbers",
-          "outline": "Describe a many-particle state by counting particles in each mode."
+          "title": "From particles to occupation states",
+          "outline": "Choose spin orbitals, decode a register and count fixed-number configurations. Use a split one-particle state to test which features of a quantum state survive a population measurement."
         },
         {
           "id": "second-quantization-introductory-m02",
-          "title": "Creation and annihilation",
-          "outline": "Use ladder operators to add, remove and count particles."
+          "title": "Creation, annihilation and bosonic cutoffs",
+          "outline": "Climb the oscillator ladder, distinguish adding a quantum from preparing a normalized state and compare bosonic enhancement with exclusion. Test the upper boundary of a finite oscillator on coherent and squeezed states."
         },
         {
           "id": "second-quantization-introductory-m03",
-          "title": "Fermionic signs and operator order",
-          "outline": "Track how exchanging fermionic operators changes a matrix element."
+          "title": "Fermionic signs and Hamiltonian checks",
+          "outline": "Trace the sign of a fermionic action, test anticommutation on a full basis and diagnose a wrong boundary term on a ring. Follow a swap through interference and audit the coefficient of a local interaction before moving to molecular integrals."
         },
         {
           "id": "second-quantization-introductory-m04",
-          "title": "Molecular Hamiltonians",
-          "outline": "Connect molecular integrals to changes in the occupation of spin orbitals."
+          "title": "Molecular Hamiltonians and chemical bonds",
+          "outline": "Turn molecular integrals into signed transitions. Follow a hydrogen pair as the bond stretches, then decide how many orbitals to retain for lithium hydride."
         },
         {
           "id": "second-quantization-introductory-m05",
           "title": "From molecular orbitals to quantum matter",
-          "outline": "Use the same operator rules to construct and test a two-site Hubbard model."
+          "outline": "Translate a molecular pair into a two-site electron problem. Track hopping, repulsion and spin exchange, then compare four mobile bosons with a quantized vibration."
+        },
+        {
+          "id": "second-quantization-introductory-m06",
+          "title": "Qubit encodings and physical state preparation",
+          "outline": "Move from a signed fermion hop to a reversible change of bits. Encode a five-level oscillator, test an unwanted rotation and prepare a dimer state with a declared particle number."
+        },
+        {
+          "id": "second-quantization-introductory-m07",
+          "title": "Measurements and variational ground states",
+          "outline": "Decode phase, current and energy from many copies of a dimer. Retain the covariance within a shot, allocate measurements and vary physical orbitals. Test how much a small energy error tells you about the prepared state."
+        },
+        {
+          "id": "second-quantization-introductory-m08",
+          "title": "Time evolution, spectral information and resource tests",
+          "outline": "Follow a four-site chain from exact transport to product formulas, finite-time spectra and coherent polynomial walks. End by charging rejected preparations to a declared density-estimation task."
+        },
+        {
+          "id": "second-quantization-introductory-m09",
+          "title": "Collective excitations, response and open systems",
+          "outline": "Use the same ladder algebra to follow spin waves, paired fermions and lattice motion. Switch from a pure state to a spectral or thermal measurement, then separate particle loss from dephasing."
+        },
+        {
+          "id": "second-quantization-introductory-m10",
+          "title": "Constrained algorithms and a coupled-matter project",
+          "outline": "Optimize a fixed-filling chain, learn a bond label and test a reduced observable. Finish with the book’s two-site Hubbard–Holstein quench, separating truncation, time stepping, finite sampling and circuit cost."
         }
       ],
       "references": [
@@ -3490,138 +3463,6 @@
           "title": "Offline Reinforcement Learning: Tutorial, Review, and Perspectives on Open Problems",
           "url": "https://arxiv.org/abs/2005.01643",
           "provider": "Levine et al. (2020)",
-          "status": "web_reviewed"
-        }
-      ]
-    },
-    {
-      "id": "biolean-introductory",
-      "subject": "biolean",
-      "group": "bio-neuro-ai",
-      "stage": "foundation",
-      "title": "Introduction to BioLean",
-      "description": "Can a model reach its target when a required resource is already in use? Follow a molecular event from a statement of assumptions to a Python trace and a Lean proof. Ask an AI agent to propose a counterexample, then check exactly which claim survives.",
-      "level": "Introductory",
-      "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/biolean/index.html",
-      "recommended_background": "Basic molecular biology, simple arithmetic and familiarity with Python variables and lists. Lean is introduced through small examples.",
-      "level_scope": "Use the BioLean book and library to study finite models with explicit resources. A proof describes consequences of the model assumptions. Biological interpretation requires separate evidence.",
-      "coverage_note": "Course outline and module summaries only.",
-      "reviewed": "2026-12-13",
-      "status": "in_progress",
-      "lesson_status": "Course lessons are in progress",
-      "modules": [
-        {
-          "id": "biolean-introductory-m01",
-          "title": "From a biological question to a model",
-          "outline": "Translate a question about a molecular event into a claim about a finite inventory."
-        },
-        {
-          "id": "biolean-introductory-m02",
-          "title": "Consumed, produced and borrowed resources",
-          "outline": "Check whether an event has the resources it needs and account for what remains afterward."
-        },
-        {
-          "id": "biolean-introductory-m03",
-          "title": "Context, guards and traces",
-          "outline": "Read a sequence of events and explain why a step was accepted or rejected."
-        },
-        {
-          "id": "biolean-introductory-m04",
-          "title": "Proving a conserved pool in Lean",
-          "outline": "State a conservation claim precisely and follow its proof from one event to a finite path."
-        },
-        {
-          "id": "biolean-introductory-m05",
-          "title": "What a trace establishes",
-          "outline": "Distinguish a possible outcome from one that must occur and one that is excluded."
-        }
-      ],
-      "references": [
-        {
-          "id": "lean-theorem-proving",
-          "title": "Theorem Proving in Lean 4",
-          "url": "https://lean-lang.org/theorem_proving_in_lean4/",
-          "provider": "Lean project",
-          "status": "web_reviewed"
-        },
-        {
-          "id": "lean-logic",
-          "title": "Mathematics in Lean · Logic",
-          "url": "https://leanprover-community.github.io/mathematics_in_lean/C03_Logic.html",
-          "provider": "Lean community",
-          "status": "web_reviewed"
-        },
-        {
-          "id": "lean-induction",
-          "title": "Theorem Proving in Lean 4 · Induction and recursion",
-          "url": "https://lean-lang.org/theorem_proving_in_lean4/induction_and_recursion.html",
-          "provider": "Lean project",
-          "status": "web_reviewed"
-        }
-      ]
-    },
-    {
-      "id": "neurolean-introductory",
-      "subject": "neurolean",
-      "group": "bio-neuro-ai",
-      "stage": "foundation",
-      "title": "Introduction to NeuroLean",
-      "description": "Can a delayed inhibitory signal prevent a spike? Predict the result, replay a small neural circuit in Python and check a precise timing claim in Lean. Use an AI agent to vary the delay while keeping the rest of the model fixed.",
-      "level": "Introductory",
-      "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/neurolean/index.html",
-      "recommended_background": "Basic algebra, simple Python and familiarity with the idea of a neural spike. No previous Lean experience is required.",
-      "level_scope": "Begin with NeuroLean’s discrete voltage model. Compare exact traces, finite proofs and numerical membrane models, then identify which questions would require neural recordings.",
-      "coverage_note": "Course outline and module summaries only.",
-      "reviewed": "2026-12-13",
-      "status": "in_progress",
-      "lesson_status": "Course lessons are in progress",
-      "modules": [
-        {
-          "id": "neurolean-introductory-m01",
-          "title": "A neuron with an explicit clock",
-          "outline": "Describe the state of a model neuron and decide what can change during one tick."
-        },
-        {
-          "id": "neurolean-introductory-m02",
-          "title": "From input to spike",
-          "outline": "Follow the discrete update from simultaneous deliveries to a threshold decision."
-        },
-        {
-          "id": "neurolean-introductory-m03",
-          "title": "A timing experiment in Python",
-          "outline": "Compare the baseline, timely and late inhibition traces from the NeuroLean example."
-        },
-        {
-          "id": "neurolean-introductory-m04",
-          "title": "Checking a finite claim in Lean",
-          "outline": "State a claim about a given model, input schedule and time horizon and inspect how it is checked."
-        },
-        {
-          "id": "neurolean-introductory-m05",
-          "title": "Comparing neural models and evidence",
-          "outline": "Explain how the choice of a neural model changes the checks needed to support a result."
-        }
-      ],
-      "references": [
-        {
-          "id": "neuronal-dynamics",
-          "title": "Neuronal Dynamics · Integrate-and-fire models",
-          "url": "https://neuronaldynamics.epfl.ch/online/Ch1.S3.html",
-          "provider": "W. Gerstner, W. M. Kistler, R. Naud and L. Paninski, EPFL",
-          "status": "web_reviewed"
-        },
-        {
-          "id": "lean-theorem-proving",
-          "title": "Theorem Proving in Lean 4",
-          "url": "https://lean-lang.org/theorem_proving_in_lean4/",
-          "provider": "Lean project",
-          "status": "web_reviewed"
-        },
-        {
-          "id": "lean-basics",
-          "title": "Mathematics in Lean · Basics",
-          "url": "https://leanprover-community.github.io/mathematics_in_lean/C02_Basics.html",
-          "provider": "Lean community",
           "status": "web_reviewed"
         }
       ]

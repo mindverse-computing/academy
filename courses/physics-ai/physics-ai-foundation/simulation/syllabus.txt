@@ -4,50 +4,50 @@ COURSE MODULE PLAN
 Course lessons are in progress.
 
 RECOMMENDED BACKGROUND
-Numerical Methods core, especially time integration and one-dimensional spatial discretization, or equivalent; calculus, vectors and elementary mechanics. Probability is refreshed locally before Monte Carlo and stochastic dynamics. Optimization fitting concepts are helpful for Module 9.
+Calculus, vectors, elementary mechanics and the core of Numerical Methods, especially time integration and one-dimensional spatial discretization. Module 5 refreshes probability. Experience fitting models in Optimization helps in Module 9.
 
 LEVEL SCOPE
-Extended introductory classical scientific simulation. Bounded one-dimensional fields and small particle/equilibrium models develop mechanisms and evidence; advanced stochastic analysis, production CFD and large-scale molecular simulation remain later study.
+An introduction to classical scientific simulation with small, inspectable models. Three optional investigations extend equilibrium sampling to quantum paths, lattice fields and gauge invariance. No background in quantum mechanics is required for the core lessons.
 
-MODULE 1: Scientific models, units and simulation contracts
-Build a complete first physical model from a question, a balance and a declared observable.
-Preparation: Numerical Methods core, especially time integration and one-dimensional spatial discretization, or equivalent; calculus, vectors and elementary mechanics. Probability is refreshed locally before Monte Carlo and stochastic dynamics. Optimization fitting concepts are helpful for Module 9.
+MODULE 1: From a physical question to a testable model
+Predict when a hot plate reaches a target temperature. Compare an energy balance, moving atoms and random departures, then ask whether a surface sensor represents the whole tile. End with a cooling calculation checked in two independent ways.
+Preparation: Use basic Python arrays, units, exponential decay and a first derivative. The experiments introduce reduced variables and probability through physical examples.
 
-MODULE 2: Computational experiments, verification and validation
-Design checks and comparisons that separate numerical correctness from model adequacy.
-Preparation: Earlier modules and the locally stated mathematical preparation.
+MODULE 2: Verification, controlled experiments and validation
+Test a connectivity rule at its limits, plant two timing errors in a heat solver and estimate accuracy from three grids. Investigate a faulty sampler, control a flocking experiment and compare a model of liquid argon with an independent reference.
+Preparation: Start with the temperature and energy checks from module 1. Read a graph of error against refinement. The chapter experiments explain the grid and statistical tests as they arise.
 
-MODULE 3: Deterministic dynamical-system simulations
-Connect state-space dynamics to energy, forcing, events, approximation and predictability.
-Preparation: Earlier modules and the locally stated mathematical preparation.
+MODULE 3: Dynamics, events and the limits of prediction
+Track energy in an oscillator and in a nonlinear chain. Locate impacts, time a pendulum and distinguish transient sensitivity from chaos. Compare equal computational work before choosing how long to observe a driven response.
+Preparation: Use state variables and error checks from modules 1–2. Recall that velocity is the derivative of position and acceleration is the derivative of velocity.
 
-MODULE 4: Fields, transport and spatially resolved models
-Interpret continuum balances, boundary exchange and grid observables in bounded one-dimensional studies.
-Preparation: Earlier modules and the locally stated mathematical preparation.
+MODULE 4: Fields, lattice transport and pattern formation
+Watch domains form and particles move in closed and open channels. Recover a flow observable from grid values, locate unstable wavelengths and test a lattice fluid against a decaying shear wave. Finish with an independent finite-volume check.
+Preparation: Bring the storage balance from module 1, grid refinement from module 2 and mode amplitudes from module 3. The square and channel experiments introduce local neighbor exchanges.
 
-MODULE 5: Randomness, Monte Carlo and statistical estimators
-Make random experiments reproducible and attach uncertainty to declared estimators.
-Preparation: Earlier modules and the locally stated mathematical preparation.
+MODULE 5: Random sampling and Monte Carlo evidence
+Build a photon clock from uniform draws, estimate a double-well integral and check interval coverage. Compare paired samples, tilted proposals and randomized Sobol points at equal cost. Decide which repetitions justify an uncertainty estimate.
+Preparation: Use the simulation contract from module 1 and the controlled comparisons from module 2. Review a sample mean, variance and the integral of a probability density. Numerical Methods 7.6 gives an optional Monte Carlo reference.
 
-MODULE 6: Markov-chain sampling and equilibrium evidence
-Build equilibrium sampling from exact small references, transition rules and correlation-aware diagnostics.
-Preparation: Earlier modules and the locally stated mathematical preparation.
+MODULE 6: Markov chains, spins and equilibrium
+Count Ising states, trace equilibrium flows and measure the winding of planar spins. Test uncertainty with correlated blocks, watch a cluster flip and recover the partition function by integrating mean energy.
+Preparation: Use module 5 to distinguish a draw from an independent replicate. Review conditional probability and matrix multiplication. The ring gives an exact reference before any long chain is required.
 
-MODULE 7: Particle systems and molecular dynamics
-Derive interactions and trajectories while separating conservation, ensembles and finite-size assumptions.
-Preparation: Earlier modules and the locally stated mathematical preparation.
+MODULE 7: Particle dynamics, ensembles and transport
+Translate a molecular pair law into laboratory units, integrate a vibrating dimer and find neighbors across periodic boundaries. Compare direct and grouped forces, test five heat baths and connect diffusion to velocity memory.
+Preparation: Bring the conservation and energy checks from modules 1 and 3. Use the uncertainty estimates from modules 5 and 6 to distinguish one trajectory from an equilibrium average. Vectors and elementary differentiation suffice for the force checks.
 
-MODULE 8: Brownian and stochastic dynamics
-Use explicit stochastic models, matching references and coupled paths to distinguish bias from sampling error.
-Preparation: Earlier modules and the locally stated mathematical preparation.
+MODULE 8: Random walks, Langevin dynamics and jump events
+Start with measured spread across many walkers. Put a bead in a trap, compare exact and approximate time steps, and decide whether a saved trajectory can reveal every event. Carry the exact transition into state estimation in Module 9.
+Preparation: Use the trajectories and step refinement of Module 3 and the independent random streams and sampling uncertainty of Module 5. Gaussian and exponential draws are used throughout.
 
-MODULE 9: Sensitivity, calibration and uncertainty
-Connect model parameters to observations without conflating fitted accuracy, identifiability and predictive uncertainty.
-Preparation: Earlier modules and the locally stated mathematical preparation.
+MODULE 9: Calibration, data assimilation and predictive uncertainty
+Fit a cooling cup, track a velocity through noisy readings and separate parameter uncertainty from model discrepancy. Challenge a surrogate with held-out runs, then decide which checks belong in the final study.
+Preparation: Recall the exact linear Gaussian update in Lesson 8.3, sensor definitions from Module 1 and independent ensembles from Module 5. Use elementary least squares, covariance matrices and first derivatives.
 
-MODULE 10: A complete reproducible simulation study
-Assemble a coupled thermal experiment with independent verification, calibration boundaries and uncertainty evidence.
-Preparation: Earlier modules and the locally stated mathematical preparation.
+MODULE 10: A reproducible fluid study and a thermal verification project
+Audit six Lennard–Jones pressures against a declared accuracy target and a reference equation of state. Test shared errors, restart integrity and uncertainty budgets. Apply the same discipline independently in a two-compartment thermal project, from energy balance to a reproducible report.
+Preparation: Bring the verification tests of Module 2, equilibrium sampling from Module 6, molecular dynamics from Module 7 and uncertainty checks from Module 9. The fluid studies use saved chapter results. The thermal project runs as standalone Python.
 
 CURRICULUM REFERENCES
 Verification and validation in computational fluid dynamics

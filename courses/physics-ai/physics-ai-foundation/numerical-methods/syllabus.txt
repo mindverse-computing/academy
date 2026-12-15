@@ -9,44 +9,44 @@ Basic Python functions, loops and NumPy-style arrays; single-variable calculus, 
 LEVEL SCOPE
 An extended introductory numerical-computing foundation for Physics AI. Core methods use small transparent examples and CPU Python. Finite elements, spectral PDE methods and GMRES receive bounded introductions; advanced convergence theory, complex geometries and distributed implementations are deferred.
 
-MODULE 1: Reliable numerical computation
-Establish a numerical answer as a quantity with units, an accuracy requirement, a computation and evidence. Distinguish problem sensitivity, algorithmic stability and observed convergence before selecting solvers.
+MODULE 1: Reliable computation and error budgets
+Compare kinetic energy across four moving bodies and inspect the stored bits behind a lost digit. Perturb a bearing, test a damped spring and design a Python experiment that separates rounding from sensitivity.
 Preparation: Basic Python functions and arrays; elementary calculus and introductory vectors/matrices. Numerical-analysis vocabulary is developed here.
 
-MODULE 2: Scalar equations and fixed-point iteration
-Develop scalar equation solving from existence and bracketing through local fast methods. Make initial guesses, assumptions, safeguarded steps and stopping rules visible.
+MODULE 2: Scalar equations and reliable root finding
+Find an orbital position from a clock reading by shrinking a bracket, iterating a map and following a tangent. Safeguard a fast proposal, then verify the settling speed of a glass bead.
 Preparation: Module 1, continuity and elementary derivatives. All derivatives needed in the initial examples are provided analytically.
 
-MODULE 3: Linear systems and direct factorizations
-Build reliable square-system solutions from matrix structure and elimination. Retain factor reuse, scaling and error diagnostics, and explain why solving a system differs from explicitly forming an inverse.
+MODULE 3: Linear systems and reusable factorizations
+Turn a resistor network into ordered equations and trace how pivots affect elimination. Reuse triangular factors, test grounding and refinement, then follow a voltage down a ladder.
 Preparation: Module 1 and introductory matrix multiplication. Scalar root finding is useful context but not an algebraic prerequisite.
 
-MODULE 4: Least squares, singular values and eigenvalues
-Use orthogonal geometry to fit data and analyze matrix structure, then develop small symmetric eigenproblems. Keep fitting residuals, numerical rank and eigenpair accuracy distinct.
+MODULE 4: Least squares, singular values and normal modes
+Calibrate a Hall sensor, count independent cooling patterns and try to reverse heat diffusion. Follow the modes of vibrating beads and check an eigenpair against both its residual and its spectral neighbors.
 Preparation: Modules 1 and 3; orthogonality and elementary inner products. Relevant spectral concepts are introduced before the iterative algorithms.
 
-MODULE 5: Sparse solvers and nonlinear systems
-Exploit matrix structure through sparse storage and iterative algorithms, then use linear solves inside a small Newton method for coupled equations. Match stopping criteria and preconditioners to the actual problem.
+MODULE 5: Sparse systems and iterative solvers
+Read a membrane stencil, smooth short waves and compare energy with residual during conjugate gradients. Add wind to test GMRES, try a two-grid correction and solve a coupled spring equilibrium with Newton’s method.
 Preparation: Modules 1–4, including matrix norms, positive definiteness, orthogonality and basic eigenvalue ideas. The sparse test matrix is supplied before PDE derivations are introduced.
 
-MODULE 6: Interpolation, approximation and Fourier representations
-Choose representations according to smoothness, sample placement and the requested output. Move from interpolation to piecewise and orthogonal expansions, keeping off-grid accuracy and sampling limitations visible.
+MODULE 6: Interpolation and spectral approximation
+Recover a resonance from samples, move the interpolation nodes and test a transmittance curve against physical bounds. Rebuild the peak from Chebyshev terms and discover when different waves give identical sensor readings.
 Preparation: Modules 1 and 4. Simple complex numbers and Fourier phases are introduced locally; no quantum-computing background is required.
 
 MODULE 7: Numerical differentiation and integration
-Derive numerical calculus rules from local approximation, then assess step size, smoothness and adaptivity. Separate discretization estimates from rounding, data noise and unresolved integrand structure.
+Infer force from a moving mass and balance truncation against sensor noise. Accumulate a heat flux, locate a missed flash and extend the integration checks to a molecular average with Monte Carlo sampling.
 Preparation: Modules 1, 2 and 6; elementary derivatives, integrals and Taylor expansions.
 
-MODULE 8: Initial-value problems and time integration
-Develop numerical time stepping from a specified initial-value problem, then connect stability, error control, events and physical structure. Introduce stiffness and geometric integration through small interpretable systems.
+MODULE 8: Time integration, stability and events
+Track a decay chain, compare methods at equal work and locate a pendulum crossing between accepted steps. Test a fast thermal mode and follow an oscillator patch to distinguish area, energy and phase.
 Preparation: Modules 1–3 and 7, plus elementary ODE notation. Vector-state and first-order reformulations are introduced explicitly.
 
-MODULE 9: Boundary-value problems and spatial discretization
-Develop a first one-dimensional spatial problem through finite differences, conservative fluxes, linear finite elements and a bounded spectral orientation. Keep boundary conditions and verification attached to each discretization.
+MODULE 9: Boundary conditions and spatial discretization
+Heat a rod, change its end condition and follow a common flux through copper and steel. Assemble a string from finite elements, inspect periodic charge and challenge a plate solver with a manufactured solution.
 Preparation: Modules 3–7; elementary derivatives and integrals. PDE and weak-form ideas are introduced on one-dimensional scalar problems, without assuming advanced functional analysis.
 
-MODULE 10: Evolution PDEs and a complete verified calculation
-Combine spatial operators and time steppers in introductory diffusion and linear transport problems. Finish with a complete numerical verification study in which spatial, temporal and algebraic errors are assessed separately.
+MODULE 10: Diffusion, transport and verified numerical studies
+Cool a strip, carry a pulse around a ring and separate damping from phase drift. Examine inverse heat recovery and adjoint sensitivity as extensions, then transfer the verification workflow from a manufactured field to a cable with uncertain spring properties.
 Preparation: Modules 1–9, particularly ODE stability, sparse solves, Fourier conventions and boundary-aware spatial discretization.
 
 CURRICULUM REFERENCES

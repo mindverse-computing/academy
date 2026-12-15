@@ -9,44 +9,44 @@ Multivariable calculus, introductory linear algebra and Python/NumPy. Numerical 
 LEVEL SCOPE
 Extended introductory classical optimization. Proof ideas and small transparent algorithms accompany library comparisons; advanced conic, integer and PDE-constrained theory remain later study.
 
-MODULE 1: Optimization problems, variables and constraints
-Formulate a decision with a domain, objective, constraints and evidence.
+MODULE 1: Modeling decisions, constraints and trade-offs
+Size a heat exchanger, price an extra unit of capacity and test whether a cheaper option can be ruled out. Explore competing goals with a spring and magnet, budget measurements for a vibration search and compare catalogue sizes with a continuous design.
 Preparation: Multivariable calculus, introductory linear algebra and Python/NumPy. Numerical Methods Modules 1–5 and 7, or equivalent; full PDE study is not required.
 
-MODULE 2: Derivatives, convexity and optimality
-Build geometric and analytic conditions before interpreting solver termination.
+MODULE 2: Gradients, curvature and optimality
+Move a mass against springs and compare its energy with tangent and quadratic predictions. Use a rope system to test convexity, locate an unstable equilibrium and check a shaker’s derivatives before optimizing.
 Preparation: Previous modules and the stated numerical-computing prerequisites.
 
-MODULE 3: Gradient methods, scaling and line search
-Derive descent and choose steps through interpretable model checks.
+MODULE 3: Gradient descent, line search and scaling
+Trace the two error modes of a spring system and see why exact line searches can zigzag. Test Armijo decrease and Wolfe curvature on a chain of masses, then compare scaling and momentum at a common accuracy target.
 Preparation: Previous modules and the stated numerical-computing prerequisites.
 
 MODULE 4: Newton, quasi-Newton and trust-region methods
-Use local curvature without assuming every Hessian produces a safe step.
+Follow a Newton step through a change of units and repair a direction that points uphill. Build a BFGS update, inspect the memory required by an elastic cord and compare local methods on a nonconvex energy surface.
 Preparation: Previous modules and the stated numerical-computing prerequisites.
 
-MODULE 5: Least squares, inverse problems and parameter fitting
-Attach parameter estimates to a specified residual model and identifiability evidence.
+MODULE 5: Least squares, calibration and inverse problems
+Use noisy decay counts to construct weighted residuals and inspect a Gauss–Newton correction. Calibrate a saturating sensor, test outlier influence and use an optional beam reconstruction to identify what a measurement cannot reveal.
 Preparation: Previous modules and the stated numerical-computing prerequisites.
 
-MODULE 6: Linear and quadratic programming
-Use geometry and primal-dual residuals on small convex programs.
+MODULE 6: Linear and quadratic programs with certificates
+Follow a laser allocation around a polygon, use a heat price to bound power consumption and check solver marginals. Share charge across capacitors, identify which stops carry load in a spring chain and trace a barrier path to a vertex.
 Preparation: Previous modules and the stated numerical-computing prerequisites.
 
 MODULE 7: Nonlinear constraints and KKT conditions
-Keep feasibility, constraint qualifications and local optimality distinct.
+Track stability on a spinning hoop, measure a contact force and examine why a cusp can defeat the first-order conditions. Compare penalties with multiplier corrections, take a sequential quadratic programming step and audit a feasible capacitor bank.
 Preparation: Previous modules and the stated numerical-computing prerequisites.
 
-MODULE 8: Nonsmooth regularization and proximal methods
-Treat kinks through subgradients, proximal maps and explicit composite objectives.
+MODULE 8: Proximal methods and sparse recovery
+Use supporting slopes, soft thresholding and a split temperature difference to see how coefficients become exactly zero. Recover vibrating string modes, project coil currents and compare coordinate updates with an optional study of validation and hypergradients.
 Preparation: Previous modules and the stated numerical-computing prerequisites.
 
-MODULE 9: Stochastic and derivative-free search
-Use randomness and scarce evaluations with explicit budgets and limited claims.
+MODULE 9: Stochastic gradients and derivative-free search
+Measure batch noise on a vibrating strip, follow a running average and inspect Adam after a gradient reversal. Reflect a simplex on a magnetic landscape, compare restarts with discrete bounds and evaluate a thermal buffer under fresh heat pulses.
 Preparation: Previous modules and the stated numerical-computing prerequisites.
 
-MODULE 10: A complete verified optimization study
-Finish a constrained model with derivative checks, certificates and sensitivity.
+MODULE 10: A verified design study and its limits
+Build an analytical reference and a primal–dual audit for a constrained resource allocation, then test sensitivity to demand. Transfer those checks to a heated plate, with optional extensions to feedback control, adjoint gradients and hardware trade-offs.
 Preparation: Previous modules and the stated numerical-computing prerequisites.
 
 CURRICULUM REFERENCES

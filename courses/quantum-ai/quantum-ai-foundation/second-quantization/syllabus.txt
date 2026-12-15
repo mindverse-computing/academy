@@ -4,25 +4,40 @@ COURSE MODULE PLAN
 Course lessons are in progress.
 
 RECOMMENDED BACKGROUND
-Basic quantum mechanics, including state vectors, operators, spin and matrix multiplication.
+Bring a little linear algebra, complex amplitudes and basic Python. Try multiplying a two-by-two matrix by a vector and squaring the magnitudes of its entries. The first three modules introduce the occupation notation and operator rules.
 
 LEVEL SCOPE
-Start with a few orbitals and check the algebra by hand. Finish by constructing a molecular Hamiltonian and a two-site Hubbard model.
+Start with one electron in two wells. Build small molecular and lattice models, then test their qubit representations against exact calculations. The final project separates model truncation, circuit error and sampling uncertainty. All experiments run locally without a quantum processor.
 
-MODULE 1: From particles to occupation numbers
-Describe a many-particle state by counting particles in each mode.
+MODULE 1: From particles to occupation states
+Choose spin orbitals, decode a register and count fixed-number configurations. Use a split one-particle state to test which features of a quantum state survive a population measurement.
 
-MODULE 2: Creation and annihilation
-Use ladder operators to add, remove and count particles.
+MODULE 2: Creation, annihilation and bosonic cutoffs
+Climb the oscillator ladder, distinguish adding a quantum from preparing a normalized state and compare bosonic enhancement with exclusion. Test the upper boundary of a finite oscillator on coherent and squeezed states.
 
-MODULE 3: Fermionic signs and operator order
-Track how exchanging fermionic operators changes a matrix element.
+MODULE 3: Fermionic signs and Hamiltonian checks
+Trace the sign of a fermionic action, test anticommutation on a full basis and diagnose a wrong boundary term on a ring. Follow a swap through interference and audit the coefficient of a local interaction before moving to molecular integrals.
 
-MODULE 4: Molecular Hamiltonians
-Connect molecular integrals to changes in the occupation of spin orbitals.
+MODULE 4: Molecular Hamiltonians and chemical bonds
+Turn molecular integrals into signed transitions. Follow a hydrogen pair as the bond stretches, then decide how many orbitals to retain for lithium hydride.
 
 MODULE 5: From molecular orbitals to quantum matter
-Use the same operator rules to construct and test a two-site Hubbard model.
+Translate a molecular pair into a two-site electron problem. Track hopping, repulsion and spin exchange, then compare four mobile bosons with a quantized vibration.
+
+MODULE 6: Qubit encodings and physical state preparation
+Move from a signed fermion hop to a reversible change of bits. Encode a five-level oscillator, test an unwanted rotation and prepare a dimer state with a declared particle number.
+
+MODULE 7: Measurements and variational ground states
+Decode phase, current and energy from many copies of a dimer. Retain the covariance within a shot, allocate measurements and vary physical orbitals. Test how much a small energy error tells you about the prepared state.
+
+MODULE 8: Time evolution, spectral information and resource tests
+Follow a four-site chain from exact transport to product formulas, finite-time spectra and coherent polynomial walks. End by charging rejected preparations to a declared density-estimation task.
+
+MODULE 9: Collective excitations, response and open systems
+Use the same ladder algebra to follow spin waves, paired fermions and lattice motion. Switch from a pure state to a spectral or thermal measurement, then separate particle loss from dephasing.
+
+MODULE 10: Constrained algorithms and a coupled-matter project
+Optimize a fixed-filling chain, learn a bond label and test a reduced observable. Finish with the book’s two-site Hubbard–Holstein quench, separating truncation, time stepping, finite sampling and circuit cost.
 
 CURRICULUM REFERENCES
 Second Quantization

@@ -1767,10 +1767,6 @@
       "title": "Bio & Neuro AI Foundation",
       "subject": null,
       "foundation_subjects": [
-        "biophasor",
-        "neurophasor",
-        "biolean",
-        "neurolean",
         "regulatory-networks",
         "neurophysics-and-connectome"
       ],
@@ -1788,40 +1784,8 @@
       ],
       "foundation": [
         {
-          "subject": "biophasor",
-          "title": "Introduction to BioPhasor",
-          "level": "Introductory",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/biophasor/index.html"
-        },
-        {
-          "subject": "neurophasor",
-          "title": "Introduction to NeuroPhasor",
-          "level": "Introductory",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/neurophasor/index.html"
-        },
-        {
-          "subject": "biolean",
-          "title": "Introduction to BioLean",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "biolean-introductory",
-          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/biolean/index.html"
-        },
-        {
-          "subject": "neurolean",
-          "title": "Introduction to NeuroLean",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "neurolean-introductory",
-          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/neurolean/index.html"
-        },
-        {
           "subject": "regulatory-networks",
-          "title": "Introduction to Regulatory Networks and Pathways",
+          "title": "Introduction to Regulatory Networks and Molecular Pathways",
           "level": "Introductory",
           "status": "planned",
           "course_id": null,
@@ -1837,12 +1801,12 @@
         }
       ],
       "system": [],
-      "build_goal": "Use BioPhasor and NeuroPhasor to compare rhythms, then BioLean and NeuroLean to check precise claims. Connect molecular signals to regulatory pathways and neural activity to the connectome.",
-      "evidence_gate": "Test a known timing shift and identify the assumptions behind a formal check.",
-      "outcome": "An annotated timing plot and a statement of what the check establishes.",
-      "course_count": 7,
-      "available": 2,
-      "planned": 5,
+      "build_goal": "Connect molecular signals to regulatory pathways and neural activity to the connectome.",
+      "evidence_gate": "Perturb one link in a pathway or in the connectome and check whether the predicted change follows.",
+      "outcome": "An annotated pathway or connectivity map and a statement of what the check establishes.",
+      "course_count": 3,
+      "available": 0,
+      "planned": 3,
       "status": "includes-planned-courses",
       "connection": {
         "thinking": "Which molecular measurement or neural signal can answer your question?",
@@ -1858,8 +1822,8 @@
       "title": "Agentic Bio & Neuro Analysis",
       "subject": null,
       "foundation_subjects": [
-        "biophasor",
-        "neurophasor"
+        "regulatory-networks",
+        "neurophysics-and-connectome"
       ],
       "shared": [
         {
@@ -1875,26 +1839,26 @@
       ],
       "foundation": [
         {
-          "subject": "biophasor",
-          "title": "Introduction to BioPhasor",
+          "subject": "regulatory-networks",
+          "title": "Introduction to Regulatory Networks and Molecular Pathways",
           "level": "Introductory",
           "status": "planned",
           "course_id": null,
-          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/biophasor/index.html"
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/regulatory-networks/index.html"
         },
         {
-          "subject": "neurophasor",
-          "title": "Introduction to NeuroPhasor",
+          "subject": "neurophysics-and-connectome",
+          "title": "Introduction to Neurophysics and Connectome",
           "level": "Introductory",
           "status": "planned",
           "course_id": null,
-          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/neurophasor/index.html"
+          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/neurophysics-and-connectome/index.html"
         }
       ],
       "system": [],
-      "build_goal": "Compare the timing of a molecular rhythm and a neural signal. Ask an agent to estimate a phase shift in each dataset, then choose one signal for a deeper study.",
-      "evidence_gate": "Introduce a known delay into each signal and check whether the estimates recover it.",
-      "outcome": "Two phase plots with the estimated delays and their uncertainty.",
+      "build_goal": "Trace a molecular signal through a regulatory pathway and a neural signal through the connectome. Ask an agent to compare the two routes, then choose one signal for a deeper study.",
+      "evidence_gate": "Introduce a known perturbation into each model and check whether the analysis recovers it.",
+      "outcome": "Two annotated pathway maps with the predicted effects and their uncertainty.",
       "course_count": 3,
       "available": 0,
       "planned": 3,
@@ -1930,8 +1894,6 @@
       "title": "Large Omics Model",
       "subject": "omics",
       "foundation_subjects": [
-        "biophasor",
-        "biolean",
         "regulatory-networks"
       ],
       "shared": [
@@ -1948,24 +1910,8 @@
       ],
       "foundation": [
         {
-          "subject": "biophasor",
-          "title": "Introduction to BioPhasor",
-          "level": "Introductory",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/biophasor/index.html"
-        },
-        {
-          "subject": "biolean",
-          "title": "Introduction to BioLean",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "biolean-introductory",
-          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/biolean/index.html"
-        },
-        {
           "subject": "regulatory-networks",
-          "title": "Introduction to Regulatory Networks and Pathways",
+          "title": "Introduction to Regulatory Networks and Molecular Pathways",
           "level": "Introductory",
           "status": "planned",
           "course_id": null,
@@ -1998,12 +1944,12 @@
           "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-system/multi-omics-integration/advanced/index.html"
         }
       ],
-      "build_goal": "Explore how CellGemma and AlphaGenome Atlas predictions could inform a Large Omics Model. Use BioLean to check model properties and BioPhasor to compare rhythms across datasets.",
+      "build_goal": "Explore how CellGemma and AlphaGenome Atlas predictions could inform a Large Omics Model. Trace predicted changes through regulatory networks to their target genes.",
       "evidence_gate": "Compare the integrated model with a single data source on held-out donors.",
       "outcome": "A multi-omics comparison showing where additional data improve the predictions.",
-      "course_count": 7,
-      "available": 4,
-      "planned": 3,
+      "course_count": 5,
+      "available": 3,
+      "planned": 2,
       "status": "includes-planned-courses",
       "connection": {
         "thinking": "Which molecular measurement or neural signal can answer your question?",
@@ -2019,8 +1965,6 @@
       "title": "Large Brain Model",
       "subject": "bci",
       "foundation_subjects": [
-        "neurophasor",
-        "neurolean",
         "neurophysics-and-connectome"
       ],
       "shared": [
@@ -2036,22 +1980,6 @@
         }
       ],
       "foundation": [
-        {
-          "subject": "neurophasor",
-          "title": "Introduction to NeuroPhasor",
-          "level": "Introductory",
-          "status": "planned",
-          "course_id": null,
-          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/neurophasor/index.html"
-        },
-        {
-          "subject": "neurolean",
-          "title": "Introduction to NeuroLean",
-          "level": "Introductory",
-          "status": "available",
-          "course_id": "neurolean-introductory",
-          "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-foundation/neurolean/index.html"
-        },
         {
           "subject": "neurophysics-and-connectome",
           "title": "Introduction to Neurophysics and Connectome",
@@ -2087,12 +2015,12 @@
           "url": "courses/bio-and-neuro-ai/bio-and-neuro-ai-system/brain-computer-interface/advanced/index.html"
         }
       ],
-      "build_goal": "Explore how the Universal Brain Model, NeuroLean and NeuroPhasor can connect neural timing and brain connectivity to decoding in a brain–computer interface (BCI).",
+      "build_goal": "Explore how the Universal Brain Model can connect neural timing and brain connectivity to decoding in a brain–computer interface (BCI).",
       "evidence_gate": "Compare the decoder with a simple signal baseline on unseen recording sessions.",
       "outcome": "A decoding study that distinguishes session-specific patterns from transferable signals.",
-      "course_count": 7,
-      "available": 4,
-      "planned": 3,
+      "course_count": 5,
+      "available": 3,
+      "planned": 2,
       "status": "includes-planned-courses",
       "connection": {
         "thinking": "Which molecular measurement or neural signal can answer your question?",
